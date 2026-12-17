@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 600 402" fill="none" stroke="#214e50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <title>港湾双塔与空中连廊</title>
+  <defs>
+    <pattern id="panes" width="18" height="30" patternUnits="userSpaceOnUse">
+      <rect width="18" height="30" fill="#acd9d8"/>
+      <path d="M1 0v30" stroke="#427b7b" stroke-width="1.3"/>
+      <path d="M6 0v30" stroke="white" opacity=".43"/>
+    </pattern>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 5 5 0" stroke-width="1" stroke="#689894"/>
+    </pattern>
+    <g id="tower">
+      <path d="M144 296V104l112 14v178" fill="url(#panes)"/>
+      <path d="M144 111h20v183h-20z" fill="#477b78" opacity=".75" stroke="none"/>
+      <path d="M170 120h14v170h-14zM219 128h5v162h-5z" fill="#fff" fill-opacity=".4" stroke="none"/>
+      <path d="M145 188h110v107H145z" fill="#205e63" opacity=".25" stroke="none"/>
+      <path d="M144 102v-36q66 54 112 46v26" fill="url(#panes)"/>
+      <path d="M136 63q61 47 124 45l-4 10q-66-1-120-47Z" fill="#fcf6e9"/>
+      <path d="M135 65q60 48 126 46l-1-9q-67-6-115-54l-11 5Z" fill="#fa7135"/>
+      <path d="M135 53q58 51 125 51" stroke="#954829" stroke-width="1.2"/>
+      <path d="M142 75q8 36 33 54h8q-26-25-34-49Z" fill="#fff9eb"/>
+      <path d="M138 113q68 22 123 14l-1 8q-67 7-120-14Z
+               M139 145q67 18 121 13v8q-57 5-121-13Z
+               M139 179q64 10 121 9v8q-53 2-121-9Z
+               M139 212q59 5 121 5v7q-61 0-121-4Z" fill="#fff9eb"/>
+      <path d="m159 247 83-118 7-1-82 122Z" fill="#fff7e7"/>
+      <rect x="198" y="137" width="16" height="19" rx="2" fill="#fa7135"/>
+      <path d="M202 141h8v11h-8z" fill="#fff8e8" stroke-width="1.1"/>
+      <rect x="222" y="202" width="13" height="13" rx="1" fill="#ffc493"/>
+      <path d="M142 290h115v12H142z" fill="#f6c39a"/>
+      <path d="M160 291v-29h28v29M174 263v27m-31-26h16m29-1h67"/>
+    </g>
+    <g id="palm">
+      <path d="M3 0Q-1-46 8-81 1-54-2 0Z" fill="#d9b684"/>
+      <path d="M8-79Q-8-96-37-77-16-80 8-76Q-11-78-20-49-5-70 7-76 13-99 43-86 27-85 8-76q19-9 32 16-12-9-32-16 13 6 8 32Q13-66 7-77 4-99-12-105 4-102 8-79Z" fill="#88bfa1"/>
+      <path d="M0-30h4m-5 11h4m0-24h2"/>
+    </g>
+    <g id="person">
+      <circle cy="-22" r="3.7" fill="#194b4f"/>
+      <path d="M-3-10-4 0M2-10l3 10" stroke-width="3"/>
+      <path d="M-6-9q0-9 6-9t6 9" fill="#fff"/>
+      <path d="M-4-16q4-3 8 0v9h-8z" fill="#ff723d" stroke-width="1.2"/>
+    </g>
+    <path id="bird" d="M0 0q7-2 12 6 2-6 10-8"/>
+  </defs>
+  <!-- Align each branch of the organization chart with one roof. -->
+  <g stroke="#89aaa9" stroke-width="1.3" stroke-dasharray="4 5">
+    <path d="M198 0v77m204-77v77"/>
+  </g>
+  <g fill="#ee662c" stroke="#fff" stroke-width="3">
+    <circle cx="198" cy="81" r="6"/><circle cx="402" cy="81" r="6"/>
+  </g>
+  <!-- Survey lines, the far shore and seabirds. -->
+  <g stroke-width="1.1" stroke="#bbd1cf">
+    <path d="M95 130h409M79 248h445M120 33v280M480 33v280M300 78v258" stroke-dasharray="12 5 2 5"/>
+    <path d="M10 282h575M14 265q20-9 42-11 18-27 43-20 22-36 65-26M423 244q66-59 97-30 28 29 65 28"/>
+    <path d="M44 271h57m432-5h51M2 294h23m520 0h49M14 303h43m-26 9h35m458-8h44"/>
+    <path d="M113 130h14m-7-7v14m353-7h14m-7-7v14"/>
+  </g>
+  <g stroke-width="2.1">
+    <use xlink:href="#bird" transform="translate(40 140) rotate(-12)"/>
+    <use xlink:href="#bird" transform="translate(79 122) scale(.65)"/>
+    <use xlink:href="#bird" transform="translate(287 62) rotate(10) scale(.85)"/>
+    <use xlink:href="#bird" transform="translate(511 113) scale(.9)"/>
+    <use xlink:href="#bird" transform="translate(535 132) scale(.6)"/>
+  </g>
+  <path d="M50 312h500l-41 14-118 8-115-4-103 6Z" fill="#e2f1ef" stroke="none"/>
+  <path d="M51 306h498v8H51z" fill="#fff9ea"/>
+  <path d="M65 315h469v5H65z" fill="url(#hatch)" stroke-width="1.2"/>
+  <use xlink:href="#palm" transform="translate(80 305) scale(.88)"/>
+  <use xlink:href="#palm" transform="translate(512 305) scale(-1 1)"/>
+  <use xlink:href="#palm" transform="translate(531 305) scale(.55)"/>
+  <use xlink:href="#tower"/>
+  <use xlink:href="#tower" transform="translate(600 0) scale(-1 1)"/>
+  <!-- Curved glazed skybridge, portal and clock. -->
+  <path d="M251 160h98v36h-98z" fill="#e6f3ef"/>
+  <path d="M253 161q-6 14 0 32m14-32q-6 14 0 32m14-32q-6 14 0 32m14-32q-5 14 0 32m13-32q5 14 0 32m14-32q6 14 0 32m14-32q6 14 0 32m13-32q6 14 0 32" stroke="#628a84" stroke-width="1.4"/>
+  <path d="M249 160h102v5H249z" fill="white"/>
+  <path d="M249 183h102v9H249z" fill="url(#hatch)"/>
+  <path d="M244 190h112v6H244z" fill="#fc8448"/>
+  <path d="M254 197q13 8 15 24m77-24q-13 8-15 24"/>
+  <circle cx="300" cy="201" r="15" fill="#ff8e4d"/>
+  <circle cx="300" cy="201" r="11.7" fill="#fcf9f3"/>
+  <path d="M300 193v8l6 2"/>
+  <path d="M247 223h106v4H247z" fill="#ffbe84"/>
+  <!-- Tensioned sail canopy with two swept ends. -->
+  <path d="M134 239v61m332-61v61m-77-45v45m-178-45v45" stroke-width="4.2"/>
+  <path d="M94 213q87 31 206 31t206-31q-23 30-63 38-143 23-286 0-40-8-63-38Z" fill="#fff5d9"/>
+  <path d="M94 213q28 10 60 16l22 25q-50-4-82-41Zm412 0q-28 10-60 16l-22 25q50-4 82-41Z" fill="#f67b39"/>
+  <path d="M108 228q73 36 192 34t192-34M204 238l10 21m40-16 5 18m40-16v17m97-24-10 21m-40-16-5 18" stroke-width="1.1"/>
+  <path d="M121 299h358v7H121z" fill="#f8f6ed"/>
+  <path d="M193 302h214M88 314h411" stroke-width="1.1"/>
+  <use xlink:href="#person" transform="translate(265 300)"/>
+  <use xlink:href="#person" transform="translate(330 300) scale(.9)"/>
+  <use xlink:href="#person" transform="translate(356 300)"/>
+  <g stroke="#57928d" stroke-width="1.4">
+    <path d="M21 328h89m11 0h14m32 1h158m8 0h26m41-1h44m13 0h113M52 338h122m55 1h46m32-1h92m12 0h62m46 0h22M139 348h61m82 0h85m48 1h24M89 356h50m85-1h23m118 1h91m35-7h14m-337 17h35m239 2h26m-209 14h21m-5 6h73m-21-9h44"/>
+  </g>
+  <!-- Ferry under way in the foreground. -->
+  <g transform="translate(214 318)">
+    <path d="M-101 53h100m-53 6h126m-78 5h83" stroke="#89b4b1" stroke-width="1.3"/>
+    <path d="M-13 41h113l-15 14H-5Z" fill="#fd7b3d"/>
+    <path d="M2 41V28h63v-9h15l9 22z" fill="#fff7ec"/>
+    <path d="M-3 26h72m-54 0V14h10v12m17-1V6l17 6-17 2" fill="#f46b2d"/>
+    <path d="M9 34h49m12-7h9" stroke-width="4" stroke-dasharray="5 5"/>
+    <path d="M-8 47h97m-104 9h119"/>
+  </g>
+</svg>

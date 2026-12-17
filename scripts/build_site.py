@@ -51,7 +51,7 @@ css = (ROOT / 'assets/portfolio-refinements.css').read_text().rstrip()
 assert '</style' not in css.lower()
 result, count = re.subn(r'<link rel="stylesheet" href="assets/portfolio-refinements.css">|<style data-source="assets/portfolio-refinements.css">.*?</style>', lambda _: '<style data-source="assets/portfolio-refinements.css">\n' + css + '\n</style>', result, flags=re.S)
 assert count == 1, 'Expected one critical stylesheet slot'
-for name in ('media-manifest', 'portfolio-media', 'portfolio-controls'):
+for name in ('media-manifest', 'portfolio-media', 'portfolio-island-notes', 'portfolio-island', 'portfolio-controls'):
     src = f'assets/{name}.js'
     script = (ROOT / src).read_text().rstrip()
     assert '</script' not in script.lower(), f'Unsafe script terminator: {src}'

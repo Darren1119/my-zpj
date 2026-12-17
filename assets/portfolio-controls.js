@@ -56,7 +56,12 @@
     });
     cap.replaceChildren(document.createTextNode(title(item)));
     const hint = document.createElement('small');
-    hint.textContent = item.id ? (en() ? 'Open project' : '打开作品') : item.href ? (en() ? 'Opens on Yuque ↗' : '前往语雀 ↗') : (en() ? item.ten : item.tzh) || '';
+    if (item.id === 'island') {
+      const link = document.createElement('a');
+      link.href = '#project/island';
+      link.textContent = en() ? 'Design notes & interactive demo →' : '设计思路与体验 →';
+      hint.appendChild(link);
+    } else hint.textContent = item.id ? (en() ? 'Open project' : '打开作品') : item.href ? (en() ? 'Opens on Yuque ↗' : '前往语雀 ↗') : (en() ? item.ten : item.tzh) || '';
     cap.appendChild(hint);
     position.textContent = `${current + 1} / ${items.length}`;
     previous.disabled = current === 0;
