@@ -11,10 +11,9 @@ test.afterEach(async ({ page }) => {
 
 async function openResource(page) {
   await page.goto('/');
-  await page.getByRole('button', { name: '现在 · AI', exact: true }).click();
+  await page.getByRole('button', { name: 'AI 作品', exact: true }).click();
   await page.locator('#stageNext').click();
-  await page.locator('#stageNext').click();
-  await expect(page.locator('#stagePosition')).toHaveText('3 / 7');
+  await expect(page.locator('#stagePosition')).toHaveText('2 / 3');
   await page.locator('#stageTrack a[data-pos="0"]').click();
   await expect(page).toHaveURL(/#project\/resource-workshop$/);
 }
@@ -33,6 +32,15 @@ async function stubIsland(page) {
   return requests;
 }
 
+async function previewIsland(page) {
+  await page.getByRole('button', { name:'AI 作品' }).click();
+  await expect(page.locator('#stageCap a')).toHaveAttribute('href', '#project/paige');
+  await page.locator('#stageNext').click();
+  await expect(page.locator('#stageCap a')).toHaveAttribute('href', '#project/resource-workshop');
+  await page.locator('#stageNext').click();
+  await expect(page.locator('#stageCap a')).toHaveAttribute('href', '#project/island');
+}
+
 async function expectIslandIntro(page) {
   await expect(page).toHaveURL(/#project\/island$/);
   await expect(page.locator('.island-essay h1')).toHaveText('造物岛');
@@ -42,14 +50,14 @@ async function expectIslandIntro(page) {
   await expect(page.locator('#detail-content iframe')).toHaveCount(0);
 }
 
-test('island introduction defers the scene, preserves it across languages and returns to the first card', async ({ page }) => {
+test('island introduction defers the scene, preserves it across languages and returns to the original island card', async ({ page }) => {
   const requests = await stubIsland(page);
   const card = page.locator('#stageTrack a[data-pos="0"]');
   const island = page.locator('#detail-content iframe[src="assets/island/index.html"]');
   await page.goto('/');
   await expect(page.locator('iframe')).toHaveCount(0);
-  await page.getByRole('button', { name: '现在 · AI', exact: true }).click();
-  await expect(page.locator('#stagePosition')).toHaveText('1 / 7');
+  await previewIsland(page);
+  await expect(page.locator('#stagePosition')).toHaveText('3 / 3');
   await expect(card).toHaveAttribute('href', '#project/island');
   await expect(page.locator('iframe')).toHaveCount(0);
   expect(requests).toHaveLength(0);
@@ -76,7 +84,7 @@ test('island introduction defers the scene, preserves it across languages and re
   await page.locator('#detailBack').click();
   await expect(page.locator('#stage')).toBeVisible();
   await expect(page.locator('iframe')).toHaveCount(0);
-  await expect(page.locator('#stagePosition')).toHaveText('1 / 7');
+  await expect(page.locator('#stagePosition')).toHaveText('3 / 3');
   await expect(card).toHaveAttribute('href', '#project/island');
   await expect(card).toBeFocused();
 });
@@ -129,11 +137,11 @@ test('return from a zoomed project restores its folder and leaves no stale dialo
   await expect(page.locator('#teamAiZoom')).toBeVisible();
   await page.goBack();
   await expect(page.locator('#stage')).toBeVisible();
-  await expect(page.locator('#stagePosition')).toHaveText('3 / 7');
+  await expect(page.locator('#stagePosition')).toHaveText('2 / 3');
   await expect(page.locator('#teamAiZoom')).not.toBeVisible();
   await page.locator('#stageClose').click();
   await expect(page.locator('dialog[open]')).toHaveCount(0);
-  await expect(page.getByRole('button', { name: '现在 · AI', exact: true })).toBeFocused();
+  await expect(page.getByRole('button', { name: 'AI 作品', exact: true })).toBeFocused();
 });
 
 test('language round trip remembers expanded content and reading position', async ({ page }) => {
@@ -151,10 +159,15 @@ test('language round trip remembers expanded content and reading position', asyn
 
 test('related article back restores the previous article rather than home', async ({ page }) => {
   await page.goto('/#project/paige');
-  const link = page.getByRole('link', { name: '指标篇', exact: true });
-  await link.scrollIntoViewIfNeeded();
-  const before = await link.evaluate(el => el.getBoundingClientRect().top);
+  const link = page.locator('.further-reading').getByRole('link', { name: /0 产出也会骗过指标/ });
+  // A click may scroll the link again after scrollIntoViewIfNeeded.
+  // Compare the actual point of departure with the same link on return.
+  await link.evaluate(el => el.addEventListener('click', () => {
+    window.metricsLinkTop = el.getBoundingClientRect().top;
+  }, { once:true, capture:true }));
   await link.click();
+  const before = await page.evaluate(() => window.metricsLinkTop);
+  expect(before).toBeGreaterThan(0);
   await expect(page).toHaveURL(/#project\/metrics$/);
   await page.locator('#detailBack').click();
   await expect(page).toHaveURL(/#project\/paige$/);
@@ -184,7 +197,7 @@ test('a returning English reader can manually copy WeChat when clipboard access 
 
 test('related links support a modified click and a real new tab', async ({ page, context }) => {
   await page.goto('/#project/paige');
-  const link = page.getByRole('link', { name: '指标篇', exact: true });
+  const link = page.locator('.further-reading').getByRole('link', { name: /0 产出也会骗过指标/ });
   await expect(link).toHaveAttribute('href', '#project/metrics');
   const newTabPromise = context.waitForEvent('page');
   await link.click({ modifiers: ['ControlOrMeta'] });
@@ -210,7 +223,7 @@ test('project entry works on the first click when separate JS requests are unava
   const requests = [];
   await page.route('**/assets/*.js', route => { requests.push(route.request().url()); return route.abort(); });
   await page.goto('/');
-  await page.getByRole('button', { name: '现在 · AI', exact: true }).click();
+  await previewIsland(page);
   await expect(page.locator('#stage')).toBeVisible();
   await page.locator('#stageTrack a[data-pos="0"]').click();
   await expect(page.locator('#page-detail')).toHaveClass(/active/);
@@ -251,7 +264,7 @@ test('Paige starts with compressed posters and does not download video before pl
 
 test('keyboard preview closes with Escape and pages fit their viewport', async ({ page }) => {
   await page.goto('/');
-  const folder = page.getByRole('button', { name: '现在 · AI', exact: true });
+  const folder = page.getByRole('button', { name: 'AI 作品', exact: true });
   await folder.press('Enter');
   await expect(page.locator('#stage')).toBeVisible();
   await page.keyboard.press('Escape');
@@ -316,7 +329,7 @@ test('a contents link can be shared, opened in a new tab and reloaded without lo
   await expectChapter(page, chapter);
   await page.locator('#detailBack').click();
   await expect(page.locator('#stage')).toBeVisible();
-  await expect(page.locator('#stagePosition')).toHaveText('3 / 7');
+  await expect(page.locator('#stagePosition')).toHaveText('2 / 3');
 });
 
 test('previously copied chapter IDs work in either language', async ({ page }) => {
@@ -351,7 +364,7 @@ test('island caption opens the introduction and a failed scene can be retried', 
     body: `<!doctype html><script>parent.postMessage({type:'island:${++attempts === 1 ? 'error' : 'ready'}'}, location.origin)</script>`,
   }));
   await page.goto('/#work');
-  await page.getByRole('button', { name:'现在 · AI' }).click();
+  await previewIsland(page);
   await page.getByRole('link', { name:/设计思路与体验/ }).click();
   await expectIslandIntro(page);
   expect(attempts).toBe(0);
@@ -364,7 +377,7 @@ test('island caption opens the introduction and a failed scene can be retried', 
   await expectIslandIntro(page);
   await page.goBack();
   await expect(page.locator('#stage')).toBeVisible();
-  await expect(page.locator('#stagePosition')).toHaveText('1 / 7');
+  await expect(page.locator('#stagePosition')).toHaveText('3 / 3');
 });
 
 test('old island notes links open the new first chapter', async ({ page }) => {

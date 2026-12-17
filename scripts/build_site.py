@@ -22,8 +22,13 @@ class Covers(HTMLParser):
         self.items = {}
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
-        if 'fd-card' in a.get('class', '').split() and a.get('data-id') and a.get('data-img'):
+        if not a.get('data-img'):
+            return
+        classes = a.get('class', '').split()
+        if 'fd-card' in classes and a.get('data-id'):
             self.items.setdefault(a['data-id'], a['data-img'])
+        if 'writing-link' in classes and a.get('href','').startswith('#project/'):
+            self.items[a['href'].split('/')[1]] = a['data-img']
 
 covers = Covers()
 covers.feed(original)

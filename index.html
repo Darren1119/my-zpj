@@ -21,7 +21,7 @@
 (() => {
   if (!location.hash.startsWith('#project/')) return;
   document.documentElement.classList.add('detail-entry');
-  const covers = {"harness":{"src":"assets/images/optimized/images/projects/harness/entry-1200.webp","srcset":"assets/images/optimized/images/projects/harness/entry-480.webp 480w, assets/images/optimized/images/projects/harness/entry-1200.webp 1200w, assets/images/optimized/images/projects/harness/entry-1726.webp 1726w"},"paige":{"src":"assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp","srcset":"assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-480.webp 480w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp 1200w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-2000.webp 2000w"},"metrics":{"src":"assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1200.webp","srcset":"assets/images/optimized/images/projects/paige/from-app/paige-spec-view-480.webp 480w, assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1200.webp 1200w, assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1280.webp 1280w"},"evals":{"src":"assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1200.webp","srcset":"assets/images/optimized/images/projects/paige/from-app/paige-flow-view-480.webp 480w, assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1200.webp 1200w, assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1280.webp 1280w"},"onvideo":{"src":"assets/images/optimized/images/projects/onvideo-card-1200.webp","srcset":"assets/images/optimized/images/projects/onvideo-card-480.webp 480w, assets/images/optimized/images/projects/onvideo-card-1200.webp 1200w, assets/images/optimized/images/projects/onvideo-card-1400.webp 1400w"},"babi":{"src":"assets/images/optimized/images/projects/babi-card-1200.webp","srcset":"assets/images/optimized/images/projects/babi-card-480.webp 480w, assets/images/optimized/images/projects/babi-card-1200.webp 1200w, assets/images/optimized/images/projects/babi-card-1400.webp 1400w"},"kslive":{"src":"assets/images/optimized/images/projects/videocloud/06-1200.webp","srcset":"assets/images/optimized/images/projects/videocloud/06-480.webp 480w, assets/images/optimized/images/projects/videocloud/06-1200.webp 1200w, assets/images/optimized/images/projects/videocloud/06-1400.webp 1400w"},"material":{"src":"assets/images/optimized/images/projects/material-card-1200.webp","srcset":"assets/images/optimized/images/projects/material-card-480.webp 480w, assets/images/optimized/images/projects/material-card-1200.webp 1200w, assets/images/optimized/images/projects/material-card-1400.webp 1400w"}};
+  const covers = {"paige":{"src":"assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp","srcset":"assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-480.webp 480w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp 1200w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-2000.webp 2000w"},"resource-workshop":{"src":"assets/images/optimized/images/articles/resource-workshop-20261104/09_shot03_generator-1008.webp","srcset":"assets/images/optimized/images/articles/resource-workshop-20261104/09_shot03_generator-480.webp 480w, assets/images/optimized/images/articles/resource-workshop-20261104/09_shot03_generator-1008.webp 1008w"},"onvideo":{"src":"assets/images/optimized/images/projects/onvideo-card-1200.webp","srcset":"assets/images/optimized/images/projects/onvideo-card-480.webp 480w, assets/images/optimized/images/projects/onvideo-card-1200.webp 1200w, assets/images/optimized/images/projects/onvideo-card-1400.webp 1400w"},"babi":{"src":"assets/images/optimized/images/projects/babi-card-1200.webp","srcset":"assets/images/optimized/images/projects/babi-card-480.webp 480w, assets/images/optimized/images/projects/babi-card-1200.webp 1200w, assets/images/optimized/images/projects/babi-card-1400.webp 1400w"},"kslive":{"src":"assets/images/optimized/images/projects/videocloud/06-1200.webp","srcset":"assets/images/optimized/images/projects/videocloud/06-480.webp 480w, assets/images/optimized/images/projects/videocloud/06-1200.webp 1200w, assets/images/optimized/images/projects/videocloud/06-1400.webp 1400w"},"material":{"src":"assets/images/optimized/images/projects/material-card-1200.webp","srcset":"assets/images/optimized/images/projects/material-card-480.webp 480w, assets/images/optimized/images/projects/material-card-1200.webp 1200w, assets/images/optimized/images/projects/material-card-1400.webp 1400w"},"harness":{"src":"assets/images/optimized/images/projects/harness/entry-1200.webp","srcset":"assets/images/optimized/images/projects/harness/entry-480.webp 480w, assets/images/optimized/images/projects/harness/entry-1200.webp 1200w, assets/images/optimized/images/projects/harness/entry-1726.webp 1726w"},"metrics":{"src":"assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1200.webp","srcset":"assets/images/optimized/images/projects/paige/from-app/paige-spec-view-480.webp 480w, assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1200.webp 1200w, assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1280.webp 1280w"},"evals":{"src":"assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1200.webp","srcset":"assets/images/optimized/images/projects/paige/from-app/paige-flow-view-480.webp 480w, assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1200.webp 1200w, assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1280.webp 1280w"}};
   const project = location.hash.split('/')[1];
   if (!Object.hasOwn(covers, project)) return;
   const cover = covers[project];
@@ -1037,9 +1037,6 @@ html:has(#teamAiZoom[open]),body:has(#teamAiZoom[open]){overflow:hidden;overscro
   *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 
-/* In the first folder the interactive project is the top sheet. */
-.fd-card[data-id="island"]{z-index:1;transform:translateY(-19%);--r:0deg;--fx:0%;--fr:0deg}
-.fd-cards:has([data-id="island"]) .fd-card:nth-child(7){--r:-5deg;--fx:-30%;--fr:-11deg}
 #stageCap a{color:#155e67;text-decoration:none;font-weight:550;padding:6px 0}
 #stageCap a:hover{text-decoration:underline;text-underline-offset:4px}
 #page-detail.island-detail{padding-top:48px;background:#fff;min-height:0}
@@ -1204,6 +1201,128 @@ main:has(.island-detail.active)+.site-footer{display:none}
   .island-switch button{font-size:13px}
   .island-comparison figcaption{min-height:5.25em}
 }
+
+/* Work and writing share a measure; only the two work collections use the stage. */
+#page-home{padding-top:48px}
+.mh{max-width:836px;padding:clamp(44px,6.4vw,82px) 32px 32px}
+.mh-head{margin-bottom:clamp(34px,4.2vw,54px)}
+.mh-name{font-size:clamp(28px,3vw,36px);line-height:1.26;letter-spacing:-.03em;font-weight:650;margin-bottom:12px}
+.mh-id{font-size:16px;line-height:1.75;max-width:39em;margin:0;text-wrap:balance}
+.mh-contact-quick{gap:0 32px;margin-top:11px}
+.mh-quick-link{align-items:center;font-size:14px}
+.mh-quick-link :is(.mh-quick-k,.mh-ct-hint){color:var(--secondary)}
+.mh-group{scroll-margin-top:76px}
+.mh-group + .mh-group{margin-top:clamp(54px,6.2vw,84px)}
+.mh-label,.further-reading h2{font:640 clamp(20px,1.85vw,23px)/1.45 var(--cn);letter-spacing:-.018em;color:var(--ink);margin:0 0 20px}
+#work .mh-label{margin-bottom:24px}
+.fd-grid{width:100%;max-width:none;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,5.6vw,60px);margin:0}
+.fd{padding-bottom:48px}
+.fd-box{aspect-ratio:1.58;isolation:isolate}
+.fd-back{inset:18% 0 0;background:linear-gradient(173deg,#eae6df,#d0cbc2);box-shadow:inset 0 1px 0 #f7f4ed,0 1px 2px #41342318}
+.fd-back::before{width:41%;height:18%;top:-11%;background:#eae6df}
+.fd-cards{pointer-events:none}
+.fd-card{bottom:19%;width:62%;margin-left:-31%;transform:translate(var(--rest-x),var(--rest-y)) rotate(var(--rest-r));transform-origin:50% 90%;border-radius:8px}
+.fd-card:nth-child(1){z-index:3;--rest-x:0%;--rest-y:-19%;--rest-r:-2deg;--fx:0%;--fr:0deg}
+.fd-card:nth-child(2){z-index:1;--rest-x:-16%;--rest-y:-11%;--rest-r:-10deg;--fx:-24%;--fr:-13deg}
+.fd-card:nth-child(3){z-index:2;--rest-x:17%;--rest-y:-13%;--rest-r:10deg;--fx:24%;--fr:13deg}
+.fd-card:nth-child(n+4){display:none}
+.fd:nth-child(2) .fd-card:first-child{--rest-r:2deg}
+.fd-card[data-id="island"] img{object-position:50% 50%}
+.fd-flap{height:47%;background:linear-gradient(178deg,#fffdf7a6,#eee9e0e8);border:1px solid #fff9;border-bottom-color:#cfc8bc66;backdrop-filter:blur(12px) saturate(1.3);-webkit-backdrop-filter:blur(12px) saturate(1.3);box-shadow:0 12px 17px -18px #2019104d,0 -4px 12px -8px #31292336}
+.fd-open{font:inherit;height:calc(100% + 48px);border-radius:14px}
+.fd-label{position:absolute;inset:auto 0 0;height:48px;align-items:center;padding-top:4px;font:560 16px/1.4 var(--cn);color:var(--ink);margin:0;letter-spacing:0}
+.fd-label em{font-size:13px;font-weight:400;font-variant-numeric:tabular-nums}
+.fd-box:has(.fd-open:focus-visible) .fd-card,.fd-box:hover .fd-card{transform:translate(var(--fx),-36%) rotate(var(--fr)) scale(.97)}
+.fd-box:has(.fd-open:focus-visible) .fd-card:first-child,.fd-box:hover .fd-card:first-child{transform:translateY(-44%)}
+.fd-open:active{opacity:.75}
+@media(hover:none){
+  .fd-box:hover .fd-card:nth-child(n){transform:translate(var(--rest-x),var(--rest-y)) rotate(var(--rest-r))}
+}
+.writing-head{display:flex;justify-content:space-between;align-items:center;gap:14px;margin-bottom:10px}
+.writing-head .mh-label{margin:0}
+#writingToggle{border:0;display:inline-flex;align-items:center;gap:12px;flex:none;cursor:pointer;min-height:44px;color:var(--secondary);background:none;font:500 14px/1.5 var(--cn);padding:0 4px 0 0}
+#writingToggle[aria-expanded="false"] .show-selected,#writingToggle[aria-expanded="true"] .show-all{display:none}
+#writingToggle::after{content:"";display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 1.4px 1.4px 0;transform:translateY(-2px) rotate(45deg)}
+#writingToggle[aria-expanded="true"]::after{transform:translateY(2px) rotate(-135deg)}
+#writingToggle:hover{color:var(--ink)}
+#writingList,.further-reading h2{border-bottom:1px solid var(--faint)}
+.writing-group h3{font-size:14px;line-height:1.65;font-weight:550;color:var(--secondary);margin:30px 0 10px}
+.writing-group:first-child h3{margin-top:18px}
+.writing-link{display:flex;align-items:center;justify-content:space-between;gap:18px;min-height:58px;padding:13px 3px 13px 0;font:500 16px/1.7 var(--cn);text-decoration:none;color:var(--ink);border-top:1px solid var(--faint);text-wrap:pretty;scroll-margin-top:68px}
+.writing-link::after{content:"";flex:none;display:block;width:18px;height:18px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg viewBox='0 0 20 20' fill='none' stroke='%23625d56' stroke-width='1.35' stroke-linecap='round' stroke-linejoin='round' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M4 16 15.5 4.5M5 4.5h10.5V15'/%3E%3C/svg%3E");transition:transform .2s ease}
+.writing-link:focus-visible,.writing-link:hover{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:#857d72}
+.writing-link:hover::after{transform:translate(2px,-2px)}
+.further-reading{margin-top:68px;border-bottom:1px solid var(--faint)}
+.further-reading h2{font-size:19px;border-bottom:none;margin-bottom:14px}
+.mh-about-p{font-size:15px;color:var(--secondary);max-width:43em}
+.mh-traits{margin:28px 0 48px;gap:24px 42px}
+.mh-about-p+.mh-traits{margin-top:32px}
+.mh-trait{border:0;border-top:1px solid var(--faint);border-radius:0;background:none;padding:15px 0 0}
+.mh-tr-k,.mh-exp-co,.mh-ct-v{font-size:15px}
+.mh-tr-v,.mh-exp-role{font-size:14px;line-height:1.8}
+.mh-exp-row{padding-block:14px}
+.mh-exp-time,.mh-ct-k{font-size:13px}
+.life-index{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.life-link{padding:0;border:0;background:none;font:500 14px/1.6 var(--cn);color:var(--ink);text-align:left;cursor:pointer}
+.life-link img{width:100%;aspect-ratio:5/4;height:auto;display:block;border-radius:8px;object-fit:cover;object-position:50% 46%;margin-bottom:10px}
+.life-link:hover span{text-decoration:underline;text-underline-offset:4px}
+.al-sec h3{scroll-margin-top:74px}
+.site-footer{margin-top:46px}
+@media(max-width:660px){
+  .mh{padding:40px 23px 18px}
+  .mh-contact-quick{gap:0 22px;margin-top:10px}
+  .mh-quick-link{gap:7px}
+  .mh-quick-k,.mh-ct-hint{font-size:12px}
+  .mh-navright{gap:9px}
+  .mh-navright a{padding:0 2px}
+  .mh-traits{grid-template-columns:1fr;gap:16px}
+  .life-index{grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 16px}
+  .fd-grid{gap:22px}
+  .fd-box{aspect-ratio:1.36}
+  .fd-card{bottom:24%;border-radius:5px}
+  .fd-label{font-size:14px;gap:5px}
+  .fd-label em{font-size:12px}
+  .fd-back,.fd-flap,.fd-open{border-radius:9px}
+  .fd-back::before{border-radius:7px 9px 0 0}
+  .fd-flap{backdrop-filter:blur(6px) saturate(1.4);-webkit-backdrop-filter:blur(6px) saturate(1.4)}
+  #work .mh-label{margin-bottom:16px}
+  .mh-group+.mh-group{margin-top:42px}
+  .writing-link{min-height:56px;gap:12px;padding:14px 1px 14px 0}
+  .writing-link::after{width:15px;height:15px}
+  .writing-head{margin-bottom:5px}
+  #writingToggle{gap:8px;font-size:13px}
+  .mh-label,.further-reading h2{font-size:19px}
+  .mh-id,.mh-about-p{font-size:15px}
+  .mh-id span{display:block}
+}
+@media(max-width:440px){
+  nav{padding-inline:16px}
+  .mh-contact-quick{justify-content:flex-start;gap:0 18px}
+  .mh-quick-link{gap:6px}
+  .mh-quick-v{font-size:13px}
+  .mh-quick-link .mh-ct-hint{margin-left:0;font-size:11px}
+  html[lang="en"] .mh-navright{gap:7px}
+  html[lang="en"] .mh-navright a{font-size:12px;padding-inline:1px}
+  html[lang="en"] .mh-label{font-size:18px}
+  html[lang="en"] .fd-label{font-size:13px;gap:4px}
+}
+@media(max-width:374px){
+  .mh{padding-inline:16px}
+  nav{padding-inline:10px}
+  .mh-navright,html[lang="en"] .mh-navright{gap:5px}
+  html[lang="en"] .mh-navright a{font-size:11.5px}
+  .mh-navright a{padding-inline:1px}
+  .mh-contact-quick{gap:0 12px}
+  .fd-grid{gap:18px}
+  .fd-label{font-size:13px;gap:4px}
+  html[lang="en"] .fd-label{font-size:12px}
+  html[lang="en"] .writing-head{gap:6px}
+  html[lang="en"] .writing-head .mh-label{font-size:16px}
+  html[lang="en"] #writingToggle{font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .writing-link::after{transition:none}
+}
 </style>
 </head>
 <body>
@@ -1219,7 +1338,7 @@ main:has(.island-detail.active)+.site-footer{display:none}
     <li><a href="#" onclick="showPage('human');return false" data-page="human">Human</a></li>
   </ul>
   <div class="nav-right">
-    <div class="mh-navright"><a href="#work" data-zh="作品" data-en="Work">作品</a><a href="#about" data-zh="关于" data-en="About">关于</a><a href="#contact" data-zh="联系" data-en="Contact">联系</a><button class="lang-toggle" id="langBtn">EN</button></div>
+    <div class="mh-navright"><a href="#work" data-zh="作品" data-en="Work">作品</a><a href="#writing" data-zh="写作" data-en="Writing">写作</a><a href="#about" data-zh="关于" data-en="About">关于</a><a href="#contact" data-zh="联系" data-en="Contact">联系</a><button class="lang-toggle" id="langBtn">EN</button></div>
     <button class="nav-toggle" id="navToggle" aria-label="菜单" aria-expanded="false" data-aria-label-zh="菜单" data-aria-label-en="Menu">☰</button>
   </div>
 </nav>
@@ -1230,54 +1349,71 @@ main:has(.island-detail.active)+.site-footer{display:none}
   <div class="mh">
     <header class="mh-head">
       <h1 class="mh-name" data-zh="谢松伦" data-en="Xie Songlun">谢松伦</h1>
-      <p class="mh-id" data-zh="产品设计师。10 年 B 端复杂系统设计，长处在体验与应用。" data-en="Product designer. Ten years in complex B2B systems, strongest at experience and application.">产品设计师。10 年 B 端复杂系统设计，长处在体验与应用。</p>
-      <a class="mh-work-link" href="#work" data-zh="查看作品 ↓" data-en="View selected work ↓">查看作品 ↓</a>
-      <p class="mh-bio" data-zh="在模型能力快速迭代的背景下，设计需要回答的问题正在发生变化：什么该交给生成，什么必须被约束，结果如何被评价和复用。" data-en="As model capabilities evolve rapidly, the questions design needs to answer are changing: what should be generated, what must be constrained, and how should results be evaluated and reused.">在模型能力快速迭代的背景下，设计需要回答的问题正在发生变化：什么该交给生成，什么必须被约束，结果如何被评价和复用。</p>
-      <p class="mh-bio" data-zh="这种方法目前被用在设计团队的 AI 原型生成，以及分布式运营的物料生产与验收中。前者关注想法如何快速变成可讨论的方案，后者关注生成结果如何在规范与数据约束下保持稳定。" data-en="This approach is currently being applied to AI prototyping for design teams and the production and review of creative assets by distributed operations teams. The former focuses on quickly turning ideas into proposals that people can discuss; the latter focuses on keeping generated results consistent under design standards and data constraints.">这种方法目前被用在设计团队的 AI 原型生成，以及分布式运营的物料生产与验收中。前者关注想法如何快速变成可讨论的方案，后者关注生成结果如何在规范与数据约束下保持稳定。</p>
-
+      <p class="mh-id" data-zh="产品设计师。10 年 B 端复杂系统设计，&lt;span&gt;长处在体验与应用。&lt;/span&gt;" data-en="Product designer. Ten years in complex B2B systems, strongest at experience and application.">产品设计师。10 年 B 端复杂系统设计，<span>长处在体验与应用。</span></p>
       <div class="mh-contact-quick" role="group" aria-label="联系" data-aria-label-zh="联系" data-aria-label-en="Contact">
         <a class="mh-quick-link" href="tel:+8613683301659"><span class="mh-quick-k" data-zh="电话" data-en="Phone">电话</span><span class="mh-quick-v">+86 136 8330 1659</span></a>
         <button class="mh-quick-link" type="button" data-copy="opposite_way"><span class="mh-quick-k" data-zh="微信" data-en="WeChat">微信</span><span class="mh-quick-v">opposite_way</span><span class="mh-ct-hint" data-zh="复制" data-en="Copy" aria-live="polite">复制</span></button>
       </div>
     </header>
-    <div class="fd-grid" id="work">
+    <section class="mh-group" id="work">
+      <h2 class="mh-label" data-zh="作品" data-en="Work">作品</h2>
+      <div class="fd-grid">
       <div class="fd">
-        <div class="fd-box"><button class="fd-open" type="button" aria-haspopup="dialog" aria-label="现在 · AI" data-aria-label-zh="现在 · AI" data-aria-label-en="Now · AI"></button>
+        <div class="fd-box"><button class="fd-open" type="button" aria-haspopup="dialog" aria-label="AI 作品" data-aria-label-zh="AI 作品" data-aria-label-en="AI Projects"><span class="fd-label" aria-hidden="true"><span data-zh="AI 作品" data-en="AI Projects">AI 作品</span><em>3</em></span></button>
           <div class="fd-back"></div>
-          <div class="fd-cards" aria-hidden="true"><span class="fd-card" data-id="island" data-img="assets/images/optimized/images/projects/island/coast-1280.webp" data-czh="造物岛 · 一张可以逛的组织架构图" data-cen="Makers’ Island · An explorable org chart" data-tzh="3D 互动作品" data-ten="Interactive 3D"><img src="assets/images/optimized/images/projects/island/coast-480.webp" width="480" height="300" decoding="async" loading="lazy" alt=""></span><span class="fd-card fd-note" data-id="signal-ai-team" data-czh="设计团队需要怎样的 AI 工具" data-cen="What AI Tools Does a Design Team Need?" data-tzh="AI 与团队工作" data-ten="AI &amp; Teamwork"><span class="fd-note-t" data-zh="设计团队需要怎样的 AI 工具" data-en="What AI Tools Does a Design Team Need?">设计团队需要怎样的 AI 工具</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-id="resource-workshop" data-czh="资源位工坊 · 设计如何影响千里之外" data-cen="Creative Workshop · Designing Across Distance" data-tzh="AI 实践" data-ten="AI Practice"><span class="fd-note-t" data-zh="资源位工坊 · 设计如何影响千里之外" data-en="Creative Workshop · Designing Across Distance">资源位工坊 · 设计如何影响千里之外</span><span class="fd-note-lines"></span></span><span class="fd-card" data-id="harness" data-img="assets/images/projects/harness/entry.jpg" data-czh="AI 替你干活的时候，界面该说什么" data-cen="While AI Works for You, What Should the Screen Say" data-tzh="体验研究" data-ten="UX Study"><img alt="AI 替你干活的时候，界面该说什么" loading="lazy" data-alt-zh="AI 替你干活的时候，界面该说什么" data-alt-en="While AI Works for You, What Should the Screen Say" data-media-original="assets/images/projects/harness/entry.jpg" src="assets/images/optimized/images/projects/harness/entry-1200.webp" width="1726" height="970" decoding="async" srcset="assets/images/optimized/images/projects/harness/entry-480.webp 480w, assets/images/optimized/images/projects/harness/entry-1200.webp 1200w, assets/images/optimized/images/projects/harness/entry-1726.webp 1726w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-id="paige" data-img="assets/images/projects/paige/covers/paige-cover-depth-v2.png" data-czh="Paige 这一年，从手动配页面到 AI 按需求做设计" data-cen="A Year of Paige · From Configuration to AI Design" data-tzh="自研工具" data-ten="Solo Build"><img alt="Paige 这一年，从手动配页面到 AI 按需求做设计" loading="lazy" data-alt-zh="Paige 这一年，从手动配页面到 AI 按需求做设计" data-alt-en="A Year of Paige · From Configuration to AI Design" data-media-original="assets/images/projects/paige/covers/paige-cover-depth-v2.png" src="assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp" width="2000" height="1600" decoding="async" srcset="assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-480.webp 480w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp 1200w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-2000.webp 2000w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-id="metrics" data-img="assets/images/projects/paige/from-app/paige-spec-view.jpg" data-czh="Paige 评测：0 产出也会骗过指标" data-cen="Paige Evals: When Zero Output Misleads Metrics" data-tzh="评测" data-ten="Evals"><img alt="Paige 评测：0 产出也会骗过指标" loading="lazy" data-alt-zh="Paige 评测：0 产出也会骗过指标" data-alt-en="Paige Evals: When Zero Output Misleads Metrics" data-media-original="assets/images/projects/paige/from-app/paige-spec-view.jpg" src="assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1200.webp" width="1280" height="720" decoding="async" srcset="assets/images/optimized/images/projects/paige/from-app/paige-spec-view-480.webp 480w, assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1200.webp 1200w, assets/images/optimized/images/projects/paige/from-app/paige-spec-view-1280.webp 1280w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-id="evals" data-img="assets/images/projects/paige/from-app/paige-flow-view.jpg" data-czh="用考题集探索设计稿识别如何提升" data-cen="Using a Benchmark to Improve Design-file Recognition" data-tzh="评测" data-ten="Evals"><img alt="用考题集探索设计稿识别如何提升" loading="lazy" data-alt-zh="用考题集探索设计稿识别如何提升" data-alt-en="Using a Benchmark to Improve Design-file Recognition" data-media-original="assets/images/projects/paige/from-app/paige-flow-view.jpg" src="assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1200.webp" width="1280" height="720" decoding="async" srcset="assets/images/optimized/images/projects/paige/from-app/paige-flow-view-480.webp 480w, assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1200.webp 1200w, assets/images/optimized/images/projects/paige/from-app/paige-flow-view-1280.webp 1280w" sizes="(max-width: 640px) 45vw, 320px"></span></div>
+          <div class="fd-cards" aria-hidden="true">
+            <span class="fd-card" data-id="paige" data-img="assets/images/projects/paige/covers/paige-cover-depth-v2.png" data-czh="Paige · 从需求生成可交互的 B 端原型" data-cen="Paige · From a brief to an interactive B2B prototype" data-tzh="自研工具" data-ten="Solo Build"><img alt="Paige 这一年，从手动配页面到 AI 按需求做设计" loading="lazy" data-alt-zh="Paige 这一年，从手动配页面到 AI 按需求做设计" data-alt-en="A Year of Paige · From Configuration to AI Design" data-media-original="assets/images/projects/paige/covers/paige-cover-depth-v2.png" src="assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp" width="2000" height="1600" decoding="async" srcset="assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-480.webp 480w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-1200.webp 1200w, assets/images/optimized/images/projects/paige/covers/paige-cover-depth-v2-2000.webp 2000w" sizes="(max-width: 640px) 45vw, 320px"></span>
+            <span class="fd-card" data-id="resource-workshop" data-img="assets/images/articles/resource-workshop-20261104/09_shot03_generator.png" data-czh="资源位工坊 · 全球运营物料的生成与验收" data-cen="Creative Workshop · Creating and reviewing campaign assets" data-tzh="AI 实践" data-ten="AI Practice"><img src="assets/images/optimized/images/articles/resource-workshop-20261104/09_shot03_generator-480.webp" alt="" loading="lazy" decoding="async" width="1008" height="648"></span>
+            <span class="fd-card" data-id="island" data-img="assets/images/optimized/images/projects/island/coast-1280.webp" data-czh="造物岛 · 一张可以逛的组织架构图" data-cen="Makers’ Island · An explorable org chart" data-tzh="3D 互动作品" data-ten="Interactive 3D"><img src="assets/images/optimized/images/projects/island/coast-480.webp" width="480" height="300" decoding="async" loading="lazy" alt=""></span>
+          </div>
           <div class="fd-flap"></div>
         </div>
-        <p class="fd-label"><span data-zh="现在 · AI" data-en="Now · AI">现在 · AI</span><em>7</em></p>
       </div>
       <div class="fd">
-        <div class="fd-box"><button class="fd-open" type="button" aria-haspopup="dialog" aria-label="复杂 B 端产品" data-aria-label-zh="复杂 B 端产品" data-aria-label-en="Complex B2B Products"></button>
+        <div class="fd-box"><button class="fd-open" type="button" aria-haspopup="dialog" aria-label="复杂 B 端产品" data-aria-label-zh="复杂 B 端产品" data-aria-label-en="B2B Products"><span class="fd-label" aria-hidden="true"><span data-zh="复杂 B 端产品" data-en="B2B Products">复杂 B 端产品</span><em>5+</em></span></button>
           <div class="fd-back"></div>
           <div class="fd-cards" aria-hidden="true"><span class="fd-card" data-id="onvideo" data-img="assets/images/projects/onvideo-card.jpg" data-czh="快手云剪 Onvideo — 从 0 到 1" data-cen="Kuaishou Onvideo — 0 to 1 Rebuild" data-tzh="快手" data-ten="Kuaishou"><img alt="快手云剪 Onvideo — 从 0 到 1" loading="lazy" data-alt-zh="快手云剪 Onvideo — 从 0 到 1" data-alt-en="Kuaishou Onvideo — 0 to 1 Rebuild" data-media-original="assets/images/projects/onvideo-card.jpg" src="assets/images/optimized/images/projects/onvideo-card-1200.webp" width="1400" height="788" decoding="async" srcset="assets/images/optimized/images/projects/onvideo-card-480.webp 480w, assets/images/optimized/images/projects/onvideo-card-1200.webp 1200w, assets/images/optimized/images/projects/onvideo-card-1400.webp 1400w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-id="babi" data-img="assets/images/projects/babi-card.jpg" data-czh="BABI 经营分析平台重构" data-cen="BABI Analytics Platform Rebuild" data-tzh="字节跳动" data-ten="ByteDance"><img alt="BABI 经营分析平台重构" loading="lazy" data-alt-zh="BABI 经营分析平台重构" data-alt-en="BABI Analytics Platform Rebuild" data-media-original="assets/images/projects/babi-card.jpg" src="assets/images/optimized/images/projects/babi-card-1200.webp" width="1400" height="775" decoding="async" srcset="assets/images/optimized/images/projects/babi-card-480.webp 480w, assets/images/optimized/images/projects/babi-card-1200.webp 1200w, assets/images/optimized/images/projects/babi-card-1400.webp 1400w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-id="kslive" data-img="assets/images/projects/videocloud/06.jpg" data-czh="直播工作室与多媒体产品设计" data-cen="Live Studio &amp; Multimedia Product Design" data-tzh="快手" data-ten="Kuaishou"><img alt="直播工作室与多媒体产品设计" loading="lazy" data-alt-zh="直播工作室与多媒体产品设计" data-alt-en="Live Studio &amp; Multimedia Product Design" data-media-original="assets/images/projects/videocloud/06.jpg" src="assets/images/optimized/images/projects/videocloud/06-1200.webp" width="1400" height="787" decoding="async" srcset="assets/images/optimized/images/projects/videocloud/06-480.webp 480w, assets/images/optimized/images/projects/videocloud/06-1200.webp 1200w, assets/images/optimized/images/projects/videocloud/06-1400.webp 1400w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-id="material" data-img="assets/images/projects/material-card.jpg" data-czh="多媒体中台物料库建设" data-cen="Multimedia Component Library" data-tzh="火山引擎" data-ten="Volcano Engine"><img alt="多媒体中台物料库建设" loading="lazy" data-alt-zh="多媒体中台物料库建设" data-alt-en="Multimedia Component Library" data-media-original="assets/images/projects/material-card.jpg" src="assets/images/optimized/images/projects/material-card-1200.webp" width="1400" height="1031" decoding="async" srcset="assets/images/optimized/images/projects/material-card-480.webp 480w, assets/images/optimized/images/projects/material-card-1200.webp 1200w, assets/images/optimized/images/projects/material-card-1400.webp 1400w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card fd-note" data-id="videocloud" data-czh="视频云基础体验优化" data-cen="Video Cloud UX Optimization" data-tzh="火山引擎" data-ten="Volcano Engine"><span class="fd-note-t" data-zh="视频云基础体验优化 · 600+" data-en="Video Cloud UX · 600+ Issues">视频云基础体验优化 · 600+</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-href="https://www.yuque.com/dacaibao/zakds2?#" data-czh="旧版作品集" data-cen="Previous Portfolio" data-tzh="动效视频与更完整的项目细节" data-ten="Motion demos and fuller project details"><span class="fd-note-t" data-zh="旧版作品集 ↗" data-en="Previous Portfolio ↗">旧版作品集 ↗</span><span class="fd-note-lines"></span></span></div>
           <div class="fd-flap"></div>
         </div>
-        <p class="fd-label"><span data-zh="复杂 B 端产品" data-en="Complex B2B Products">复杂 B 端产品</span><em>5 +</em></p>
       </div>
-      <div class="fd">
-        <div class="fd-box"><button class="fd-open" type="button" aria-haspopup="dialog" aria-label="写作" data-aria-label-zh="写作" data-aria-label-en="Writing"></button>
-          <div class="fd-back"></div>
-          <div class="fd-cards" aria-hidden="true"><span class="fd-card fd-note" data-id="signal-ai-team" data-czh="设计团队需要怎样的 AI 工具" data-cen="What AI Tools Does a Design Team Need?" data-tzh="AI 与团队工作" data-ten="AI &amp; Teamwork"><span class="fd-note-t" data-zh="设计团队需要怎样的 AI 工具" data-en="What AI Tools Does a Design Team Need?">设计团队需要怎样的 AI 工具</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-id="signal-agents" data-czh="针对 CC 和 codex 的真实对比" data-cen="CC vs codex, for real" data-tzh="写作" data-ten="Writing"><span class="fd-note-t" data-zh="针对 CC 和 codex 的真实对比" data-en="CC vs codex, for real">针对 CC 和 codex 的真实对比</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-id="signal-audit" data-czh="通过不等于做对" data-cen="Passing Isn't Being Right" data-tzh="写作" data-ten="Writing"><span class="fd-note-t" data-zh="通过不等于做对" data-en="Passing Isn&#x27;t Being Right">通过不等于做对</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-id="signal-reliability" data-czh="一个看不见的提交按钮" data-cen="The Invisible Submit Button" data-tzh="写作" data-ten="Writing"><span class="fd-note-t" data-zh="一个看不见的提交按钮" data-en="The Invisible Submit Button">一个看不见的提交按钮</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-id="signal-reuse" data-czh="我为什么没自研 JSON 解析" data-cen="Why I Didn't Build JSON Parsing" data-tzh="写作" data-ten="Writing"><span class="fd-note-t" data-zh="我为什么没自研 JSON 解析" data-en="Why I Didn&#x27;t Build JSON Parsing">我为什么没自研 JSON 解析</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-id="signal-discipline" data-czh="我动了不该动的那层" data-cen="The Layer I Shouldn't Have Touched" data-tzh="写作" data-ten="Writing"><span class="fd-note-t" data-zh="我动了不该动的那层" data-en="The Layer I Shouldn&#x27;t Have Touched">我动了不该动的那层</span><span class="fd-note-lines"></span></span><span class="fd-card fd-note" data-id="signal-agent" data-czh="Paige 读 PRD 为什么要回路" data-cen="Why Paige Reads PRDs as a Loop" data-tzh="写作" data-ten="Writing"><span class="fd-note-t" data-zh="Paige 读 PRD 为什么要回路" data-en="Why Paige Reads PRDs as a Loop">Paige 读 PRD 为什么要回路</span><span class="fd-note-lines"></span></span></div>
-          <div class="fd-flap"></div>
-        </div>
-        <p class="fd-label"><span data-zh="写作" data-en="Writing">写作</span><em>7</em></p>
       </div>
-      <div class="fd">
-        <div class="fd-box" data-album="life"><button class="fd-open" type="button" aria-haspopup="dialog" aria-label="生活" data-aria-label-zh="生活" data-aria-label-en="Life"></button>
-          <div class="fd-back"></div>
-          <div class="fd-cards" aria-hidden="true"><span class="fd-card fd-note" data-czh="下厨" data-cen="Cooking"><span class="fd-note-t" data-zh="下厨" data-en="Cooking">下厨</span><span class="fd-note-lines"></span></span><span class="fd-card" data-img="assets/images/human/meals.jpg" data-czh="一日三餐" data-cen="Three meals a day" data-tzh="下厨" data-ten="Cooking"><img alt="一日三餐" loading="lazy" data-alt-zh="一日三餐" data-alt-en="Three meals a day" data-media-original="assets/images/human/meals.jpg" src="assets/images/optimized/images/human/meals-1280.webp" width="3024" height="4032" decoding="async" srcset="assets/images/optimized/images/human/meals-480.webp 480w, assets/images/optimized/images/human/meals-1280.webp 1280w, assets/images/optimized/images/human/meals-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/ribs.jpg" data-czh="超级好吃的手撕肋排" data-cen="Pull-apart ribs, seriously good" data-tzh="下厨" data-ten="Cooking"><img alt="超级好吃的手撕肋排" loading="lazy" data-alt-zh="超级好吃的手撕肋排" data-alt-en="Pull-apart ribs, seriously good" data-media-original="assets/images/human/ribs.jpg" src="assets/images/optimized/images/human/ribs-1280.webp" width="3024" height="4032" decoding="async" srcset="assets/images/optimized/images/human/ribs-480.webp 480w, assets/images/optimized/images/human/ribs-1280.webp 1280w, assets/images/optimized/images/human/ribs-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/ciabatta.jpg" data-czh="有一阵很喜欢做恰巴塔" data-cen="The ciabatta phase" data-tzh="下厨" data-ten="Cooking"><img alt="有一阵很喜欢做恰巴塔" loading="lazy" data-alt-zh="有一阵很喜欢做恰巴塔" data-alt-en="The ciabatta phase" data-media-original="assets/images/human/ciabatta.jpg" src="assets/images/optimized/images/human/ciabatta-1280.webp" width="1440" height="1080" decoding="async" srcset="assets/images/optimized/images/human/ciabatta-480.webp 480w, assets/images/optimized/images/human/ciabatta-1280.webp 1280w, assets/images/optimized/images/human/ciabatta-1440.webp 1440w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card fd-note" data-czh="调酒与茶" data-cen="Drinks & Tea"><span class="fd-note-t" data-zh="调酒与茶" data-en="Drinks & Tea">调酒与茶</span><span class="fd-note-lines"></span></span><span class="fd-card" data-img="assets/images/human/gin-tonic.jpg" data-czh="最爱的 Gin Tonic" data-cen="The beloved gin and tonic" data-tzh="调酒与茶" data-ten="Drinks & Tea"><img alt="最爱的 Gin Tonic" loading="lazy" data-alt-zh="最爱的 Gin Tonic" data-alt-en="The beloved gin and tonic" data-media-original="assets/images/human/gin-tonic.jpg" src="assets/images/optimized/images/human/gin-tonic-1280.webp" width="4032" height="3024" decoding="async" srcset="assets/images/optimized/images/human/gin-tonic-480.webp 480w, assets/images/optimized/images/human/gin-tonic-1280.webp 1280w, assets/images/optimized/images/human/gin-tonic-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/tea-dusk.jpg" data-czh="茶酒 · 东方暮色" data-cen="Tea cocktail · Oriental dusk" data-tzh="调酒与茶" data-ten="Drinks & Tea"><img alt="茶酒 · 东方暮色" loading="lazy" data-alt-zh="茶酒 · 东方暮色" data-alt-en="Tea cocktail · Oriental dusk" data-media-original="assets/images/human/tea-dusk.jpg" src="assets/images/optimized/images/human/tea-dusk-1152.webp" width="1152" height="864" decoding="async" srcset="assets/images/optimized/images/human/tea-dusk-480.webp 480w, assets/images/optimized/images/human/tea-dusk-1152.webp 1152w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/whisky-cert.jpg" data-czh="Whisky 课程证书" data-cen="Whisky course certificate" data-tzh="调酒与茶" data-ten="Drinks & Tea"><img alt="Whisky 课程证书" loading="lazy" data-alt-zh="Whisky 课程证书" data-alt-en="Whisky course certificate" data-media-original="assets/images/human/whisky-cert.jpg" src="assets/images/optimized/images/human/whisky-cert-1080.webp" width="1080" height="1350" decoding="async" srcset="assets/images/optimized/images/human/whisky-cert-480.webp 480w, assets/images/optimized/images/human/whisky-cert-1080.webp 1080w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/bartender-meet.jpg" data-czh="调酒师聚会" data-cen="Bartender meetup" data-tzh="调酒与茶" data-ten="Drinks & Tea"><img alt="调酒师聚会" loading="lazy" data-alt-zh="调酒师聚会" data-alt-en="Bartender meetup" data-media-original="assets/images/human/bartender-meet.jpg" src="assets/images/optimized/images/human/bartender-meet-850.webp" width="850" height="566" decoding="async" srcset="assets/images/optimized/images/human/bartender-meet-480.webp 480w, assets/images/optimized/images/human/bartender-meet-850.webp 850w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card fd-note" data-czh="旅行" data-cen="Travel"><span class="fd-note-t" data-zh="旅行" data-en="Travel">旅行</span><span class="fd-note-lines"></span></span><span class="fd-card" data-img="assets/images/human/travel-jp-temple.jpg" data-czh="日本 · 寺庙" data-cen="Japan · Temple" data-tzh="旅行" data-ten="Travel"><img alt="日本 · 寺庙" loading="lazy" data-alt-zh="日本 · 寺庙" data-alt-en="Japan · Temple" data-media-original="assets/images/human/travel-jp-temple.jpg" src="assets/images/optimized/images/human/travel-jp-temple-1280.webp" width="4032" height="3024" decoding="async" srcset="assets/images/optimized/images/human/travel-jp-temple-480.webp 480w, assets/images/optimized/images/human/travel-jp-temple-1280.webp 1280w, assets/images/optimized/images/human/travel-jp-temple-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/travel-jp-nara.jpg" data-czh="奈良 · 小鹿" data-cen="Nara · Deer" data-tzh="旅行" data-ten="Travel"><img alt="奈良 · 小鹿" loading="lazy" data-alt-zh="奈良 · 小鹿" data-alt-en="Nara · Deer" data-media-original="assets/images/human/travel-jp-nara.jpg" src="assets/images/optimized/images/human/travel-jp-nara-1280.webp" width="4032" height="3024" decoding="async" srcset="assets/images/optimized/images/human/travel-jp-nara-480.webp 480w, assets/images/optimized/images/human/travel-jp-nara-1280.webp 1280w, assets/images/optimized/images/human/travel-jp-nara-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/travel-th-similan.jpg" data-czh="泰国 · 斯米兰群岛" data-cen="Thailand · Similan" data-tzh="旅行" data-ten="Travel"><img alt="泰国 · 斯米兰群岛" loading="lazy" data-alt-zh="泰国 · 斯米兰群岛" data-alt-en="Thailand · Similan" data-media-original="assets/images/human/travel-th-similan.jpg" src="assets/images/optimized/images/human/travel-th-similan-1280.webp" width="4032" height="3024" decoding="async" srcset="assets/images/optimized/images/human/travel-th-similan-480.webp 480w, assets/images/optimized/images/human/travel-th-similan-1280.webp 1280w, assets/images/optimized/images/human/travel-th-similan-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/travel-sicily.jpg" data-czh="意大利 · 西西里" data-cen="Italy · Sicily" data-tzh="旅行" data-ten="Travel"><img alt="意大利 · 西西里" loading="lazy" data-alt-zh="意大利 · 西西里" data-alt-en="Italy · Sicily" data-media-original="assets/images/human/travel-sicily.jpg" src="assets/images/optimized/images/human/travel-sicily-1280.webp" width="1920" height="1080" decoding="async" srcset="assets/images/optimized/images/human/travel-sicily-480.webp 480w, assets/images/optimized/images/human/travel-sicily-1280.webp 1280w, assets/images/optimized/images/human/travel-sicily-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card fd-note" data-czh="影视" data-cen="Film & TV"><span class="fd-note-t" data-zh="影视" data-en="Film & TV">影视</span><span class="fd-note-lines"></span></span><span class="fd-card" data-img="assets/images/human/soldiers-sortie.webp" data-czh="士兵突击" data-cen="Soldiers Sortie" data-tzh="影视" data-ten="Film & TV"><img alt="士兵突击" loading="lazy" data-alt-zh="士兵突击" data-alt-en="Soldiers Sortie" data-media-original="assets/images/human/soldiers-sortie.webp" src="assets/images/optimized/images/human/soldiers-sortie-1280.webp" width="3840" height="2160" decoding="async" srcset="assets/images/optimized/images/human/soldiers-sortie-480.webp 480w, assets/images/optimized/images/human/soldiers-sortie-1280.webp 1280w, assets/images/optimized/images/human/soldiers-sortie-1920.webp 1920w" sizes="(max-width: 640px) 45vw, 320px"></span><span class="fd-card" data-img="assets/images/human/forrest-gump.webp" data-czh="阿甘正传" data-cen="Forrest Gump" data-tzh="影视" data-ten="Film & TV"><img alt="阿甘正传" loading="lazy" data-alt-zh="阿甘正传" data-alt-en="Forrest Gump" data-media-original="assets/images/human/forrest-gump.webp" src="assets/images/optimized/images/human/forrest-gump-1000.webp" width="1000" height="1500" decoding="async" srcset="assets/images/optimized/images/human/forrest-gump-480.webp 480w, assets/images/optimized/images/human/forrest-gump-1000.webp 1000w" sizes="(max-width: 640px) 45vw, 320px"></span></div>
-          <div class="fd-flap"></div>
-        </div>
-        <p class="fd-label"><span data-zh="生活" data-en="Life">生活</span><em data-zh="4 类" data-en="4 categories">4 类</em></p>
+    </section>
+    <section class="mh-group" id="writing" aria-labelledby="writingTitle">
+      <div class="writing-head">
+        <h2 id="writingTitle" class="mh-label" data-zh="研究与写作" data-en="Research &amp; writing">研究与写作</h2>
+        <button id="writingToggle" type="button" aria-controls="writingList" aria-expanded="false">
+          <span class="show-all"></span>
+          <span class="show-selected" data-zh="只看精选" data-en="Show highlights">只看精选</span>
+        </button>
       </div>
-    </div>
+      <div id="writingList">
+        <section class="writing-group">
+          <h3 data-zh="AI 与设计" data-en="AI and design">AI 与设计</h3>
+          <a class="writing-link" href="#project/signal-ai-team" data-featured><span>设计团队需要怎样的 AI 工具</span></a>
+          <a class="writing-link" href="#project/harness" data-img="assets/images/projects/harness/entry.jpg" data-featured><span>AI 替你干活的时候，界面该说什么</span></a>
+          <a class="writing-link" href="#project/signal-agents"><span>针对 CC 和 codex 的真实对比</span></a>
+        </section>
+        <section class="writing-group">
+          <h3 data-zh="研究与实验" data-en="Research and experiments">研究与实验</h3>
+          <a class="writing-link" href="#project/metrics" data-img="assets/images/projects/paige/from-app/paige-spec-view.jpg" data-featured><span>Paige 评测：0 产出也会骗过指标</span></a>
+          <a class="writing-link" href="#project/evals" data-img="assets/images/projects/paige/from-app/paige-flow-view.jpg" data-featured><span>用考题集探索设计稿识别如何提升</span></a>
+        </section>
+        <section class="writing-group">
+          <h3 data-zh="开发手记" data-en="Development notes">开发手记</h3>
+          <a class="writing-link" href="#project/signal-audit"><span>通过不等于做对</span></a>
+          <a class="writing-link" href="#project/signal-reliability"><span>一个看不见的提交按钮</span></a>
+          <a class="writing-link" href="#project/signal-reuse"><span>我为什么没自研 JSON 解析</span></a>
+          <a class="writing-link" href="#project/signal-discipline"><span>我动了不该动的那层</span></a>
+          <a class="writing-link" href="#project/signal-agent"><span>Paige 读 PRD 为什么要回路</span></a>
+        </section>
+      </div>
+    </section>
     <section class="mh-group mh-about" id="about">
       <h2 class="mh-label" data-zh="关于" data-en="About">关于</h2>
       <p class="mh-about-p" data-zh="我做了 10 年企业级产品设计，主要负责桌面端的复杂系统，先后就职于滴滴国际、字节跳动火山引擎和快手。参与的项目以 0 到 1 的新产品为主，也负责过几套老系统的重构。目前已申请专利 15 项以上，其中 2 项为发明专利。" data-en="I have spent 10 years designing enterprise products, mainly complex desktop systems, at DiDi International, ByteDance Volcano Engine, and Kuaishou. Most of my projects involved building new products from scratch, alongside redesigning several existing systems. I have filed 15+ patent applications, including two for inventions.">我做了 10 年企业级产品设计，主要负责桌面端的复杂系统，先后就职于滴滴国际、字节跳动火山引擎和快手。参与的项目以 0 到 1 的新产品为主，也负责过几套老系统的重构。目前已申请专利 15 项以上，其中 2 项为发明专利。</p>
       <p class="mh-about-p" data-zh="AI 降低了开发成本，想法可以更快地做成可运行的原型，设计与实现之间的距离缩短了很多，这也让我比以前更愿意投入设计。无论技术怎么变化，体验始终是产品的核心；技术门槛越来越低时，创造力和审美会成为更稀缺的能力。" data-en="AI has lowered the cost of development, making it faster to turn ideas into working prototypes and bringing design and implementation much closer together. This has made me more eager to invest in design. However technology changes, experience remains at the core of a product. As technical barriers fall, creativity and aesthetic judgment will become scarcer skills.">AI 降低了开发成本，想法可以更快地做成可运行的原型，设计与实现之间的距离缩短了很多，这也让我比以前更愿意投入设计。无论技术怎么变化，体验始终是产品的核心；技术门槛越来越低时，创造力和审美会成为更稀缺的能力。</p>
+      <p class="mh-about-p" data-zh="在模型能力快速迭代的背景下，设计需要回答的问题正在发生变化：什么该交给生成，什么必须被约束，结果如何被评价和复用。" data-en="As model capabilities evolve rapidly, the questions design needs to answer are changing: what should be generated, what must be constrained, and how should results be evaluated and reused.">在模型能力快速迭代的背景下，设计需要回答的问题正在发生变化：什么该交给生成，什么必须被约束，结果如何被评价和复用。</p>
+      <p class="mh-about-p" data-zh="这种方法目前被用在设计团队的 AI 原型生成，以及分布式运营的物料生产与验收中。前者关注想法如何快速变成可讨论的方案，后者关注生成结果如何在规范与数据约束下保持稳定。" data-en="This approach is currently being applied to AI prototyping for design teams and the production and review of creative assets by distributed operations teams. The former focuses on quickly turning ideas into proposals that people can discuss; the latter focuses on keeping generated results consistent under design standards and data constraints.">这种方法目前被用在设计团队的 AI 原型生成，以及分布式运营的物料生产与验收中。前者关注想法如何快速变成可讨论的方案，后者关注生成结果如何在规范与数据约束下保持稳定。</p>
       <div class="mh-traits">
         <div class="mh-trait"><span class="mh-tr-k" data-zh="好奇心" data-en="Curiosity">好奇心</span><span class="mh-tr-v" data-zh="有新模型或新工具出来，通常会先自己用一遍再说。蒸过金酒、手凿过冰球，其实也是同一个习惯。" data-en="When a new model or tool comes out, I usually try it myself first. Distilling gin and carving ice spheres by hand come from the same habit.">有新模型或新工具出来，通常会先自己用一遍再说。蒸过金酒、手凿过冰球，其实也是同一个习惯。</span></div>
         <div class="mh-trait"><span class="mh-tr-k" data-zh="原型能力" data-en="Prototyping">原型能力</span><span class="mh-tr-v" data-zh="有了想法，会先做出一个能跑的版本，再拿去和大家讨论。Paige 就是这样改了二十多版，每一版都能正常使用。" data-en="When I have an idea, I build a working version before discussing it with others. Paige has gone through more than twenty iterations this way, each one usable.">有了想法，会先做出一个能跑的版本，再拿去和大家讨论。Paige 就是这样改了二十多版，每一版都能正常使用。</span></div>
@@ -1293,6 +1429,15 @@ main:has(.island-detail.active)+.site-footer{display:none}
       <div class="mh-exp-row"><span class="mh-exp-co" data-zh="奥维云网" data-en="All View Cloud">奥维云网</span><span class="mh-exp-role" data-zh="产品设计师 · 大数据" data-en="Product Designer · Big Data">产品设计师 · 大数据</span><span class="mh-exp-time">2015.06 — 2016.01</span></div>
       </div>
 </section>
+    <section class="mh-group" id="life">
+      <h2 class="mh-label" data-zh="生活" data-en="Life">生活</h2>
+      <div class="life-index">
+        <button class="life-link" type="button" aria-haspopup="dialog" aria-controls="album"><img src="assets/images/optimized/images/human/meals-480.webp" alt="" loading="lazy" decoding="async" width="3024" height="4032"><span data-zh="下厨" data-en="Cooking">下厨</span></button>
+        <button class="life-link" type="button" aria-haspopup="dialog" aria-controls="album"><img src="assets/images/optimized/images/human/gin-tonic-480.webp" alt="" loading="lazy" decoding="async" width="4032" height="3024"><span data-zh="调酒与茶" data-en="Drinks &amp; Tea">调酒与茶</span></button>
+        <button class="life-link" type="button" aria-haspopup="dialog" aria-controls="album"><img src="assets/images/optimized/images/human/travel-th-similan-480.webp" alt="" loading="lazy" decoding="async" width="4032" height="3024"><span data-zh="旅行" data-en="Travel">旅行</span></button>
+        <button class="life-link" type="button" aria-haspopup="dialog" aria-controls="album"><img src="assets/images/optimized/images/human/soldiers-cast-459.webp" alt="" loading="lazy" decoding="async" width="459" height="435"><span data-zh="影视" data-en="Film &amp; TV">影视</span></button>
+      </div>
+    </section>
     <section class="mh-group mh-contact" id="contact">
       <h2 class="mh-label" data-zh="联系" data-en="Contact">联系</h2>
       <div class="mh-ct">
@@ -2524,7 +2669,46 @@ let isEN = false;
 let currentDetailId = null;
 
 const PAGES = ['home','archive','signal','human'];
-const HOME_SECTIONS = ['work','about','contact'];
+const HOME_SECTIONS = ['work','writing','about','contact'];
+
+// The list owns the article order and grouping. Titles come from the same
+// bilingual project records as the detail pages.
+const writingToggle = document.getElementById('writingToggle');
+const writingLinks = new Map([...document.querySelectorAll('#writingList .writing-link')].map(a => {
+  const id = a.hash.split('/')[1];
+  const title = projects[id].title;
+  const text = a.querySelector('span');
+  text.dataset.zh = text.textContent = title.zh;
+  text.dataset.en = title.en;
+  return [id, a];
+}));
+const writingCount = writingToggle.querySelector('.show-all');
+writingCount.dataset.zh = writingCount.textContent = '查看全部 ' + writingLinks.size + ' 篇';
+writingCount.dataset.en = 'All ' + writingLinks.size + ' articles';
+
+function setWritingExpanded(open) {
+  writingToggle.setAttribute('aria-expanded', String(open));
+  for (const a of writingLinks.values()) a.hidden = !open && !a.hasAttribute('data-featured');
+  document.querySelectorAll('#writingList .writing-group').forEach(group => {
+    group.hidden = !group.querySelector('a:not([hidden])');
+    group.querySelector('h3').hidden = !open;
+  });
+}
+writingToggle.addEventListener('click', () => {
+  const open = writingToggle.getAttribute('aria-expanded') !== 'true';
+  setWritingExpanded(open);
+  history.replaceState({...history.state, writingOpen:open}, '');
+});
+setWritingExpanded(!!history.state?.writingOpen);
+
+function furtherReading(lang) {
+  const ids = ['metrics','evals','signal-agent'];
+  const label = lang === 'zh' ? '延伸阅读' : 'Further reading';
+  return `<aside class="further-reading" aria-label="${label}">
+    <h2>${label}</h2>
+    ${ids.map(id => `<a class="writing-link" href="#project/${id}"><span>${projects[id].title[lang]}</span></a>`).join('')}
+  </aside>`;
+}
 
 // Older bilingual articles use mx-02 in Chinese and mx-en-02 in English.
 function sectionKey(id) { return id.replace(/-en-(\d+)$/, '-$1'); }
@@ -2584,13 +2768,19 @@ let pendingNavigation = null;
 function navigateTo(hash, detail = false) {
   if (location.hash.replace(/^#/,'') === hash) return;
   saveReadingPosition();
+  const targetId = hash.split('/')[1];
   history.replaceState({...history.state, portfolioView:{
-    ...readingPositions.get(readingKey), preview:window.portfolioPreview?.snapshot() || null
+    ...readingPositions.get(readingKey), preview:window.portfolioPreview?.snapshot() || null,
+    writingSource:document.querySelector('#page-home.active') && writingLinks.has(targetId) ? targetId : null
   }}, '');
   pendingNavigation = {hash, parent:detail ? readingKey : null};
   // Avoid a native anchor jump before the previous view has been saved.
   if (hash === 'home' || HOME_SECTIONS.includes(hash)) {
-    history.pushState(null, '', '#' + hash);
+    // Keep expanded writing lists attached to the source history entry.
+    const backToArticle = hash === 'writing' && document.querySelector('#page-detail.active') &&
+      writingLinks.get(currentDetailId)?.hidden;
+    const writingOpen = !!backToArticle || writingToggle.getAttribute('aria-expanded') === 'true';
+    history.pushState({writingOpen}, '', '#' + hash);
     routeFromHash({type:'navigate'});
   } else location.hash = hash;
 }
@@ -2709,6 +2899,7 @@ function routeFromHash(event) {
     renderDetail();
     pageName = 'detail';
   }
+  if (pageName === 'home') setWritingExpanded(!!history.state?.writingOpen);
   applyPage(pageName);
   if (pageName === 'detail') {
     saved = languageReadingPositions.get(languageReadingKey()) || (saved?.lang === (isEN ? 'en' : 'zh') ? saved : null);
@@ -2726,6 +2917,10 @@ function routeFromHash(event) {
       else if (!goToArticleSection(section)) restoreDetailReading(saved);
     } else window.scrollTo({top:saved?.y ?? 0, behavior:'instant'});
   }
+  if (pageName === 'home' && event && history.state?.portfolioView?.writingSource) {
+    const source = writingLinks.get(history.state.portfolioView.writingSource);
+    if (source && !source.hidden) source.focus({preventScroll:true});
+  }
   if (pageName === 'home' && history.state?.portfolioView?.preview) {
     window.portfolioPreview?.restore(history.state.portfolioView.preview);
   }
@@ -2739,7 +2934,10 @@ function renderDetail() {
   document.getElementById('page-detail').classList.toggle('resource-workshop-detail', currentDetailId === 'resource-workshop');
   document.getElementById('page-detail').classList.toggle('case-update-detail', ['paige','resource-workshop'].includes(currentDetailId));
   const lang = isEN ? 'en' : 'zh';
-  document.getElementById('detailBack').textContent = history.state?.portfolioParent ? (isEN ? '← Back' : '← 返回上一级') : (isEN ? '← Back to work' : '← 返回作品');
+  const backLabel = writingLinks.has(currentDetailId)
+    ? (isEN ? '← Back to writing' : '← 返回写作')
+    : (isEN ? '← Back to work' : '← 返回作品');
+  document.getElementById('detailBack').textContent = history.state?.portfolioParent ? (isEN ? '← Back' : '← 返回上一级') : backLabel;
   const isIsland = currentDetailId === 'island';
   const section = location.hash.split('/')[2];
   const playingIsland = isIsland && ['explore','tour'].includes(section);
@@ -2757,9 +2955,11 @@ function renderDetail() {
     const val = typeof m.value === 'object' ? m.value[lang] : m.value;
     return `<div class="detail-meta-item">${m.label[lang]}<span>${val}</span></div>`;
   }).join('');
-  // 复用卡片封面图
+  // Article art stays attached to its index entry even when the list is collapsed.
   let cardImg = document.querySelector(`#page-archive a[href="#project/${currentDetailId}"] .project-img img`);
   if (!cardImg) { const fc = document.querySelector('.fd-card[data-img][data-id="' + currentDetailId + '"]'); if (fc) cardImg = { src: fc.getAttribute('data-img') }; }
+  const articleImage = writingLinks.get(currentDetailId)?.dataset.img;
+  if (articleImage) cardImg = {src:articleImage};
   const heroHtml = cardImg && !p.hideHero ? `<div class="detail-hero"><img src="${cardImg.src}"${imgAttr(cardImg.src)} fetchpriority="high" alt="${p.title[lang]}"></div>` : '';
   // 图文交替：每张图配它那一页的说明，并为分节标题加锚点
   let secIdx = 0;
@@ -2767,6 +2967,8 @@ function renderDetail() {
   // 长文正文：带 id 的 h3（如 Paige）也进入目录，短标签取 data-toc
   const bodyProbe = document.createElement('div');
   bodyProbe.innerHTML = p.body[lang];
+  // The expanded reading list below includes both links from the old footer.
+  if (currentDetailId === 'paige') bodyProbe.querySelector('.case-related')?.remove();
   const bodySecs = [...bodyProbe.querySelectorAll('h3[id]')].map(h=>({id:h.id,label:h.dataset.toc||h.textContent.trim()}));
   sections.push(...bodySecs);
   bodyProbe.querySelectorAll('h3,h4').forEach(heading => {
@@ -2809,6 +3011,7 @@ function renderDetail() {
     ${bodySecs.length ? '' : tocInlineHtml}
     ${flowHtml}
     ${galleryHtml}
+    ${currentDetailId === 'paige' ? furtherReading(lang) : ''}
   `;
   if (['resource-workshop','paige'].includes(currentDetailId)) {
     const subtitle = document.querySelector('#detail-content .resource-subtitle, #detail-content .case-subtitle');
@@ -2873,7 +3076,7 @@ document.getElementById('detailBack').onclick = () => {
     // A shared deep link has no portfolio parent. Show the rationale before the folder.
     location.replace('#project/island');
   }
-  else navigateTo('work');
+  else navigateTo(writingLinks.has(currentDetailId) ? 'writing' : 'work');
 };
 
 function applyLocaleAttributes(root = document) {
@@ -3594,7 +3797,8 @@ document.querySelectorAll('#page-archive .page-eyebrow, #page-archive .page-head
     if (document.getElementById('page-home').classList.contains('active') && history.state?.portfolioView?.preview) {
       history.replaceState({...history.state, portfolioView:{...history.state.portfolioView, preview:null}}, '');
     }
-    if (stageTrigger?.isConnected && (document.getElementById('page-home').classList.contains('active') || album.open)) stageTrigger.focus({preventScroll:true});
+    if (stageTrigger?.closest('.page.active, dialog[open]')) stageTrigger.focus({preventScroll:true});
+    stageTrigger = null;
   });
   stage.addEventListener('click', event => { if (event.target === stage || event.target === track) stage.close(); });
   previous.addEventListener('click', () => move(-1));
@@ -3621,7 +3825,11 @@ document.querySelectorAll('#page-archive .page-eyebrow, #page-archive .page-head
     if (album.open) return;
     if (stage.open) stage.close();
     lock();
-    if (albumTrigger?.isConnected && (document.activeElement === document.body || album.contains(document.activeElement))) albumTrigger.focus({preventScroll:true});
+    // WebKit can restore the heading that had focus before a pointer click.
+    if (albumTrigger?.closest('.page.active') && !document.querySelector('dialog[open]')) {
+      albumTrigger.focus({preventScroll:true});
+    }
+    albumTrigger = null;
   });
   album.querySelectorAll('.al-sec').forEach(section => {
     const figures = [...section.querySelectorAll('.al-ph')];
@@ -3631,6 +3839,19 @@ document.querySelectorAll('#page-archive .page-eyebrow, #page-archive .page-head
         img:photo.dataset.img, zh:photo.dataset.czh, en:photo.dataset.cen,
         tzh:section.dataset.tzh, ten:section.dataset.ten
       })), index, button));
+    });
+  });
+  const albumSections = album.querySelectorAll('.al-sec');
+  document.querySelectorAll('.life-link').forEach((button, index) => {
+    button.addEventListener('click', () => {
+      albumTrigger = button;
+      album.showModal();
+      lock();
+      const heading = albumSections[index].querySelector('h3');
+      heading.tabIndex = -1;
+      heading.focus({preventScroll:true});
+      if (index === 0) album.scrollTop = 0;
+      else heading.scrollIntoView({block:'start', behavior:'instant'});
     });
   });
   function openFolder(box, index = 0) {
@@ -3643,7 +3864,6 @@ document.querySelectorAll('#page-archive .page-eyebrow, #page-archive .page-head
   }
   document.querySelectorAll('.fd-box').forEach(box => {
     box.addEventListener('click', event => {
-      if (box.dataset.album) { albumTrigger = box.querySelector('.fd-open'); album.showModal(); lock(); return; }
       openFolder(box, [...box.querySelectorAll('.fd-card')].indexOf(event.target.closest('.fd-card')));
     });
   });
@@ -3656,7 +3876,7 @@ document.querySelectorAll('#page-archive .page-eyebrow, #page-archive .page-head
     close() { if (stage.open) stage.close(); if (album.open) album.close(); },
     restore(view) {
       const box = document.querySelectorAll('.fd-box')[view.folder];
-      if (box && !box.dataset.album && Number.isInteger(view.index)) openFolder(box, view.index);
+      if (box && Number.isInteger(view.index)) openFolder(box, view.index);
     }
   };
   // The router runs before this deferred control script on an initial page load.

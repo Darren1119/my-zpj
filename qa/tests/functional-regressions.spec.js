@@ -35,9 +35,9 @@ test('the caption opens the selected project and Back restores the preview', asy
 test('short screens leave room for wrapped captions and controls', async ({ page }) => {
   await page.setViewportSize({ width: 568, height: 320 });
   await page.goto('/#work');
-  await page.locator('.fd-open').nth(2).click();
+  await page.locator('.fd-open').first().click();
   await page.locator('#stageNext').click();
-  await expect(page.locator('#stagePosition')).toHaveText('2 / 7');
+  await expect(page.locator('#stagePosition')).toHaveText('2 / 3');
   await expect.poll(() => page.evaluate(() => {
     const rect = selector => document.querySelector(selector).getBoundingClientRect();
     const caption = rect('#stageCap');

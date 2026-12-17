@@ -135,7 +135,8 @@
     if (document.getElementById('page-home').classList.contains('active') && history.state?.portfolioView?.preview) {
       history.replaceState({...history.state, portfolioView:{...history.state.portfolioView, preview:null}}, '');
     }
-    if (stageTrigger?.isConnected && (document.getElementById('page-home').classList.contains('active') || album.open)) stageTrigger.focus({preventScroll:true});
+    if (stageTrigger?.closest('.page.active, dialog[open]')) stageTrigger.focus({preventScroll:true});
+    stageTrigger = null;
   });
   stage.addEventListener('click', event => { if (event.target === stage || event.target === track) stage.close(); });
   previous.addEventListener('click', () => move(-1));
@@ -162,7 +163,11 @@
     if (album.open) return;
     if (stage.open) stage.close();
     lock();
-    if (albumTrigger?.isConnected && (document.activeElement === document.body || album.contains(document.activeElement))) albumTrigger.focus({preventScroll:true});
+    // WebKit can restore the heading that had focus before a pointer click.
+    if (albumTrigger?.closest('.page.active') && !document.querySelector('dialog[open]')) {
+      albumTrigger.focus({preventScroll:true});
+    }
+    albumTrigger = null;
   });
   album.querySelectorAll('.al-sec').forEach(section => {
     const figures = [...section.querySelectorAll('.al-ph')];
@@ -172,6 +177,19 @@
         img:photo.dataset.img, zh:photo.dataset.czh, en:photo.dataset.cen,
         tzh:section.dataset.tzh, ten:section.dataset.ten
       })), index, button));
+    });
+  });
+  const albumSections = album.querySelectorAll('.al-sec');
+  document.querySelectorAll('.life-link').forEach((button, index) => {
+    button.addEventListener('click', () => {
+      albumTrigger = button;
+      album.showModal();
+      lock();
+      const heading = albumSections[index].querySelector('h3');
+      heading.tabIndex = -1;
+      heading.focus({preventScroll:true});
+      if (index === 0) album.scrollTop = 0;
+      else heading.scrollIntoView({block:'start', behavior:'instant'});
     });
   });
   function openFolder(box, index = 0) {
@@ -184,7 +202,6 @@
   }
   document.querySelectorAll('.fd-box').forEach(box => {
     box.addEventListener('click', event => {
-      if (box.dataset.album) { albumTrigger = box.querySelector('.fd-open'); album.showModal(); lock(); return; }
       openFolder(box, [...box.querySelectorAll('.fd-card')].indexOf(event.target.closest('.fd-card')));
     });
   });
@@ -197,7 +214,7 @@
     close() { if (stage.open) stage.close(); if (album.open) album.close(); },
     restore(view) {
       const box = document.querySelectorAll('.fd-box')[view.folder];
-      if (box && !box.dataset.album && Number.isInteger(view.index)) openFolder(box, view.index);
+      if (box && Number.isInteger(view.index)) openFolder(box, view.index);
     }
   };
   // The router runs before this deferred control script on an initial page load.
