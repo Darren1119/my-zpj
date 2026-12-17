@@ -9,6 +9,8 @@ test('work folders exclude editorial links and are usable by keyboard', async ({
   await page.goto('/');
   const folders = page.locator('#work .fd-open');
   await expect(folders).toHaveCount(2);
+  await expect(folders.first()).toHaveAccessibleName('AI 作品 3');
+  await expect(folders.last()).toHaveAccessibleName('复杂 B 端产品 5+');
   const cover = page.locator('.st-card[data-pos="0"]');
   await folders.first().press('Enter');
   for (const key of ['paige','resource-workshop','island']) {
@@ -22,6 +24,18 @@ test('work folders exclude editorial links and are usable by keyboard', async ({
   const links = await destinations(page.locator('#stageTrack a[href^="#project/"]'));
   expect(links).toEqual(['onvideo','babi','kslive','material','videocloud']);
   await expect(page.locator('#stageTrack a[target="_blank"]')).toHaveAttribute('href',/^https:\/\/www.yuque.com/);
+});
+
+test.describe('writing before the detail scripts arrive', () => {
+  test.use({ javaScriptEnabled: false });
+  test('initial list matches the selected articles and shows the total', async ({page}) => {
+    await page.goto('/');
+    const allLinks = page.locator('#writingList a');
+    await expect(page.locator('#writingList a:visible')).toHaveCount(features.length);
+    await expect(page.locator('#writingList a:visible:not([data-featured])')).toHaveCount(0);
+    await expect(page.locator('#writingList h3:visible')).toHaveCount(0);
+    await expect(page.locator('#writingToggle')).toHaveAccessibleName('查看全部 ' + await allLinks.count() + ' 篇');
+  });
 });
 
 test('writing shows four highlights or ten articles in three groups and retains context', async ({page}) => {

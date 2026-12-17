@@ -11,7 +11,7 @@ test.afterEach(async ({ page }) => {
 
 async function openResource(page) {
   await page.goto('/');
-  await page.getByRole('button', { name: 'AI 作品', exact: true }).click();
+  await page.getByRole('button', { name: 'AI 作品 3', exact: true }).click();
   await page.locator('#stageNext').click();
   await expect(page.locator('#stagePosition')).toHaveText('2 / 3');
   await page.locator('#stageTrack a[data-pos="0"]').click();
@@ -141,7 +141,7 @@ test('return from a zoomed project restores its folder and leaves no stale dialo
   await expect(page.locator('#teamAiZoom')).not.toBeVisible();
   await page.locator('#stageClose').click();
   await expect(page.locator('dialog[open]')).toHaveCount(0);
-  await expect(page.getByRole('button', { name: 'AI 作品', exact: true })).toBeFocused();
+  await expect(page.getByRole('button', { name: 'AI 作品 3', exact: true })).toBeFocused();
 });
 
 test('language round trip remembers expanded content and reading position', async ({ page }) => {
@@ -264,7 +264,7 @@ test('Paige starts with compressed posters and does not download video before pl
 
 test('keyboard preview closes with Escape and pages fit their viewport', async ({ page }) => {
   await page.goto('/');
-  const folder = page.getByRole('button', { name: 'AI 作品', exact: true });
+  const folder = page.getByRole('button', { name: 'AI 作品 3', exact: true });
   await folder.press('Enter');
   await expect(page.locator('#stage')).toBeVisible();
   await page.keyboard.press('Escape');
