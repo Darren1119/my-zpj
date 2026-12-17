@@ -25,6 +25,14 @@ nav .lang-toggle{min-height:36px;min-width:44px}
 .fd-box:focus-visible{outline:2px solid var(--ink);outline-offset:5px;box-shadow:none}
 .detail-hero img,.detail-img img,.detail-flow-img img,.detail-gallery-slide img{height:auto}
 .detail-back{min-height:44px}
+#page-archive a.project-card{display:block;color:inherit;text-decoration:none}
+.camp-photo img{height:auto}
+/* Keep scrolling inside the image, including when the pointer is over the backdrop. */
+html:has(#teamAiZoom[open]),body:has(#teamAiZoom[open]){overflow:hidden;overscroll-behavior:none}
+#teamAiZoom::backdrop{touch-action:none}
+#teamAiZoom .zoom-error{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;font-size:14px;line-height:1.5}
+#teamAiZoom .zoom-error button{align-self:center}
+#teamAiZoom .zoom-viewport[aria-busy="true"]{cursor:progress}
 .detail-toc a,.detail-toc-inline a{display:block;padding-block:8px;line-height:1.6}
 .resource-workshop-detail .detail-body strong{color:var(--resource-ink)}
 .resource-workshop-detail .detail-toc :is(a,.detail-toc-title){color:var(--resource-muted)}
@@ -84,9 +92,20 @@ nav .lang-toggle{min-height:36px;min-width:44px}
   .mh-exp-row{grid-template-columns:1fr}
   .mh-exp-time{grid-row:3;grid-column:1}
 }
-@media(max-height:600px){
-  .st-card{top:36%}.st-card img,.st-card.is-note{max-height:40vh}
-  #stageCap{bottom:108px;font-size:13px}.stage-controls{bottom:48px}#stageHelp{bottom:18px}
+/* The caption can wrap. Reserve its actual height before sizing the slides. */
+@media(max-height:680px){
+  #stage[open]{display:flex;flex-direction:column;align-items:center;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+  #stageTrack{position:relative;inset:auto;flex:1;width:100%;min-height:96px;container-type:size}
+  .st-card{top:50%}
+  .st-card img{max-height:40vh;max-height:min(54dvh,calc(100cqh - 28px))}
+  .st-card.is-note{width:min(70vw,520px);min-height:0;max-height:calc(100% - 28px);padding:8px 16px}
+  .st-card.is-note .st-note-t{font-size:clamp(16px,2.4vw,21px);line-height:1.35}
+  #stageCap,.stage-controls,#stageHelp{position:static;transform:none;flex:none}
+  #stageCap{font-size:13px}
+  .stage-controls{margin:10px 0 6px}
+}
+@media(max-height:340px){
+  #stageHelp{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}

@@ -23,6 +23,12 @@ npm test
 npm run test:performance
 ```
 
+Before publishing a change to the island, also run the real tour on a WebGL-capable machine from `qa/` (including WebKit). The default suite uses a substitute scene to cover the parent page on runners without graphics support. Only the real scene exercises the embedded sender and the full loading screen.
+
+```sh
+PORTFOLIO_REAL_3D=1 npm test -- --grep "real island" --workers=1
+```
+
 GitHub Actions runs these checks on pushes and pull requests to main. Browser failures retain traces/screenshots; Lighthouse reports retain all three representative pages. The performance gate requires each page to remain under 3 MiB transfer and CLS 0.1, and accessibility/best-practices/SEO categories to remain at 100. LCP is recorded for diagnosis, not a flaky single-run CI gate. Use three runs of the same mobile profile on Vercel for release LCP comparisons. Automated browser emulation is not physical-device coverage, and Lighthouse does not establish field INP or guarantee accessibility.
 
 Set `PORTFOLIO_URL` to an accessible preview or production origin to run the same checks there. Do not include a trailing slash. CI runs the checked-out commit locally, not the current production deployment.

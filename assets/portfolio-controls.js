@@ -43,6 +43,16 @@
     card.appendChild(image);
   }
 
+  function projectLink(item) {
+    const link = document.createElement('a');
+    if (item.href) {
+      link.href = item.href;
+      link.target = '_blank';
+      link.rel = 'noopener';
+    } else link.href = '#project/' + item.id;
+    return link;
+  }
+
   function layout(focusCard = false) {
     const item = items[current];
     const focused = document.activeElement;
@@ -56,12 +66,15 @@
     });
     cap.replaceChildren(document.createTextNode(title(item)));
     const hint = document.createElement('small');
-    if (item.id === 'island') {
-      const link = document.createElement('a');
-      link.href = '#project/island';
-      link.textContent = en() ? 'Design notes & interactive demo →' : '设计思路与体验 →';
+    if (item.id || item.href) {
+      const link = projectLink(item);
+      if (item.id === 'island') link.textContent = en() ? 'Design notes & interactive demo →' : '设计思路与体验 →';
+      else if (item.href) {
+        link.textContent = en() ? 'Open on Yuque ↗' : '前往语雀 ↗';
+        link.addEventListener('click', () => stage.close());
+      } else link.textContent = en() ? 'Open project' : '打开作品';
       hint.appendChild(link);
-    } else hint.textContent = item.id ? (en() ? 'Open project' : '打开作品') : item.href ? (en() ? 'Opens on Yuque ↗' : '前往语雀 ↗') : (en() ? item.ten : item.tzh) || '';
+    } else hint.textContent = (en() ? item.ten : item.tzh) || '';
     cap.appendChild(hint);
     position.textContent = `${current + 1} / ${items.length}`;
     previous.disabled = current === 0;
@@ -79,7 +92,7 @@
   function move(direction) {
     const target = Math.max(0, Math.min(items.length - 1, current + direction));
     if (target === current) return;
-    const focusedCard = track.contains(document.activeElement);
+    const focusedCard = track.contains(document.activeElement) || cap.contains(document.activeElement);
     current = target;
     layout(focusedCard);
   }
@@ -87,10 +100,8 @@
   function build() {
     track.replaceChildren();
     items.forEach((item, i) => {
-      const card = document.createElement(item.id || item.href ? 'a' : 'div');
+      const card = item.id || item.href ? projectLink(item) : document.createElement('div');
       card.className = 'st-card' + (item.img ? '' : ' is-note');
-      if (item.id) card.href = '#project/' + item.id;
-      if (item.href) { card.href = item.href; card.target = '_blank'; card.rel = 'noopener'; }
       if (item.id || item.href) card.setAttribute('aria-label', title(item));
       if (!item.img) {
         const label = document.createElement('span');

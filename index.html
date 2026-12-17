@@ -950,6 +950,14 @@ nav .lang-toggle{min-height:36px;min-width:44px}
 .fd-box:focus-visible{outline:2px solid var(--ink);outline-offset:5px;box-shadow:none}
 .detail-hero img,.detail-img img,.detail-flow-img img,.detail-gallery-slide img{height:auto}
 .detail-back{min-height:44px}
+#page-archive a.project-card{display:block;color:inherit;text-decoration:none}
+.camp-photo img{height:auto}
+/* Keep scrolling inside the image, including when the pointer is over the backdrop. */
+html:has(#teamAiZoom[open]),body:has(#teamAiZoom[open]){overflow:hidden;overscroll-behavior:none}
+#teamAiZoom::backdrop{touch-action:none}
+#teamAiZoom .zoom-error{display:flex;align-items:center;justify-content:space-between;gap:12px;flex:none;font-size:14px;line-height:1.5}
+#teamAiZoom .zoom-error button{align-self:center}
+#teamAiZoom .zoom-viewport[aria-busy="true"]{cursor:progress}
 .detail-toc a,.detail-toc-inline a{display:block;padding-block:8px;line-height:1.6}
 .resource-workshop-detail .detail-body strong{color:var(--resource-ink)}
 .resource-workshop-detail .detail-toc :is(a,.detail-toc-title){color:var(--resource-muted)}
@@ -1009,9 +1017,20 @@ nav .lang-toggle{min-height:36px;min-width:44px}
   .mh-exp-row{grid-template-columns:1fr}
   .mh-exp-time{grid-row:3;grid-column:1}
 }
-@media(max-height:600px){
-  .st-card{top:36%}.st-card img,.st-card.is-note{max-height:40vh}
-  #stageCap{bottom:108px;font-size:13px}.stage-controls{bottom:48px}#stageHelp{bottom:18px}
+/* The caption can wrap. Reserve its actual height before sizing the slides. */
+@media(max-height:680px){
+  #stage[open]{display:flex;flex-direction:column;align-items:center;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+  #stageTrack{position:relative;inset:auto;flex:1;width:100%;min-height:96px;container-type:size}
+  .st-card{top:50%}
+  .st-card img{max-height:40vh;max-height:min(54dvh,calc(100cqh - 28px))}
+  .st-card.is-note{width:min(70vw,520px);min-height:0;max-height:calc(100% - 28px);padding:8px 16px}
+  .st-card.is-note .st-note-t{font-size:clamp(16px,2.4vw,21px);line-height:1.35}
+  #stageCap,.stage-controls,#stageHelp{position:static;transform:none;flex:none}
+  #stageCap{font-size:13px}
+  .stage-controls{margin:10px 0 6px}
+}
+@media(max-height:340px){
+  #stageHelp{position:absolute;clip-path:inset(50%);height:1px;overflow:hidden}
 }
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
@@ -1200,7 +1219,7 @@ main:has(.island-detail.active)+.site-footer{display:none}
     <li><a href="#" onclick="showPage('human');return false" data-page="human">Human</a></li>
   </ul>
   <div class="nav-right">
-    <div class="mh-navright"><a href="#work" onclick="mhGo('work');return false" data-zh="作品" data-en="Work">作品</a><a href="#about" onclick="mhGo('about');return false" data-zh="关于" data-en="About">关于</a><a href="#contact" onclick="mhGo('contact');return false" data-zh="联系" data-en="Contact">联系</a><button class="lang-toggle" id="langBtn">EN</button></div>
+    <div class="mh-navright"><a href="#work" data-zh="作品" data-en="Work">作品</a><a href="#about" data-zh="关于" data-en="About">关于</a><a href="#contact" data-zh="联系" data-en="Contact">联系</a><button class="lang-toggle" id="langBtn">EN</button></div>
     <button class="nav-toggle" id="navToggle" aria-label="菜单" aria-expanded="false" data-aria-label-zh="菜单" data-aria-label-en="Menu">☰</button>
   </div>
 </nav>
@@ -1212,7 +1231,7 @@ main:has(.island-detail.active)+.site-footer{display:none}
     <header class="mh-head">
       <h1 class="mh-name" data-zh="谢松伦" data-en="Xie Songlun">谢松伦</h1>
       <p class="mh-id" data-zh="产品设计师。10 年 B 端复杂系统设计，长处在体验与应用。" data-en="Product designer. Ten years in complex B2B systems, strongest at experience and application.">产品设计师。10 年 B 端复杂系统设计，长处在体验与应用。</p>
-      <a class="mh-work-link" href="#work" onclick="mhGo('work');return false" data-zh="查看作品 ↓" data-en="View selected work ↓">查看作品 ↓</a>
+      <a class="mh-work-link" href="#work" data-zh="查看作品 ↓" data-en="View selected work ↓">查看作品 ↓</a>
       <p class="mh-bio" data-zh="在模型能力快速迭代的背景下，设计需要回答的问题正在发生变化：什么该交给生成，什么必须被约束，结果如何被评价和复用。" data-en="As model capabilities evolve rapidly, the questions design needs to answer are changing: what should be generated, what must be constrained, and how should results be evaluated and reused.">在模型能力快速迭代的背景下，设计需要回答的问题正在发生变化：什么该交给生成，什么必须被约束，结果如何被评价和复用。</p>
       <p class="mh-bio" data-zh="这种方法目前被用在设计团队的 AI 原型生成，以及分布式运营的物料生产与验收中。前者关注想法如何快速变成可讨论的方案，后者关注生成结果如何在规范与数据约束下保持稳定。" data-en="This approach is currently being applied to AI prototyping for design teams and the production and review of creative assets by distributed operations teams. The former focuses on quickly turning ideas into proposals that people can discuss; the latter focuses on keeping generated results consistent under design standards and data constraints.">这种方法目前被用在设计团队的 AI 原型生成，以及分布式运营的物料生产与验收中。前者关注想法如何快速变成可讨论的方案，后者关注生成结果如何在规范与数据约束下保持稳定。</p>
 
@@ -1313,7 +1332,7 @@ main:has(.island-detail.active)+.site-footer{display:none}
       <span class="ap-arrow">↗</span>
     </a>
     <div class="archive-grid">
-      <div class="project-card featured" onclick="showDetail('onvideo')">
+      <a class="project-card featured" href="#project/onvideo">
         <div class="project-img"><img loading="lazy" alt="快手云剪 Onvideo" data-alt-zh="快手云剪 Onvideo" data-alt-en="Kuaishou Onvideo" data-media-original="assets/images/projects/onvideo-card.jpg" src="assets/images/optimized/images/projects/onvideo-card-1200.webp" width="1400" height="788" decoding="async" srcset="assets/images/optimized/images/projects/onvideo-card-480.webp 480w, assets/images/optimized/images/projects/onvideo-card-1200.webp 1200w, assets/images/optimized/images/projects/onvideo-card-1400.webp 1400w" sizes="(max-width: 640px) 45vw, 320px"></div>
         <span class="project-tag" data-zh="视频 SaaS · 快手" data-en="Video SaaS · Kuaishou">视频 SaaS · Kuaishou</span>
         <h3 class="project-title" data-zh="快手云剪 Onvideo — 从 0 到 1" data-en="Kuaishou Onvideo — 0 to 1 Rebuild">快手云剪 Onvideo — 从 0 到 1</h3>
@@ -1324,8 +1343,8 @@ main:has(.island-detail.active)+.site-footer{display:none}
           <span class="meta-item"><span class="meta-dot"></span><span data-zh="该产品 10+ 专利" data-en="10+ Patents (this product)">该产品 10+ 专利</span></span>
         </div>
         <span class="card-arrow">↗</span>
-      </div>
-      <div class="project-card" onclick="showDetail('babi')">
+      </a>
+      <a class="project-card" href="#project/babi">
         <div class="project-img"><img loading="lazy" alt="BABI 经营分析平台" data-alt-zh="BABI 经营分析平台" data-alt-en="BABI Analytics Platform" data-media-original="assets/images/projects/babi-card.jpg" src="assets/images/optimized/images/projects/babi-card-1200.webp" width="1400" height="775" decoding="async" srcset="assets/images/optimized/images/projects/babi-card-480.webp 480w, assets/images/optimized/images/projects/babi-card-1200.webp 1200w, assets/images/optimized/images/projects/babi-card-1400.webp 1400w" sizes="(max-width: 640px) 45vw, 320px"></div>
         <span class="project-tag" data-zh="数据分析 · 字节跳动" data-en="Analytics · ByteDance">Analytics · ByteDance</span>
         <h3 class="project-title" data-zh="BABI 经营分析平台重构" data-en="BABI Analytics Platform Rebuild">BABI 经营分析平台重构</h3>
@@ -1335,8 +1354,8 @@ main:has(.island-detail.active)+.site-footer{display:none}
           <span class="meta-item"><span class="meta-dot"></span><span data-zh="0→1 重构" data-en="0→1 Rebuild">0→1 重构</span></span>
         </div>
         <span class="card-arrow">↗</span>
-      </div>
-      <div class="project-card" onclick="showDetail('videocloud')">
+      </a>
+      <a class="project-card" href="#project/videocloud">
         <span class="project-tag" data-zh="视频云 · 火山引擎" data-en="Video Cloud · Volcano Engine">Video Cloud · Volcano Engine</span>
         <h3 class="project-title" data-zh="视频云基础体验优化" data-en="Video Cloud UX Optimization">视频云基础体验优化</h3>
         <p class="project-desc" data-zh="统筹视频点播、RTC、VelmageX 等多个产品体验优化，梳理并推动解决 600+ 体验问题，补齐表单、文案、状态和组件规范。" data-en="Coordinated UX work across video on-demand, RTC, VelmageX and more, driving 600+ issue fixes across forms, copy, states, and component rules.">统筹视频点播、RTC、VelmageX 等多个产品体验优化，梳理并推动解决 600+ 体验问题，补齐表单、文案、状态和组件规范。</p>
@@ -1345,8 +1364,8 @@ main:has(.island-detail.active)+.site-footer{display:none}
           <span class="meta-item"><span class="meta-dot"></span><span data-zh="多产品统筹" data-en="Multi-product">多产品统筹</span></span>
         </div>
         <span class="card-arrow">↗</span>
-      </div>
-      <div class="project-card" onclick="showDetail('material')">
+      </a>
+      <a class="project-card" href="#project/material">
         <div class="project-img"><img loading="lazy" alt="多媒体中台物料库建设" data-alt-zh="多媒体中台物料库建设" data-alt-en="Multimedia Component Library" data-media-original="assets/images/projects/material-card.jpg" src="assets/images/optimized/images/projects/material-card-1200.webp" width="1400" height="1031" decoding="async" srcset="assets/images/optimized/images/projects/material-card-480.webp 480w, assets/images/optimized/images/projects/material-card-1200.webp 1200w, assets/images/optimized/images/projects/material-card-1400.webp 1400w" sizes="(max-width: 640px) 45vw, 320px"></div>
         <span class="project-tag" data-zh="设计系统 · 字节跳动" data-en="Design System · ByteDance">Design System · ByteDance</span>
         <h3 class="project-title" data-zh="多媒体中台物料库建设" data-en="Multimedia Component Library">多媒体中台物料库建设</h3>
@@ -1356,7 +1375,7 @@ main:has(.island-detail.active)+.site-footer{display:none}
           <span class="meta-item"><span class="meta-dot"></span><span data-zh="设计系统" data-en="Design System">设计系统</span></span>
         </div>
         <span class="card-arrow">↗</span>
-      </div>
+      </a>
     </div>
   </div>
 </div>
@@ -2569,7 +2588,11 @@ function navigateTo(hash, detail = false) {
     ...readingPositions.get(readingKey), preview:window.portfolioPreview?.snapshot() || null
   }}, '');
   pendingNavigation = {hash, parent:detail ? readingKey : null};
-  location.hash = hash;
+  // Avoid a native anchor jump before the previous view has been saved.
+  if (hash === 'home' || HOME_SECTIONS.includes(hash)) {
+    history.pushState(null, '', '#' + hash);
+    routeFromHash({type:'navigate'});
+  } else location.hash = hash;
 }
 function showPage(name) {
   if (location.hash.replace(/^#/,'') === name) routeFromHash();
@@ -2583,9 +2606,16 @@ function isPlainClick(event) {
 }
 // Ordinary links retain their new-tab behavior; same-tab project links remember their source.
 document.addEventListener('click', event => {
-  const link = event.target.closest('a[href^="#project/"]');
+  const link = event.target.closest('a[href^="#"]');
   if (!link || event.defaultPrevented || !isPlainClick(event) || link.target === '_blank') return;
-  if (!Object.hasOwn(projects, link.hash.split('/')[1])) return;
+  const destination = link.hash.slice(1);
+  if (destination === 'home' || HOME_SECTIONS.includes(destination)) {
+    event.preventDefault();
+    if (location.hash === link.hash) focusHome(destination, preferredScrollBehavior());
+    else navigateTo(destination);
+    return;
+  }
+  if (!destination.startsWith('project/') || !Object.hasOwn(projects, link.hash.split('/')[1])) return;
   event.preventDefault(); navigateTo(link.hash.slice(1), true);
 });
 const readingPositions = new Map();
@@ -2594,7 +2624,9 @@ function languageReadingKey(){ return readingKey + ':' + currentDetailId + ':' +
 function captureDetailReading(){
   const root = document.getElementById('detail-content');
   const anchor = [...root.querySelectorAll('h2[id],h3[id]')].filter(el => el.getClientRects().length && el.getBoundingClientRect().top <= 100).pop();
+  const chapter = readingChapter([...root.querySelectorAll('h2[id]')]);
   return {y:window.scrollY, lang:isEN ? 'en' : 'zh',
+    chapter:chapter ? sectionKey(chapter.id) : '',
     anchor:anchor?.id, offset:anchor ? anchor.getBoundingClientRect().top : 0,
     open:[...root.querySelectorAll('details[open]')].map(el=>el.id || 'index:' + el.dataset.readingIndex)};
 }
@@ -2606,13 +2638,14 @@ function restoreDetailReading(saved){
   const anchor = saved.anchor && document.getElementById(saved.anchor);
   const top = anchor ? window.scrollY + anchor.getBoundingClientRect().top - saved.offset : saved.y;
   window.scrollTo({top, behavior:'instant'});
+  tocScrollHandler?.();
 }
 function closeTransientViews(){
   portfolioIsland.unmount();
   document.querySelectorAll('dialog[open]').forEach(dialog=>dialog.close());
   document.querySelectorAll('#detail-content video').forEach(video=>video.pause());
 }
-let readingKey = null, pendingSection = null, lastHomePosition = 0;
+let readingKey = null;
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
 function preferredScrollBehavior(){ return matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'; }
 function saveReadingPosition(){
@@ -2621,13 +2654,13 @@ function saveReadingPosition(){
   const saved = inDetail ? captureDetailReading() : {y:window.scrollY, open:[]};
   readingPositions.set(readingKey, saved);
   if (inDetail) languageReadingPositions.set(languageReadingKey(), saved);
-  if (document.getElementById('page-home').classList.contains('active')) lastHomePosition = window.scrollY;
 }
-function scrollToSection(id, behavior = preferredScrollBehavior()){
-  const target = document.getElementById(id);
+function focusHome(id, behavior){
+  const target = id === 'home' ? document.querySelector('#page-home h1') : document.getElementById(id);
   if (!target) return;
   target.tabIndex = -1; target.focus({preventScroll:true});
-  target.scrollIntoView({behavior, block:'start'});
+  if (id === 'home') window.scrollTo({top:0, behavior});
+  else target.scrollIntoView({behavior, block:'start'});
 }
 function goToArticleSection(id, behavior = 'instant') {
   if (!id) return false;
@@ -2654,7 +2687,7 @@ function goToArticleSection(id, behavior = 'instant') {
   return true;
 }
 function routeFromHash(event) {
-  saveReadingPosition();
+  if (!pendingNavigation) saveReadingPosition();
   const raw = location.hash.slice(1);
   let decoded;
   try { decoded = decodeURIComponent(raw); } catch { decoded = 'work'; }
@@ -2680,8 +2713,9 @@ function routeFromHash(event) {
   if (pageName === 'detail') {
     saved = languageReadingPositions.get(languageReadingKey()) || (saved?.lang === (isEN ? 'en' : 'zh') ? saved : null);
   }
-  if (pendingSection) { const target=pendingSection; pendingSection=null; scrollToSection(target); }
-  else if (HOME_SECTIONS.includes(h) && (!event || !saved)) scrollToSection(h, 'instant');
+  if ((HOME_SECTIONS.includes(h) || h === 'home') && (!event || !saved)) {
+    focusHome(h, event?.type === 'navigate' ? preferredScrollBehavior() : 'instant');
+  }
   else {
     if (event) {
       const heading = document.querySelector('.page.active h1');
@@ -2690,7 +2724,7 @@ function routeFromHash(event) {
     if (pageName === 'detail') {
       if (event && saved) restoreDetailReading(saved);
       else if (!goToArticleSection(section)) restoreDetailReading(saved);
-    } else window.scrollTo({top:saved?.y ?? (pageName==='home'?lastHomePosition:0), behavior:'instant'});
+    } else window.scrollTo({top:saved?.y ?? 0, behavior:'instant'});
   }
   if (pageName === 'home' && history.state?.portfolioView?.preview) {
     window.portfolioPreview?.restore(history.state.portfolioView.preview);
@@ -2724,7 +2758,7 @@ function renderDetail() {
     return `<div class="detail-meta-item">${m.label[lang]}<span>${val}</span></div>`;
   }).join('');
   // 复用卡片封面图
-  let cardImg = document.querySelector(`[onclick="showDetail('${currentDetailId}')"] .project-img img`);
+  let cardImg = document.querySelector(`#page-archive a[href="#project/${currentDetailId}"] .project-img img`);
   if (!cardImg) { const fc = document.querySelector('.fd-card[data-img][data-id="' + currentDetailId + '"]'); if (fc) cardImg = { src: fc.getAttribute('data-img') }; }
   const heroHtml = cardImg && !p.hideHero ? `<div class="detail-hero"><img src="${cardImg.src}"${imgAttr(cardImg.src)} fetchpriority="high" alt="${p.title[lang]}"></div>` : '';
   // 图文交替：每张图配它那一页的说明，并为分节标题加锚点
@@ -2786,6 +2820,19 @@ function renderDetail() {
 
 // 目录交互：点击平滑跳转（带头部偏移）+ 滚动高亮当前章节
 let tocScrollHandler = null;
+// Near the end several headings can share the same maximum scroll position.
+// Respect an explicit chapter at that position, otherwise mark the last one.
+function readingChapter(headings) {
+  const visible = headings.filter(el => el.getClientRects().length);
+  if (!visible.length) return null;
+  const offset = parseFloat(getComputedStyle(visible[0]).scrollMarginTop) || 0;
+  if (scrollY > 0 && scrollY + innerHeight >= document.documentElement.scrollHeight - 2) {
+    const requested = location.hash.split('/')[2];
+    return visible.find(el => sectionKey(el.id) === requested && el.getBoundingClientRect().top >= offset - 2)
+      || visible[visible.length - 1];
+  }
+  return visible.filter(el => el.getBoundingClientRect().top <= offset + 20).pop();
+}
 function setupDetailToc(){
   if (tocScrollHandler){ window.removeEventListener('scroll', tocScrollHandler); tocScrollHandler = null; }
   const links = [...document.querySelectorAll('#detail-content .detail-toc a, #detail-content .detail-toc-inline a')];
@@ -2793,19 +2840,27 @@ function setupDetailToc(){
   links.forEach(a=>a.addEventListener('click', e=>{
     if (!isPlainClick(e)) return;
     e.preventDefault();
-    if (goToArticleSection(a.dataset.target, preferredScrollBehavior())) history.replaceState(history.state, '', a.hash);
+    if (goToArticleSection(a.dataset.target, preferredScrollBehavior())) {
+      history.replaceState(history.state, '', a.hash);
+      tocScrollHandler?.(); // A second click at the scroll limit fires no scroll event.
+    }
   }));
   const secEls = links.map(a=>document.getElementById(a.dataset.target)).filter(Boolean);
   const uniqueSecs = [...new Set(secEls)];
   if (!uniqueSecs.length) return;
-  const offset = parseFloat(getComputedStyle(uniqueSecs[0]).scrollMarginTop);
+  const tocLinks = document.querySelectorAll('#detailToc a');
+  let activeId;
   tocScrollHandler = () => {
-    let activeId = uniqueSecs[0] && uniqueSecs[0].id;
-    for (const el of uniqueSecs){
-      if (!el.offsetParent) continue;
-      if (el.getBoundingClientRect().top - offset - 20 <= 0) activeId = el.id;
-    }
-    document.querySelectorAll('#detailToc a').forEach(a=>a.classList.toggle('active', a.dataset.target===activeId));
+    if (!document.getElementById('page-detail').classList.contains('active')) return;
+    const current = (readingChapter(uniqueSecs) || uniqueSecs[0]).id;
+    if (current === activeId) return;
+    activeId = current;
+    tocLinks.forEach(link => {
+      const selected = link.dataset.target === activeId;
+      link.classList.toggle('active', selected);
+      if (selected) link.setAttribute('aria-current','location');
+      else link.removeAttribute('aria-current');
+    });
   };
   window.addEventListener('scroll', tocScrollHandler, {passive:true});
   // 首次高亮延迟到详情页 display 生效之后，否则所有测量为 0，会错误高亮最后一项
@@ -2818,7 +2873,7 @@ document.getElementById('detailBack').onclick = () => {
     // A shared deep link has no portfolio parent. Show the rationale before the folder.
     location.replace('#project/island');
   }
-  else { pendingSection = 'work'; showPage('home'); }
+  else navigateTo('work');
 };
 
 function applyLocaleAttributes(root = document) {
@@ -2860,7 +2915,12 @@ document.getElementById('langBtn').addEventListener('click', function(){
   if (inDetail) {
     renderDetail();
     const saved = languageReadingPositions.get(languageReadingKey());
-    if (saved || !goToArticleSection(location.hash.split('/')[2])) restoreDetailReading(saved);
+    if (saved && !document.getElementById('page-detail').classList.contains('island-detail')) {
+      // Restore the address together with this language's own reading position.
+      const path = '#project/' + currentDetailId + (saved.chapter ? '/' + saved.chapter : '');
+      if (location.hash !== path) history.replaceState(history.state, '', path);
+      restoreDetailReading(saved);
+    } else if (!goToArticleSection(location.hash.split('/')[2])) restoreDetailReading(saved);
   }
   applyLocaleAttributes();
   updateLocaleMetadata();
@@ -3286,10 +3346,6 @@ document.querySelectorAll('#page-archive .page-eyebrow, #page-archive .page-head
 </script>
 
 <script>
-window.mhGo = function(id){
-  if (document.getElementById('page-home').classList.contains('active')) scrollToSection(id);
-  else { pendingSection = id; showPage('home'); }
-};
 /* refinements: fade, memory, titles, swipe */
 (function(){
   document.querySelectorAll('.fd-card img, .al-ph img').forEach(function(img){
@@ -3333,33 +3389,70 @@ window.mhGo = function(id){
 </script>
 <dialog id="teamAiZoom" aria-label="配图放大查看" data-aria-label-zh="配图放大查看" data-aria-label-en="Enlarged illustration">
   <button type="button" autofocus data-zh="关闭 ×" data-en="Close ×">关闭 ×</button>
-  <div class="zoom-viewport" tabindex="0" role="region" aria-label="放大图片，可滚动查看" data-aria-label-zh="放大图片，可滚动查看" data-aria-label-en="Enlarged image, scroll to explore"><img alt=""></div>
+  <div class="zoom-error" role="status" hidden></div>
+  <div class="zoom-viewport" tabindex="0" role="region" aria-label="放大图片，可滚动查看" data-aria-label-zh="放大图片，可滚动查看" data-aria-label-en="Enlarged image, scroll to explore"></div>
 </dialog>
 <script>
 (()=>{
  const dialog = document.getElementById('teamAiZoom');
  const viewport = dialog.querySelector('.zoom-viewport');
- const img = viewport.querySelector('img');
+ const close = dialog.querySelector('button');
+ const error = dialog.querySelector('.zoom-error');
  let trigger = null;
- applyLocaleAttributes();dialog.querySelector('button').textContent=isEN?'Close ×':'关闭 ×';
+ applyLocaleAttributes();
+ close.textContent = isEN ? 'Close ×' : '关闭 ×';
+
+ function clearError() {
+   error.hidden = true;
+   error.replaceChildren();
+ }
+ function loadOriginal() {
+   const link = trigger;
+   const preview = link.querySelector('img');
+   const originalWidth = mediaEntry(link.getAttribute('href'))?.width || preview.naturalWidth;
+   // A new image per attempt keeps late responses from a previous dialog isolated.
+   const img = new Image();
+   img.style.width = Math.ceil(Math.max(originalWidth, preview.getBoundingClientRect().width * 1.5)) + 'px';
+   img.alt = preview.alt;
+   clearError();
+   viewport.replaceChildren(img);
+   viewport.scrollTo(0, 0);
+   viewport.setAttribute('aria-busy','true');
+   img.onload = () => {
+     if (viewport.contains(img)) viewport.removeAttribute('aria-busy');
+   };
+   img.onerror = () => {
+     if (!dialog.open || !viewport.contains(img)) return;
+     viewport.removeAttribute('aria-busy');
+     img.onerror = null;
+     const thumbnail = preview.currentSrc || preview.src;
+     if (thumbnail && thumbnail !== link.href && preview.naturalWidth) img.src = thumbnail;
+     else img.removeAttribute('src');
+     const retry = document.createElement('button');
+     retry.type = 'button';
+     retry.textContent = isEN ? 'Retry' : '重试';
+     retry.onclick = () => { close.focus({preventScroll:true}); loadOriginal(); };
+     error.replaceChildren(isEN ? 'Original image unavailable.' : '原图暂时无法加载。', retry);
+     error.hidden = false;
+   };
+   img.src = link.href;
+ }
  document.addEventListener('click', event => {
    const link = event.target.closest('a[data-team-ai-zoom]');
    if (!link || !isPlainClick(event)) return;
    event.preventDefault();
    trigger = link;
-   const preview = link.querySelector('img');
-   const originalWidth = mediaEntry(link.getAttribute('href'))?.width || preview.naturalWidth;
-   img.style.width = Math.ceil(Math.max(originalWidth, preview.getBoundingClientRect().width * 1.5)) + 'px';
-   img.alt = preview.alt;
-   img.src = link.href;
    dialog.showModal();
-   viewport.scrollTo(0, 0);
+   loadOriginal();
  });
- dialog.querySelector('button').addEventListener('click',()=>dialog.close());
+ close.addEventListener('click',()=>dialog.close());
  dialog.addEventListener('close',()=>{
    if(dialog.open)return;
-   img.removeAttribute('src');
+   clearError();
+   viewport.removeAttribute('aria-busy');
+   viewport.replaceChildren();
    if(trigger?.isConnected && trigger.closest('.page.active') && !document.querySelector('dialog[open]')) trigger.focus({preventScroll:true});
+   trigger = null;
  });
 })();
 </script>
@@ -3409,6 +3502,16 @@ window.mhGo = function(id){
     card.appendChild(image);
   }
 
+  function projectLink(item) {
+    const link = document.createElement('a');
+    if (item.href) {
+      link.href = item.href;
+      link.target = '_blank';
+      link.rel = 'noopener';
+    } else link.href = '#project/' + item.id;
+    return link;
+  }
+
   function layout(focusCard = false) {
     const item = items[current];
     const focused = document.activeElement;
@@ -3422,12 +3525,15 @@ window.mhGo = function(id){
     });
     cap.replaceChildren(document.createTextNode(title(item)));
     const hint = document.createElement('small');
-    if (item.id === 'island') {
-      const link = document.createElement('a');
-      link.href = '#project/island';
-      link.textContent = en() ? 'Design notes & interactive demo →' : '设计思路与体验 →';
+    if (item.id || item.href) {
+      const link = projectLink(item);
+      if (item.id === 'island') link.textContent = en() ? 'Design notes & interactive demo →' : '设计思路与体验 →';
+      else if (item.href) {
+        link.textContent = en() ? 'Open on Yuque ↗' : '前往语雀 ↗';
+        link.addEventListener('click', () => stage.close());
+      } else link.textContent = en() ? 'Open project' : '打开作品';
       hint.appendChild(link);
-    } else hint.textContent = item.id ? (en() ? 'Open project' : '打开作品') : item.href ? (en() ? 'Opens on Yuque ↗' : '前往语雀 ↗') : (en() ? item.ten : item.tzh) || '';
+    } else hint.textContent = (en() ? item.ten : item.tzh) || '';
     cap.appendChild(hint);
     position.textContent = `${current + 1} / ${items.length}`;
     previous.disabled = current === 0;
@@ -3445,7 +3551,7 @@ window.mhGo = function(id){
   function move(direction) {
     const target = Math.max(0, Math.min(items.length - 1, current + direction));
     if (target === current) return;
-    const focusedCard = track.contains(document.activeElement);
+    const focusedCard = track.contains(document.activeElement) || cap.contains(document.activeElement);
     current = target;
     layout(focusedCard);
   }
@@ -3453,10 +3559,8 @@ window.mhGo = function(id){
   function build() {
     track.replaceChildren();
     items.forEach((item, i) => {
-      const card = document.createElement(item.id || item.href ? 'a' : 'div');
+      const card = item.id || item.href ? projectLink(item) : document.createElement('div');
       card.className = 'st-card' + (item.img ? '' : ' is-note');
-      if (item.id) card.href = '#project/' + item.id;
-      if (item.href) { card.href = item.href; card.target = '_blank'; card.rel = 'noopener'; }
       if (item.id || item.href) card.setAttribute('aria-label', title(item));
       if (!item.img) {
         const label = document.createElement('span');
