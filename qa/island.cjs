@@ -13,8 +13,8 @@ wrap(async () => {
       p = await make(b, w, h, w < 500),
       r = { engine, w, ok: false, events: [], errs: p.err, scenes: 0 };
     runs.push(r);
-    p.setDefaultTimeout(30000);
-    p.setDefaultNavigationTimeout(45000);
+    p.setDefaultTimeout(60000);
+    p.setDefaultNavigationTimeout(60000);
     p.on('console', (m) => {
       if (m.text().startsWith('3d:')) r.events.push(m.text().slice(3));
       if (m.type() === 'error') r.errs.push(m.text().slice(0, 160));
@@ -29,65 +29,75 @@ wrap(async () => {
             console.log('3d:' + e.data.type + '/' + e.data.active);
         });
     });
-    const click = async (s) => {
-      await p.clickUI(s);
-      await p.wait(340);
-    };
+    const play = p.locator('.island-tour');
+    const exit = p.frameLocator('.island-scene iframe').getByRole('button', { name: '退出展示' });
+    const click = (selector) => p.clickUI(selector);
     async function ready() {
       await waitForIsland(p);
       assert.equal(await p.evaluate(horizontalOverflow), 0);
+    }
+    async function exitTour() {
+      // Use the real exit control during the timed tour, before capturing a screenshot.
+      await exit.waitFor();
+      await p.clickUI(exit, 0, { timeout: 90000 });
+      await exit.waitFor({ state: 'hidden' });
+      await p.locator('.island-tour:enabled').waitFor();
+      assert(await play.isEnabled());
+    }
+    async function setExpanded(expected) {
+      await click('.island-expand');
+      await p.waitForFunction(
+        (on) => {
+          const wrap = document.querySelector('.island-detail .detail-wrap');
+          const button = wrap?.querySelector('.island-expand');
+          const expanded = document.fullscreenElement === wrap || wrap?.classList.contains('island-wide');
+          return expanded === on && button?.getAttribute('aria-label') === (on ? '退出全屏' : '全屏');
+        },
+        expected,
+        { polling: 100 },
+      );
     }
     try {
       await p.goto(url);
       await p.wait(320);
       assert.equal(r.scenes, 0);
       await click('.island-entry [href$="/tour/"]');
+      await p.waitForURL(url + 'tour/', { waitUntil: 'domcontentloaded' });
       await ready();
-      const exit = p.frameLocator('iframe').getByRole('button', { name: '退出展示' });
-      await exit.waitFor();
-      // The tour is timed. Test its exit while it is active, before capturing a slow GPU frame.
-      await click(exit);
-      const play = p.locator('.island-tour');
-      await play.waitFor();
-      await p.shot('3d-' + engine + w, 30000);
-      assert((await play.isVisible()) && (await play.isEnabled()));
-      await click('.island-expand');
-      assert(
-        await p.evaluate(() => !!(document.fullscreenElement || document.querySelector('.island-wide'))),
-      );
-      await click('.island-expand');
-      assert(
-        !(await p.evaluate(
-          () => !!(document.fullscreenElement || document.querySelector('.island-wide')),
-        )),
-      );
+      await exitTour();
+      await p.shot('3d-' + engine + w, 60000);
+      await setExpanded(true);
+      await setExpanded(false);
       await click('#langBtn');
+      await p.locator('.island-tour').filter({ hasText: '30s tour' }).waitFor();
       assert.equal(await play.innerText(), '30s tour');
       assert.equal(r.scenes, 1);
       await click('#detailBack');
       await p.waitForURL(url);
       assert.equal(await p.locator('iframe').count(), 0);
       await click('.island-entry [href$="/explore/"]');
+      await p.waitForURL(url + 'explore/', { waitUntil: 'domcontentloaded' });
       await ready();
       assert((await play.isVisible()) && (await play.isEnabled()));
       assert.equal(await exit.isVisible(), false);
       assert.equal(r.scenes, 2);
       await click('.island-tour');
-      await exit.waitFor();
-      await click(exit);
+      await exitTour();
+      assert.equal(r.events.filter((entry) => entry === 'island:showcase/true').length, 2);
       await click('#detailBack');
       await p.waitForURL(url);
+      await p.waitForFunction(() => document.documentElement.lang === 'en');
       assert.equal(await p.locator('html').getAttribute('lang'), 'en');
       assert.deepEqual(p.err, []);
       r.ok = true;
     } catch (e) {
-      r.reason = e.message.slice(0, 225);
+      r.reason = e.message.slice(0, 1100);
       r.line = e.stack.split('\n').find((t) => t.includes('island.cjs'));
       r.url = p.url();
       await p.shot('3d-fail-' + engine + w).catch(() => {});
     } finally {
       save('island', runs);
-      console.log(JSON.stringify(r).slice(0, 560));
+      console.log(JSON.stringify(r).slice(0, 1800));
       await b.close();
     }
   }
