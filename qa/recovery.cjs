@@ -1,4 +1,4 @@
-const {make, browser, save, wrap}=require('./utils.cjs');
+const {make, browser, save, wrap, waitForIsland}=require('./utils.cjs');
 const {origin}=require('./urls.cjs');
 const assert=require('node:assert/strict');
 const results=[];
@@ -13,8 +13,7 @@ wrap(async()=>{
     await p.goto(origin+'/work/island/explore/');await p.locator('.island-status button:visible').waitFor();
     assert.equal(await p.locator('iframe').count(),0);
     await p.clickUI('.island-status button');
-    await p.locator('iframe:not([inert])').waitFor({timeout:52000});
-    await p.frameLocator('iframe').locator('canvas').first().waitFor({timeout:13000});
+    await waitForIsland(p);
     assert(await p.locator('.island-tour').isEnabled());record.sceneRetried=true;
     await p.goto(origin+'/work/paige/');await p.wait(200);
     const video=p.locator('video').first(),play=p.locator('[data-video-play]').first();

@@ -1,4 +1,4 @@
-const { make, browser, wrap, save } = require('./utils.cjs');
+const { make, browser, wrap, save, horizontalOverflow, waitForIsland } = require('./utils.cjs');
 const assert = require('node:assert/strict');
 const { origin } = require('./urls.cjs');
 const url = origin + '/work/island/';
@@ -13,7 +13,8 @@ wrap(async () => {
       p = await make(b, w, h, w < 500),
       r = { engine, w, ok: false, events: [], errs: p.err, scenes: 0 };
     runs.push(r);
-    p.setDefaultTimeout(9000);
+    p.setDefaultTimeout(30000);
+    p.setDefaultNavigationTimeout(45000);
     p.on('console', (m) => {
       if (m.text().startsWith('3d:')) r.events.push(m.text().slice(3));
       if (m.type() === 'error') r.errs.push(m.text().slice(0, 160));
@@ -33,14 +34,8 @@ wrap(async () => {
       await p.wait(340);
     };
     async function ready() {
-      await p
-        .locator('iframe:not([inert]), .island-status button:not([hidden])')
-        .first()
-        .waitFor({ timeout: 52000 });
-      if (await p.locator('.island-status button:visible').count()) throw Error('load failed');
-      await p.frameLocator('iframe').locator('canvas').first().waitFor({ timeout: 17000 });
-      await p.wait(680);
-      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+      await waitForIsland(p);
+      assert.equal(await p.evaluate(horizontalOverflow), 0);
     }
     try {
       await p.goto(url);
@@ -50,9 +45,11 @@ wrap(async () => {
       await ready();
       const exit = p.frameLocator('iframe').getByRole('button', { name: '退出展示' });
       await exit.waitFor();
-      await p.shot('3d-' + engine + w);
+      // The tour is timed. Test its exit while it is active, before capturing a slow GPU frame.
       await click(exit);
       const play = p.locator('.island-tour');
+      await play.waitFor();
+      await p.shot('3d-' + engine + w, 30000);
       assert((await play.isVisible()) && (await play.isEnabled()));
       await click('.island-expand');
       assert(

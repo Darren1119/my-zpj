@@ -45,8 +45,8 @@ async function make(b, width = 390, height = 844, touch = width < 1100, opts = {
     await el[touch ? 'tap' : 'click'](opts);
   };
   page.wait = async (ms = 330) => page.waitForTimeout(ms);
-  page.shot = async (name) =>
-    page.screenshot({ path: 'shots/' + name + '.png', scale: 'css', timeout: 8000 });
+  page.shot = async (name, timeout = 8000) =>
+    page.screenshot({ path: 'shots/' + name + '.png', scale: 'css', timeout });
   return page;
 }
 function wrap(f) {
@@ -84,4 +84,22 @@ async function gesture(p, x, y, dx, dy, n = 10) {
   await cdp.detach();
   await p.wait(440);
 }
-module.exports = { fs, pw, browser, make, save, wrap, gesture };
+// innerWidth includes a classic scrollbar. The two root widths measure the same content area.
+function horizontalOverflow() {
+  const root = document.documentElement;
+  return Math.max(0, root.scrollWidth - root.clientWidth);
+}
+
+async function waitForIsland(page) {
+  // The outer page has its own 45s load watchdog. Keep load failures distinct
+  // from a busy child renderer during the first software-rendered WebGL frame.
+  await page.locator('.island-scene iframe:not([inert]), .island-status button:visible')
+    .first().waitFor({ timeout: 52000 });
+  if (await page.locator('.island-status button').isVisible()) throw Error('Island failed to load');
+  const canvas = page.frameLocator('.island-scene iframe').locator('.canvas-wrap canvas').first();
+  await canvas.waitFor({ state: 'visible', timeout: 45000 });
+  if (!(await canvas.evaluate((el) => el.width > 0 && el.height > 0, undefined, { timeout: 30000 })))
+    throw Error('Island canvas has no drawing buffer');
+}
+
+module.exports = { fs, pw, browser, make, save, wrap, gesture, horizontalOverflow, waitForIsland };

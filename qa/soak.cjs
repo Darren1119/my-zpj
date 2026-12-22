@@ -1,4 +1,4 @@
-const { browser, make, wrap, save } = require('./utils.cjs');
+const { browser, make, wrap, save, horizontalOverflow } = require('./utils.cjs');
 const { origin } = require('./urls.cjs');
 const { strict: assert } = require('node:assert');
 const rounds = Number(process.env.ROUNDS || 61),
@@ -89,7 +89,7 @@ async function exercise(engine, width, height) {
         await p.wait(240);
         assert.equal(await p.locator('#stage[open]').count(), 0);
         assert.equal(await p.evaluate(() => document.body.style.overflow), '');
-        assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+        assert.equal(await p.evaluate(horizontalOverflow), 0);
         assert.deepEqual(p.err, []);
         assert.equal(await p.locator('html').getAttribute('lang'), 'zh-CN');
         t.ok = true;

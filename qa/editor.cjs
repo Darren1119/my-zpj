@@ -1,4 +1,4 @@
-const { make, browser, wrap, save, fs } = require('./utils.cjs');
+const { make, browser, wrap, save, fs, horizontalOverflow } = require('./utils.cjs');
 const assert = require('node:assert/strict'),
   path = require('node:path'),
   net = require('node:net');
@@ -68,7 +68,7 @@ wrap(async () => {
       return p;
     }
     async function fit(p) {
-      assert.equal(await p.evaluate(() => document.documentElement.scrollWidth - innerWidth), 0);
+      assert.equal(await p.evaluate(horizontalOverflow), 0);
       assert.deepEqual(
         p.err.filter((e) => !/422/.test(e)),
         [],

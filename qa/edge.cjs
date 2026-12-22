@@ -1,4 +1,4 @@
-const { make, browser, wrap, save } = require('./utils.cjs');
+const { make, browser, wrap, save, horizontalOverflow } = require('./utils.cjs');
 const assert = require('node:assert/strict');
 const { origin: base } = require('./urls.cjs');
 const records = [];
@@ -27,7 +27,7 @@ wrap(async () => {
       for (const path of ['/', '/work/paige/', '/writing/metrics/', '/work/island/']) {
         await to(path);
         for (const lang of ['zh', 'en']) {
-          const overflow = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth);
+          const overflow = await p.evaluate(horizontalOverflow);
           widths.push(overflow);
           await click('#langBtn');
         }

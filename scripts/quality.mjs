@@ -83,9 +83,12 @@ await exclusive(async () => {
     if (manifest) await verifyHost(origin, manifest);
     receipt.http = true;
     save();
-    const queue = suites.slice(),
-      failures = [];
-    async function worker() {
+    // Both of these suites render the complete island. Software WebGL on CI
+    // competes for the same CPU, so give each scene the runner to itself.
+    const parallel = [], scenes = [], failures = [];
+    for (const suite of suites)
+      (['island', 'recovery'].includes(suite[1]) ? scenes : parallel).push(suite);
+    async function worker(queue) {
       while (queue.length) {
         const [name, script, ...args] = queue.shift();
         log('Running ' + name);
@@ -112,7 +115,8 @@ await exclusive(async () => {
     }
     const n = Number(process.env.QA_WORKERS || 2);
     assert([1, 2, 3, 4].includes(n));
-    await Promise.all(Array.from({ length: n }, worker));
+    await Promise.all(Array.from({ length: n }, () => worker(parallel)));
+    await worker(scenes);
     if (failures.length) throw Error('Failed checks: ' + failures.join(', '));
     assert.equal(policyStamp(), initialPolicy);
     receipt.finished = new Date().toISOString();
