@@ -96,10 +96,44 @@ async function waitForIsland(page) {
   await page.locator('.island-scene iframe:not([inert]), .island-status button:visible')
     .first().waitFor({ timeout: 52000 });
   if (await page.locator('.island-status button').isVisible()) throw Error('Island failed to load');
-  const canvas = page.frameLocator('.island-scene iframe').locator('.canvas-wrap canvas').first();
-  await canvas.waitFor({ state: 'visible', timeout: 45000 });
-  if (!(await canvas.evaluate((el) => el.width > 0 && el.height > 0, undefined, { timeout: 30000 })))
-    throw Error('Island canvas has no drawing buffer');
+  // The scene is same-origin. Read its layout and drawing buffer together,
+  // without waiting on two more round trips to a busy frame.
+  await page.waitForFunction(() => {
+    const frame = document.querySelector('.island-scene iframe:not([inert])');
+    const canvas = frame?.contentDocument?.querySelector('.canvas-wrap canvas');
+    if (!canvas || canvas.width <= 0 || canvas.height <= 0) return false;
+    const rect = canvas.getBoundingClientRect();
+    return rect.width > 0 && rect.height > 0 &&
+      frame.contentWindow.getComputedStyle(canvas).visibility === 'visible';
+  }, undefined, { polling: 150, timeout: 90000 });
 }
 
-module.exports = { fs, pw, browser, make, save, wrap, gesture, horizontalOverflow, waitForIsland };
+// On CPU-only Linux runners, let Chromium use the native Mesa driver through X11.
+// Check the graphics context before the test. Never retry or swap a running scene.
+async function sceneBrowser(engine = 'chrome') {
+  if (engine !== 'chrome' || process.env.QA_SCENE_X11 !== '1') return browser(engine);
+  let instance;
+  try {
+    instance = await browser(engine, {
+      headless: false,
+      args: ['--mute-audio', '--ozone-platform=x11', '--use-angle=gl'],
+    });
+    const probe = await instance.newPage();
+    const renderer = await probe.evaluate(() => {
+      const gl = document.createElement('canvas').getContext('webgl2');
+      if (!gl) return null;
+      const debug = gl.getExtension('WEBGL_debug_renderer_info');
+      return gl.getParameter(debug ? debug.UNMASKED_RENDERER_WEBGL : gl.RENDERER);
+    });
+    await probe.close();
+    if (!renderer) throw Error('No WebGL 2 context');
+    console.log('Chromium WebGL 2 renderer:', renderer);
+    return instance;
+  } catch (e) {
+    await instance?.close();
+    console.log('X11 WebGL unavailable. Using the default Chromium renderer.', e.message.split('\n')[0]);
+    return browser(engine);
+  }
+}
+
+module.exports = { fs, pw, browser, make, save, wrap, gesture, horizontalOverflow, waitForIsland, sceneBrowser };

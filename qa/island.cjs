@@ -1,4 +1,4 @@
-const { make, browser, wrap, save, horizontalOverflow, waitForIsland } = require('./utils.cjs');
+const { make, sceneBrowser, wrap, save, horizontalOverflow, waitForIsland } = require('./utils.cjs');
 const assert = require('node:assert/strict');
 const { origin } = require('./urls.cjs');
 const url = origin + '/work/island/';
@@ -9,7 +9,7 @@ wrap(async () => {
     ['chrome', 390, 844],
     ['webkit', 390, 844],
   ]) {
-    const b = await browser(engine),
+    const b = await sceneBrowser(engine),
       p = await make(b, w, h, w < 500),
       r = { engine, w, ok: false, events: [], errs: p.err, scenes: 0 };
     runs.push(r);

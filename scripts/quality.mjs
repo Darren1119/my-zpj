@@ -95,7 +95,14 @@ await exclusive(async () => {
         const target = file('qa', name + '.json');
         const old = fs.statSync(target, { throwIfNoEntry: false })?.mtimeMs;
         try {
-          await run(process.execPath, ['qa/' + script + '.cjs', ...args.map(String)], project, {
+          const virtualDisplay = queue === scenes && process.platform === 'linux' &&
+            process.env.GITHUB_ACTIONS === 'true' && fs.existsSync('/usr/bin/xvfb-run');
+          const command = virtualDisplay
+            ? ['/usr/bin/xvfb-run', '-a', '-s', '-screen 0 1920x1200x24', process.execPath]
+            : [process.execPath];
+          const [program, ...prefix] = command;
+          await run(program, [...prefix, 'qa/' + script + '.cjs', ...args.map(String)], project, {
+            QA_SCENE_X11: virtualDisplay ? '1' : '',
             ORIGIN: origin,
             CASE: '',
             DEST: '',

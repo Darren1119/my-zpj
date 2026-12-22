@@ -61,10 +61,23 @@ wrap(async () => {
         }
         if (id === 'human') {
           await p.clickUI('#campShaker');
-          await p.wait(230);
+          // Reduced motion shortens the fades but the cards still have staggered delays.
+          await p.locator('#roomPop.open[aria-hidden="false"]').waitFor();
+          await p.waitForFunction(() => {
+            const cards = [...document.querySelectorAll('#roomPopStack .room-card')];
+            return cards.length > 0 && cards.every((el) => getComputedStyle(el).opacity === '1');
+          });
+          await p.evaluate(async () => {
+            await document.fonts.ready;
+            const visible = [...document.querySelectorAll('#roomPopStack img')].filter((img) => {
+              const { top, bottom } = img.getBoundingClientRect();
+              return bottom > 0 && top < innerHeight;
+            });
+            await Promise.all(visible.map((img) => img.decode()));
+          });
           await audit('cocktail', 'en');
           await p.clickUI('#roomPopStack .room-card[data-full]');
-          await p.wait(220);
+          await p.locator('#roomLightbox.open img').evaluate((img) => img.decode());
           await audit('lightbox', 'en');
         }
         if (id === 'resource-workshop') {

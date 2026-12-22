@@ -1,9 +1,9 @@
-const {make, browser, save, wrap, waitForIsland}=require('./utils.cjs');
+const {make, sceneBrowser, save, wrap, waitForIsland}=require('./utils.cjs');
 const {origin}=require('./urls.cjs');
 const assert=require('node:assert/strict');
 const results=[];
 wrap(async()=>{
- const b=await browser();
+ const b=await sceneBrowser();
  try{
   for(const [width,touch] of [[1440,false],[390,true]]){
    const p=await make(b,width,touch?844:900,touch,{reducedMotion:'reduce'});
