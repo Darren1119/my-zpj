@@ -1,7 +1,7 @@
 {
   "zh": {
     "blocks": {
-      "media-01": "<figure class=\"detail-example\"><div class=\"detail-example-head\">同一个“真实字段”需求，放错层就会变成质量问题。</div><div class=\"detail-example-grid\"><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Wrong Layer</div><div class=\"detail-example-line\">生成层写死商家名称、经营类目、城市</div><div class=\"detail-example-note\">页面更贴近 PRD，但长列压坏表格，标题语言也被带偏。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Right Layer</div><div class=\"detail-example-line\">大脑决定字段，生成层只保证稳定渲染</div><div class=\"detail-example-note\">真实字段可以进入页面，但渲染质量不跟着需求变化波动。</div></div></div></figure>"
+      "media-01": "<figure class=\"reading-comparison\" id=\"field-ownership\"><figcaption>表格显示哪些字段，谁来决定？</figcaption><dl><div><dt>原先</dt><dd><strong>把商家名称、经营类目和城市写死在生成层</strong><span>长列名挤乱了表格，英文界面也混入了中文标题。</span></dd></div><div><dt>调整后</dt><dd><strong>规划层选字段，生成层负责排版</strong><span>列名保持单行，表格过宽时在容器里横向滚动。</span></dd></div></dl></figure>"
     }
   }
 }

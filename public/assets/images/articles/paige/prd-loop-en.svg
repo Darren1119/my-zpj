@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="202" viewBox="0 0 690 202" role="img" aria-labelledby="title desc">
+  <title id="title">How Paige revises a page after evaluation</title>
+  <desc id="desc">Paige breaks down the PRD and generates a PageModel. The evaluator checks it against the requirements and sends missing items back for revision until the checks pass.</desc>
+  <rect width="690" height="202" fill="#f7f7f5"/>
+  <g font-family="'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">
+    <text x="81" y="81" font-size="16" font-weight="500" fill="#20211f">Plan from PRD</text>
+    <path d="M146 75H183m-7-5 7 5-7 5" fill="none" stroke="#6b6e6b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="192" y="48" width="162" height="54" rx="6" fill="#fff" stroke="#a7a9a5" stroke-width="1.2"/>
+    <text x="273" y="81" font-size="16" font-weight="500" fill="#20211f">Build PageModel</text>
+    <path d="M363 75H401m-7-5 7 5-7 5" fill="none" stroke="#6b6e6b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="410" y="48" width="148" height="54" rx="6" fill="#fff" stroke="#a7a9a5" stroke-width="1.2"/>
+    <text x="484" y="81" font-size="15.5" font-weight="500" fill="#20211f">Check each item</text>
+    <path d="M567 75H617m-7-5 7 5-7 5" fill="none" stroke="#6b6e6b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="592" y="62" font-size="14" font-weight="400" fill="#565955">Pass</text>
+    <text x="650" y="81" font-size="17" font-weight="500" fill="#20211f">Done</text>
+    <path d="M484 110V138Q484 152 470 152H452M305 152H287Q273 152 273 138V110m-5 7 5-7 5 7" fill="none" stroke="#3050ae" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="378.5" y="157" font-size="15" font-weight="500" fill="#3050ae">Fix gaps and retry</text>
+  </g>
+</svg>

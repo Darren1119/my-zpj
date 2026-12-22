@@ -427,15 +427,62 @@ article figcaption {
   font-size: 13px;
   color: var(--dim);
 }
+article .team-ai-figure {
+  margin: 1.5rem auto;
+}
+article .team-ai-figure:has(source[media="all"]) {
+  max-width: 27rem;
+}
+article .team-ai-figure img {
+  width: 100%;
+  margin-bottom: 0.75rem;
+  border-radius: 8px;
+}
+article .team-ai-zoom-hint {
+  display: none;
+}
 article .detail-video-start {
   display: none;
 }
-article .detail-example,
-article .detail-summary,
+article .reading-comparison,
 article .kd-grid {
   background: var(--bg);
   padding: 16px;
   border-radius: 7px;
+}
+article .reading-comparison figcaption {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--ink);
+}
+article .reading-comparison dl {
+  margin: 0;
+}
+article .reading-comparison dl > div,
+article .comparison-note {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+}
+article .reading-comparison dd {
+  margin: 0;
+}
+article .reading-comparison :is(dt, dd span, .comparison-note) {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--dim);
+}
+article .reading-comparison mark {
+  color: #3050ae;
+  background: transparent;
+  text-decoration: underline;
+}
+article .reading-comparison table {
+  display: table;
+  margin-top: 1rem;
+  table-layout: fixed;
+  width: 100%;
+  font-size: 0.875rem;
 }
 article table {
   display: block;

@@ -1,7 +1,7 @@
 {
   "zh": {
     "blocks": {
-      "media-01": "<figure class=\"detail-example\"><div class=\"detail-example-head\">同一个弹窗，在系统里和用户眼里是两种状态。</div><div class=\"detail-example-grid\"><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Model View</div><div class=\"detail-example-line\">Submit Button 存在</div><div class=\"detail-example-note\">字段、布局、按钮节点都在，模型认为任务已经完成。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">User View</div><div class=\"detail-example-line\">按钮渲染成透明</div><div class=\"detail-example-note\">用户看不见，也点不到。页面结构正确，但任务失败。</div></div></div></figure>"
+      "media-01": "<figure class=\"reading-comparison\" id=\"submit-button\"><figcaption>同一个弹窗，两种检查结果</figcaption><dl><div><dt>检查结构</dt><dd><strong>提交按钮存在</strong><span>字段、布局和按钮节点都齐全。</span></dd></div><div><dt>实际操作</dt><dd><strong>用户找不到提交按钮</strong><span>漏了一个 CSS 变量，文字和背景几乎透明。</span></dd></div></dl></figure>"
     }
   }
 }

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="690" height="202" viewBox="0 0 690 202" role="img" aria-labelledby="title desc">
+  <title id="title">Paige 如何根据检查结果修改页面</title>
+  <desc id="desc">Paige 将 PRD 拆成页面和需求点，生成 PageModel，逐项核对。发现遗漏就带着缺口返回修改，再次检查，直到通过。</desc>
+  <rect width="690" height="202" fill="#f7f7f5"/>
+  <g font-family="'Helvetica Neue', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" text-anchor="middle">
+    <text x="81" y="81" font-size="17" font-weight="500" fill="#20211f">拆解 PRD</text>
+    <path d="M146 75H183m-7-5 7 5-7 5" fill="none" stroke="#6b6e6b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="192" y="48" width="162" height="54" rx="6" fill="#fff" stroke="#a7a9a5" stroke-width="1.2"/>
+    <text x="273" y="81" font-size="17" font-weight="500" fill="#20211f">生成 PageModel</text>
+    <path d="M363 75H401m-7-5 7 5-7 5" fill="none" stroke="#6b6e6b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="410" y="48" width="148" height="54" rx="6" fill="#fff" stroke="#a7a9a5" stroke-width="1.2"/>
+    <text x="484" y="81" font-size="17" font-weight="500" fill="#20211f">逐项核对</text>
+    <path d="M567 75H617m-7-5 7 5-7 5" fill="none" stroke="#6b6e6b" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="592" y="62" font-size="14" font-weight="400" fill="#565955">通过</text>
+    <text x="650" y="81" font-size="17" font-weight="500" fill="#20211f">完成</text>
+    <path d="M484 110V138Q484 152 470 152H452M305 152H287Q273 152 273 138V110m-5 7 5-7 5 7" fill="none" stroke="#3050ae" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="378.5" y="157" font-size="15" font-weight="500" fill="#3050ae">补齐缺口再检查</text>
+  </g>
+</svg>

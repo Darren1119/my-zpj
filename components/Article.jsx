@@ -121,12 +121,15 @@ export default function Article({ id, copy }) {
     if (a && isPlain(e)) {
       e.preventDefault();
       const img = a.querySelector('img');
+      const diagram = a.dataset.teamAiZoom === 'diagram';
+      const current = img.currentSrc || img.src;
+      const enlarged = Math.ceil(img.getBoundingClientRect().width * 1.5);
       showZoom({
         trigger: a,
-        src: a.href,
-        fallback: img.currentSrc || img.src,
+        src: diagram ? current : a.href,
+        fallback: diagram ? a.href : current,
         alt: img.alt,
-        width: Math.max(+img.getAttribute('width'), Math.ceil(img.getBoundingClientRect().width * 1.5)),
+        width: diagram ? enlarged : Math.max(+img.getAttribute('width'), enlarged),
       });
     }
     const b = e.target.closest('[data-video-play]');

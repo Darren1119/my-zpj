@@ -442,6 +442,28 @@ async function exerciseMedia(page, rec) {
   await video.evaluate((v) => v.pause());
 }
 
+async function checkTableWords(page, rec) {
+  // A narrow cell can split a word even when the whole page fits the viewport.
+  const split = await page.locator('.team-ai-table tbody :is(th, td)').evaluateAll((cells) => {
+    const words = [];
+    const range = document.createRange();
+    for (const cell of cells) {
+      const walker = document.createTreeWalker(cell, NodeFilter.SHOW_TEXT);
+      while (walker.nextNode()) {
+        const text = walker.currentNode;
+        for (const match of text.data.matchAll(/[a-z]{4,}/gi)) {
+          range.setStart(text, match.index);
+          range.setEnd(text, match.index + match[0].length);
+          const lines = [...range.getClientRects()].map((rect) => Math.round(rect.top));
+          if (new Set(lines).size > 1) words.push(match[0]);
+        }
+      }
+    }
+    return words;
+  });
+  if (split.length) issue(rec, 'broken-table-words', split);
+}
+
 async function inspectLanguage(page, route, rec) {
   await page.evaluate(() => scrollTo({ top: 0, behavior: 'instant' }));
   await page.wait(180);
@@ -469,6 +491,7 @@ async function inspectLanguage(page, route, rec) {
     issue(rec, 'screenshot', brief(error.message));
   }
   await scrollPage(page, rec);
+  if (route.id === 'signal-ai-team' && rec.lang === 'en') await checkTableWords(page, rec);
   if (route.detail) await lastChapter(page, rec);
   rec.media.beforeActivation = await mediaState(page);
   rec.media.requestsBeforeActivation = rec.mediaRequests.slice();

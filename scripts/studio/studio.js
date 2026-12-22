@@ -121,6 +121,15 @@ function language(next) {
   $('body').scrollTop = $('render').scrollTop = 0;
   schedule();
 }
+// The preview pane can be much narrower than the window in split view.
+function fitDiagrams(root) {
+  const media = $('render').clientWidth < 720 ? 'all' : 'not all';
+  for (const source of root.querySelectorAll('.team-ai-figure source')) {
+    if (source.media !== media) source.media = media;
+  }
+}
+new ResizeObserver(() => fitDiagrams($('render'))).observe($('render'));
+
 function schedule() {
   const current = ++renderId;
   clearTimeout(delay);
@@ -146,13 +155,17 @@ function schedule() {
         a.setAttribute('aria-disabled', 'true');
       }
       for (const el of template.content.querySelectorAll('[src], [poster], [srcset]')) {
+        const variant = el.getAttribute('srcset');
         el.removeAttribute('srcset');
+        if (el.matches('.team-ai-figure source') && /^\/assets\/images\/[\w/-]+\.svg$/.test(variant))
+          el.srcset = preview + variant;
         for (const field of ['src', 'poster']) {
           const url = el.getAttribute(field);
           if (url?.startsWith('/assets/') && !url.startsWith('/assets/images/editor/'))
             el.setAttribute(field, preview + url);
         }
       }
+      fitDiagrams(template.content);
       const y = reader.scrollTop;
       reader.replaceChildren(template.content);
       reader.scrollTop = y;

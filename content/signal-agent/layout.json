@@ -1,7 +1,12 @@
 {
   "zh": {
     "blocks": {
-      "media-01": "<figure class=\"detail-example\"><div class=\"detail-example-head\">Paige 读 PRD 的关键，不是多问一次模型，而是每一轮都有结果反馈。</div><div class=\"detail-example-flow\"><div class=\"detail-example-step\"><div class=\"detail-example-label\">Plan</div><div class=\"detail-example-line\">拆页面和需求点</div><div class=\"detail-example-note\">先建立可检查的目标。</div></div><div class=\"detail-example-arrow\">→</div><div class=\"detail-example-step\"><div class=\"detail-example-label\">Generate</div><div class=\"detail-example-line\">生成 PageModel</div><div class=\"detail-example-note\">把计划变成结构化页面。</div></div><div class=\"detail-example-arrow\">→</div><div class=\"detail-example-step\"><div class=\"detail-example-label\">Evaluate</div><div class=\"detail-example-line\">指出缺口再修</div><div class=\"detail-example-note\">下一步由真实检查结果决定。</div></div></div></figure>"
+      "media-01": "<figure class=\"team-ai-figure\" id=\"prd-loop\"><a href=\"/assets/images/articles/paige/prd-loop.svg\" data-team-ai-zoom=\"diagram\" aria-haspopup=\"dialog\"><picture><source media=\"(max-width: 759px)\" srcset=\"/assets/images/articles/paige/prd-loop-mobile.svg\" width=\"360\" height=\"338\"><img src=\"/assets/images/articles/paige/prd-loop.svg\" alt=\"Paige 将 PRD 拆成页面和需求点，生成 PageModel，逐项核对。发现遗漏就带着缺口返回修改，再次检查，直到通过。\" width=\"690\" height=\"202\" loading=\"lazy\" data-media-original=\"/assets/images/articles/paige/prd-loop.svg\" decoding=\"async\"></picture><span class=\"team-ai-zoom-hint\">放大 ↗</span></a><figcaption>评价器指出具体遗漏，模型据此修改。</figcaption></figure>"
+    }
+  },
+  "en": {
+    "blocks": {
+      "media-01": "<figure class=\"team-ai-figure\" id=\"prd-loop\"><a href=\"/assets/images/articles/paige/prd-loop-en.svg\" data-team-ai-zoom=\"diagram\" aria-haspopup=\"dialog\"><picture><source media=\"(max-width: 759px)\" srcset=\"/assets/images/articles/paige/prd-loop-mobile-en.svg\" width=\"360\" height=\"338\"><img src=\"/assets/images/articles/paige/prd-loop-en.svg\" alt=\"Paige breaks down the PRD and generates a PageModel. The evaluator checks it against the requirements and sends missing items back for revision until the checks pass.\" width=\"690\" height=\"202\" loading=\"lazy\" data-media-original=\"/assets/images/articles/paige/prd-loop-en.svg\" decoding=\"async\"></picture><span class=\"team-ai-zoom-hint\">Zoom ↗</span></a><figcaption>The evaluator identifies omissions for the model to fix.</figcaption></figure>"
     }
   }
 }

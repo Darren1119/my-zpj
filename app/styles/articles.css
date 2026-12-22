@@ -51,17 +51,21 @@
   color: var(--mute);
   margin-bottom: 2em;
 }
-.team-ai-detail .team-ai-figure {
-  width: min(1120px, calc(100vw - 64px));
-  margin: 3rem 0 3rem 50%;
-  transform: translateX(-50%);
+.detail-body .team-ai-figure {
+  margin: 2.25rem auto;
+  scroll-margin-top: 6rem;
 }
-.team-ai-figure > a {
+.detail-body .team-ai-figure > a {
   display: block;
   position: relative;
   border: 0;
   line-height: 0;
+  text-decoration: none;
   cursor: zoom-in;
+}
+.team-ai-figure > a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
 }
 .team-ai-figure picture,
 .team-ai-figure img {
@@ -72,7 +76,7 @@
   border-radius: 8px;
   box-shadow: none;
 }
-.team-ai-detail .team-ai-figure figcaption,
+.detail-body .team-ai-figure figcaption,
 .team-ai-detail .team-ai-caption {
   font-size: 14px;
   line-height: 1.7;
@@ -80,21 +84,23 @@
   font-style: normal;
   margin-top: 16px;
 }
-.team-ai-detail .team-ai-figure figcaption {
-  max-width: 792px;
-  margin-left: auto;
-  margin-right: auto;
+.detail-body .team-ai-figure figcaption {
+  margin-top: 0.75rem;
+  padding-inline-end: 4.5rem;
+  color: var(--secondary);
+  text-wrap: balance;
 }
 .team-ai-zoom-hint {
   position: absolute;
-  bottom: 12px;
-  right: 16px;
-  color: #b4b5b7;
-  font-size: 12px;
-  line-height: 1.5;
-  background: #17191c;
-  padding: 4px 8px;
-  border-radius: 4px;
+  top: calc(100% + 0.75rem);
+  right: 0;
+  color: var(--secondary);
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+.team-ai-figure > a:is(:hover, :focus-visible) .team-ai-zoom-hint {
+  color: var(--ink);
+  text-decoration: underline;
 }
 .team-ai-table {
   margin: 2rem 0 0;
@@ -172,12 +178,9 @@
   outline: 2px solid var(--paper);
   outline-offset: -2px;
 }
-@media (max-width: 900px) {
-  .team-ai-detail .team-ai-figure {
-    width: min(540px, calc(100vw - 40px));
-  }
-  .team-ai-detail .team-ai-figure figcaption {
-    padding: 0 8px;
+@media (max-width: 759px) {
+  .detail-body .team-ai-figure {
+    max-width: 27rem;
   }
 }
 @media (max-width: 600px) {
@@ -192,17 +195,60 @@
   .team-ai-detail .detail-body h2 {
     font-size: 23px;
   }
-  .team-ai-detail .team-ai-figure {
-    width: calc(100vw - 24px);
-    margin-top: 2rem;
-    margin-bottom: 2rem;
-  }
   .team-ai-table table {
-    font-size: 13px;
+    font-size: 0.875rem;
+    overflow-wrap: anywhere;
+  }
+  .team-ai-article:lang(zh) .team-ai-table th:first-child {
+    width: calc(4em + 1rem);
+    white-space: nowrap;
   }
   .team-ai-table th,
   .team-ai-table td {
     padding: 12px 8px;
+  }
+}
+.team-ai-table:lang(en) table {
+  overflow-wrap: normal;
+  word-break: normal;
+}
+/* Long English words need the full row on narrow screens. Keep the column headers accessible. */
+@media (max-width: 480px) {
+  .team-ai-table:lang(en) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .team-ai-table:lang(en) tbody tr {
+    display: grid;
+    gap: 0.25rem;
+    padding: 1rem 0;
+    border-top: 1px solid var(--faint);
+  }
+  .team-ai-table:lang(en) tbody :is(th, td) {
+    width: auto;
+    padding: 0;
+    border: 0;
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+  .team-ai-table:lang(en) tbody td:last-child {
+    color: var(--secondary);
+    font-size: 0.875rem;
+  }
+}
+@media (max-width: 460px) {
+  .detail-body .team-ai-figure {
+    max-width: none;
+    margin: 2rem -0.75rem;
+  }
+  .detail-body .team-ai-figure figcaption {
+    padding-inline: 0.75rem 5.25rem;
+  }
+  .team-ai-zoom-hint {
+    right: 0.75rem;
   }
 }
 #page-detail.resource-workshop-detail {
