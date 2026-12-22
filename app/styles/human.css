@@ -459,12 +459,9 @@
   opacity: 0.38;
   fill: none;
 }
-.camp-tagline {
-  opacity: 0.58;
-  transition: opacity 0.22s ease;
-}
-.camp-stage:hover .camp-tagline {
-  opacity: 0.72;
+/* Each chip already fades in. Keep its text and light outline opaque at rest. */
+.room-hits .camp-tagline {
+  color: var(--room-heading);
 }
 .camp-hot {
   cursor: pointer;

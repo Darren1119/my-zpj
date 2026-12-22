@@ -15,6 +15,18 @@ wrap(async () => {
         await p.goto(origin + url, { waitUntil: 'load' });
         await p.wait(100);
         await p.addScriptTag({ path: rules });
+        // The five touch hints fade in once, independently of the room cards.
+        // Audit the visible labels in both languages, then the settled dialogs.
+        const touchHints = id === 'human' && w < 500;
+        async function waitForHints(shown) {
+          await p.waitForFunction((visible) => {
+            const stage = document.getElementById('campStage');
+            const hints = [...stage.querySelectorAll('.room-hits .camp-chip')];
+            return stage.classList.contains('chips-tease') === visible &&
+              hints.length === 5 &&
+              hints.every((hint) => getComputedStyle(hint).opacity === (visible ? '1' : '0'));
+          }, shown, { timeout: 7000 });
+        }
         async function audit(scope, lang) {
           const out = await p.evaluate(async () => {
             const report = await axe.run(document, {
@@ -42,9 +54,11 @@ wrap(async () => {
           if (out.violations.length)
             console.log(id, lang, scope, out.violations.map((t) => t.id + '/' + t.count).join(','));
         }
+        if (touchHints) await waitForHints(true);
         await audit('page', 'zh');
         await p.clickUI('#langBtn');
         await p.wait(185);
+        if (touchHints) await waitForHints(true);
         await audit('page', 'en');
         if (id === 'home') {
           await p.clickUI('.fd-open');
@@ -60,6 +74,7 @@ wrap(async () => {
           await audit('photo', 'en');
         }
         if (id === 'human') {
+          if (touchHints) await waitForHints(false);
           await p.clickUI('#campShaker');
           // Reduced motion shortens the fades but the cards still have staggered delays.
           await p.locator('#roomPop.open[aria-hidden="false"]').waitFor();
