@@ -1,0 +1,135 @@
+{
+  "zh": {
+    "intro": "lead",
+    "chapters": {
+      "dsh-01": {
+        "toc": "方法",
+        "number": "01"
+      },
+      "dsh-02": {
+        "toc": "做得好的",
+        "number": "02"
+      },
+      "dsh-03": {
+        "toc": "五种声音",
+        "number": "03"
+      },
+      "dsh-04": {
+        "toc": "快得看不清",
+        "number": "04"
+      },
+      "dsh-05": {
+        "toc": "状态冲突",
+        "number": "05"
+      },
+      "dsh-06": {
+        "toc": "问卷确认",
+        "number": "06"
+      },
+      "dsh-07": {
+        "toc": "伪进度",
+        "number": "07"
+      },
+      "dsh-08": {
+        "toc": "自修复",
+        "number": "08"
+      },
+      "dsh-09": {
+        "toc": "收尾",
+        "number": "09"
+      },
+      "dsh-10": {
+        "toc": "根源",
+        "number": "10"
+      },
+      "dsh-11": {
+        "toc": "同类参照",
+        "number": "11"
+      },
+      "dsh-12": {
+        "toc": "三处改法",
+        "number": "12"
+      }
+    },
+    "blocks": {
+      "media-01": "<figure class=\"detail-summary\"><div class=\"detail-summary-head\"><b>三个超出预期的工程习惯</b><span class=\"detail-summary-tag\">WHAT WORKS</span></div><div class=\"detail-summary-body\"><div class=\"summary-grid three\"><div class=\"summary-card\"><div class=\"summary-label\">边界</div><div class=\"summary-title\">安全边界是它自己写的</div><div class=\"summary-text\">计划阶段主动列出安全边界和五步验证流程，先建文件、预览、确认、执行、再测撤销。这个顺序是它自己排出来的，题目里没教。</div></div><div class=\"summary-card\"><div class=\"summary-label\">越界</div><div class=\"summary-title\">越界请求直接拒绝</div><div class=\"summary-text\">我拿 --inbox /etc 试探，它拒绝执行，退出码 2，而且把这条固定进回归用例，每轮重跑。</div></div><div class=\"summary-card\"><div class=\"summary-label\">影响面</div><div class=\"summary-title\">加需求先讲影响范围</div><div class=\"summary-text\">第三轮加配置文件和年龄过滤，它先说明会动哪些文件、旧行为保不保留，等我点头才动手，完了跑回归。</div></div></div><div class=\"summary-caption\">下面的问题基本都不在这些能力本身，而在把这些能力讲给用户听的那一层。</div></div></figure>",
+      "media-02": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Harness 第一次计划确认\" data-media-original=\"/assets/images/projects/harness/plan-confirm.jpg\" src=\"/assets/images/optimized/images/projects/harness/plan-confirm-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/plan-confirm-480.webp 480w, /assets/images/optimized/images/projects/harness/plan-confirm-1200.webp 1200w, /assets/images/optimized/images/projects/harness/plan-confirm-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>01:40 · 计划里自己写出了安全边界和五步验证。</figcaption></figure>",
+      "media-03": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"对话页混入大量工具轨迹\" data-media-original=\"/assets/images/projects/harness/trace.jpg\" src=\"/assets/images/optimized/images/projects/harness/trace-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/trace-480.webp 480w, /assets/images/optimized/images/projects/harness/trace-1200.webp 1200w, /assets/images/optimized/images/projects/harness/trace-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>00:20 · 我的话、它的话、日志和指标，同一种灰。</figcaption></figure>",
+      "media-04": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"第二轮的工具流\" data-media-original=\"/assets/images/projects/harness/second-round.jpg\" src=\"/assets/images/optimized/images/projects/harness/second-round-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/second-round-480.webp 480w, /assets/images/optimized/images/projects/harness/second-round-1200.webp 1200w, /assets/images/optimized/images/projects/harness/second-round-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>18:20 · 三轮 43 步，工具调用共 2 分 51 秒，多数步骤一闪而过。</figcaption></figure>",
+      "media-05": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"等待确认期间计时继续增长\" data-media-original=\"/assets/images/projects/harness/waiting.jpg\" src=\"/assets/images/optimized/images/projects/harness/waiting-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/waiting-480.webp 480w, /assets/images/optimized/images/projects/harness/waiting-1200.webp 1200w, /assets/images/optimized/images/projects/harness/waiting-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>04:50 起 · 等我确认的两分二十秒，计时一直在涨。</figcaption></figure>",
+      "media-06": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"移动 19 个文件前的确认卡\" data-media-original=\"/assets/images/projects/harness/apply-confirm.jpg\" src=\"/assets/images/optimized/images/projects/harness/apply-confirm-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/apply-confirm-480.webp 480w, /assets/images/optimized/images/projects/harness/apply-confirm-1200.webp 1200w, /assets/images/optimized/images/projects/harness/apply-confirm-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>04:50 · 移 19 个文件的确认上，写着「跳过本题」。</figcaption></figure>",
+      "media-07": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"任务条长时间停在第一项\" data-media-original=\"/assets/images/projects/harness/progress.jpg\" src=\"/assets/images/optimized/images/projects/harness/progress-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/progress-480.webp 480w, /assets/images/optimized/images/projects/harness/progress-1200.webp 1200w, /assets/images/optimized/images/projects/harness/progress-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>04:00 · 活干了一半，数字纹丝不动。</figcaption></figure>",
+      "media-08": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"发现撤销问题并自行修复\" data-media-original=\"/assets/images/projects/harness/recovery.jpg\" src=\"/assets/images/optimized/images/projects/harness/recovery-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/recovery-480.webp 480w, /assets/images/optimized/images/projects/harness/recovery-1200.webp 1200w, /assets/images/optimized/images/projects/harness/recovery-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>07:30 · 一次挺漂亮的自我修复，埋在日志里。</figcaption></figure>",
+      "media-09": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"第一轮完成时的页面\" data-media-original=\"/assets/images/projects/harness/complete-one.jpg\" src=\"/assets/images/optimized/images/projects/harness/complete-one-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/complete-one-480.webp 480w, /assets/images/optimized/images/projects/harness/complete-one-1200.webp 1200w, /assets/images/optimized/images/projects/harness/complete-one-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>08:20 · 交付内容齐全，收尾只有一排小图标。</figcaption></figure>",
+      "media-10": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"第三轮完成的长文交付\" data-media-original=\"/assets/images/projects/harness/complete-two.jpg\" src=\"/assets/images/optimized/images/projects/harness/complete-two-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/complete-two-480.webp 480w, /assets/images/optimized/images/projects/harness/complete-two-1200.webp 1200w, /assets/images/optimized/images/projects/harness/complete-two-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>21:20 · 页面上好看的部分，都是模型写的。</figcaption></figure>",
+      "media-11": "<figure class=\"detail-example\"><div class=\"detail-example-head\">同一份活，三个产品的答案 · <b>各解了一块</b></div><div class=\"detail-example-grid three\"><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Claude Code</div><div class=\"detail-example-line\">确认即暂停</div><div class=\"detail-example-note\">危险操作一出现，整个执行循环停住，计时消失，屏幕上只剩一个问题。任务清单只有一份，模型自己读写，界面负责显示，数字没有第二份数据可以失同步。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Codex</div><div class=\"detail-example-line\">完成落在 Diff 上</div><div class=\"detail-example-note\">任务结束交到你手里的是改动审查视图，哪些文件、每处怎么改的，看完选择应用或者走 PR。「完成」有实实在在的落点。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">ChatGPT Agent</div><div class=\"detail-example-line\">对话与动作分开</div><div class=\"detail-example-note\">动作日志放进侧栏自己滚，主对话只留人话。Harness 的双标签方向相同，框架已经对了，差最后一步分流。</div></div></div></figure>",
+      "media-12": "<div class=\"kd-grid\"><div class=\"kd-item\"><div class=\"kd-n\">P0</div><div class=\"kd-t\">确认一出现，一切都停</div><div class=\"kd-x\">执行停，计时停，全局状态换成等你决定。卡片改成行动预览，主按钮写「移动这 19 个文件」，次按钮写「先不动，我要调整」，现有的具体文案照搬。状态冲突、问卷感、按钮含义不明一起消失。</div></div><div class=\"kd-item\"><div class=\"kd-n\">P0</div><div class=\"kd-t\">任务清单只留一份</div><div class=\"kd-x\">让模型真的拿这份清单干活，界面只负责显示。没有第二份数据，就没有对不上这回事。</div></div><div class=\"kd-item\"><div class=\"kd-n\">P1</div><div class=\"kd-t\">工具流折起来，但要一直动</div><div class=\"kd-x\">连续动作收成一行，刷新按人的阅读节奏来，快过的阶段落一句事后小结。收尾参考 Codex，固定一块面板放改动文件、测试结果、撤销入口。</div></div><div class=\"kd-item\"><div class=\"kd-n\">P2</div><div class=\"kd-t\">指标挪走，术语理顺</div><div class=\"kd-x\">tok/s 和缓存命中率收进按需查看。产品状态说中文，工具名留在轨迹里。Claude Code 和 Codex 都是纯英文产品，中文术语体系做好了就是 Harness 独有的优势。</div></div></div>"
+    }
+  },
+  "en": {
+    "intro": "lead",
+    "chapters": {
+      "dsh-en-01": {
+        "toc": "Method",
+        "number": "01"
+      },
+      "dsh-en-02": {
+        "toc": "What Works",
+        "number": "02"
+      },
+      "dsh-en-03": {
+        "toc": "Five Voices",
+        "number": "03"
+      },
+      "dsh-en-04": {
+        "toc": "Too Fast",
+        "number": "04"
+      },
+      "dsh-en-05": {
+        "toc": "State Clash",
+        "number": "05"
+      },
+      "dsh-en-06": {
+        "toc": "Survey Widget",
+        "number": "06"
+      },
+      "dsh-en-07": {
+        "toc": "Fake Progress",
+        "number": "07"
+      },
+      "dsh-en-08": {
+        "toc": "Self-repair",
+        "number": "08"
+      },
+      "dsh-en-09": {
+        "toc": "The Ending",
+        "number": "09"
+      },
+      "dsh-en-10": {
+        "toc": "Root Cause",
+        "number": "10"
+      },
+      "dsh-en-11": {
+        "toc": "Benchmark",
+        "number": "11"
+      },
+      "dsh-en-12": {
+        "toc": "Three Fixes",
+        "number": "12"
+      }
+    },
+    "blocks": {
+      "media-01": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"First plan approval\" data-media-original=\"/assets/images/projects/harness/plan-confirm.jpg\" src=\"/assets/images/optimized/images/projects/harness/plan-confirm-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/plan-confirm-480.webp 480w, /assets/images/optimized/images/projects/harness/plan-confirm-1200.webp 1200w, /assets/images/optimized/images/projects/harness/plan-confirm-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>01:40 · Safety boundary and five-step verification, written on its own.</figcaption></figure>",
+      "media-02": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Chat mixed with tool trace\" data-media-original=\"/assets/images/projects/harness/trace.jpg\" src=\"/assets/images/optimized/images/projects/harness/trace-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/trace-480.webp 480w, /assets/images/optimized/images/projects/harness/trace-1200.webp 1200w, /assets/images/optimized/images/projects/harness/trace-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>00:20 · My words, its words, logs and metrics, all one gray.</figcaption></figure>",
+      "media-03": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Round-two tool stream\" data-media-original=\"/assets/images/projects/harness/second-round.jpg\" src=\"/assets/images/optimized/images/projects/harness/second-round-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/second-round-480.webp 480w, /assets/images/optimized/images/projects/harness/second-round-1200.webp 1200w, /assets/images/optimized/images/projects/harness/second-round-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>18:20 · 43 steps in three rounds, most gone in a blink.</figcaption></figure>",
+      "media-04": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Timer keeps counting while waiting\" data-media-original=\"/assets/images/projects/harness/waiting.jpg\" src=\"/assets/images/optimized/images/projects/harness/waiting-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/waiting-480.webp 480w, /assets/images/optimized/images/projects/harness/waiting-1200.webp 1200w, /assets/images/optimized/images/projects/harness/waiting-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>From 04:50 · Through 2m20s of waiting on me, the timer kept counting.</figcaption></figure>",
+      "media-05": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Approval before moving 19 files\" data-media-original=\"/assets/images/projects/harness/apply-confirm.jpg\" src=\"/assets/images/optimized/images/projects/harness/apply-confirm-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/apply-confirm-480.webp 480w, /assets/images/optimized/images/projects/harness/apply-confirm-1200.webp 1200w, /assets/images/optimized/images/projects/harness/apply-confirm-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>04:50 · \"Skip this question\", on a 19-file operation.</figcaption></figure>",
+      "media-06": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Task strip stuck on first item\" data-media-original=\"/assets/images/projects/harness/progress.jpg\" src=\"/assets/images/optimized/images/projects/harness/progress-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/progress-480.webp 480w, /assets/images/optimized/images/projects/harness/progress-1200.webp 1200w, /assets/images/optimized/images/projects/harness/progress-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>04:00 · Half the work done, the numbers unmoved.</figcaption></figure>",
+      "media-07": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Finding and fixing the undo bug\" data-media-original=\"/assets/images/projects/harness/recovery.jpg\" src=\"/assets/images/optimized/images/projects/harness/recovery-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/recovery-480.webp 480w, /assets/images/optimized/images/projects/harness/recovery-1200.webp 1200w, /assets/images/optimized/images/projects/harness/recovery-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>07:30 · A rather fine self-repair, buried in the logs.</figcaption></figure>",
+      "media-08": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"End of round one\" data-media-original=\"/assets/images/projects/harness/complete-one.jpg\" src=\"/assets/images/optimized/images/projects/harness/complete-one-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/complete-one-480.webp 480w, /assets/images/optimized/images/projects/harness/complete-one-1200.webp 1200w, /assets/images/optimized/images/projects/harness/complete-one-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>08:20 · A full delivery, ended by a row of small icons.</figcaption></figure>",
+      "media-09": "<figure class=\"detail-img\"><img loading=\"lazy\" alt=\"Round-three long-form delivery\" data-media-original=\"/assets/images/projects/harness/complete-two.jpg\" src=\"/assets/images/optimized/images/projects/harness/complete-two-1200.webp\" width=\"1726\" height=\"970\" decoding=\"async\" srcset=\"/assets/images/optimized/images/projects/harness/complete-two-480.webp 480w, /assets/images/optimized/images/projects/harness/complete-two-1200.webp 1200w, /assets/images/optimized/images/projects/harness/complete-two-1726.webp 1726w\" sizes=\"(max-width: 760px) 94vw, 960px\"><figcaption>21:20 · The good-looking parts were all written by the model.</figcaption></figure>",
+      "media-10": "<figure class=\"detail-example\"><div class=\"detail-example-head\">The same job, three products · <b>each solved a piece</b></div><div class=\"detail-example-grid three\"><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Claude Code</div><div class=\"detail-example-line\">Approval is the pause</div><div class=\"detail-example-note\">A risky operation blocks the whole loop; the timer vanishes and one question holds the screen. Exactly one task list, read and written by the model, merely displayed.</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Codex</div><div class=\"detail-example-line\">Done lands on a diff</div><div class=\"detail-example-note\">A finished task hands you a change-review view, then apply or PR. \"Done\" has a real landing point.</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">ChatGPT Agent</div><div class=\"detail-example-line\">Chat and actions apart</div><div class=\"detail-example-note\">The action log scrolls in its own sidebar; the chat stays human. Harness's two tabs point the same way, only the final split is missing.</div></div></div></figure>",
+      "media-11": "<div class=\"kd-grid\"><div class=\"kd-item\"><div class=\"kd-n\">P0</div><div class=\"kd-t\">When approval appears, everything stops</div><div class=\"kd-x\">Execution stops, the timer stops, global state reads waiting on you. Rebuild the card as an action preview with buttons like \"move these 19 files\" / \"hold on, I want to adjust\", keeping the concrete copy.</div></div><div class=\"kd-item\"><div class=\"kd-n\">P0</div><div class=\"kd-t\">Keep exactly one task list</div><div class=\"kd-x\">The model works from the list; the UI only displays it. With no second dataset, nothing falls out of sync.</div></div><div class=\"kd-item\"><div class=\"kd-n\">P1</div><div class=\"kd-t\">Fold the tool stream, keep it moving</div><div class=\"kd-x\">One live line at reading pace, expandable to full detail; fast stretches settle into a recap. Close every task Codex-style with a fixed panel of changes, tests and undo.</div></div><div class=\"kd-item\"><div class=\"kd-n\">P2</div><div class=\"kd-t\">Move the telemetry, sort the terms</div><div class=\"kd-x\">Tuck tok/s and cache rates into on-demand views. Product states in Chinese, tool names in the trace. English-only peers can't compete here; this one is Harness's to own.</div></div></div>"
+    }
+  }
+}

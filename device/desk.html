@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>真机验收 · 谢松伦作品集</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font:
+          16px/1.73 -apple-system,
+          BlinkMacSystemFont,
+          'PingFang SC',
+          sans-serif;
+        color: #142e25;
+        background: #f9faf6;
+        width: min(91%, 900px);
+        margin: 0 auto;
+        padding: 36px 0 60px;
+      }
+      h1,
+      h2,
+      p {
+        margin: 0;
+      }
+      h1 {
+        font-size: clamp(28px, 4vw, 43px);
+        letter-spacing: -0.04em;
+        line-height: 1.35;
+        margin: 34px 0 9px;
+      }
+      h2 {
+        font-size: 20px;
+      }
+      p,
+      li {
+        color: #42584f;
+      }
+      p {
+        margin: 7px 0 14px;
+      }
+      .head,
+      .controls {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px;
+        justify-content: space-between;
+      }
+      .head {
+        font-size: 14px;
+        padding-bottom: 17px;
+        border-bottom: 1px solid #c9d5ce;
+      }
+      main {
+        display: grid;
+        grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+        gap: 44px;
+        margin: 34px 0 42px;
+        align-items: center;
+      }
+      .controls {
+        justify-content: flex-start;
+        gap: 10px;
+      }
+      #screen {
+        background: #fff;
+        border: 1px solid #d5dfd8;
+        border-radius: 12px;
+        display: grid;
+        place-items: center;
+        aspect-ratio: 1;
+        padding: 18px;
+        text-align: center;
+        font-size: 14px;
+      }
+      #screen b {
+        font-size: 18px;
+      }
+      #qr {
+        width: 100%;
+        height: auto;
+      }
+      button,
+      select {
+        font: inherit;
+        color: #214336;
+        background: white;
+        border: 1px solid #bccfc4;
+        border-radius: 7px;
+        min-height: 44px;
+        padding: 8px 15px;
+        cursor: pointer;
+        max-width: 100%;
+      }
+      button {
+        border-color: transparent;
+        background: #09604a;
+        color: white;
+      }
+      #stop {
+        background: #8f3b23;
+      }
+      #status {
+        color: #006656;
+      }
+      section {
+        border-top: 1px solid #d1ddd6;
+        padding-top: 18px;
+      }
+      small {
+        color: #53685e;
+      }
+      #network {
+        margin-top: 12px;
+        margin-bottom: 12px;
+      }
+      #error {
+        color: #904229;
+      }
+      #error:empty {
+        display: none;
+      }
+      button[disabled] {
+        opacity: 0.45;
+      }
+      ul {
+        padding-left: 1.3em;
+        font-size: 15px;
+      }
+      #last {
+        white-space: pre-line;
+        overflow-wrap: anywhere;
+      }
+      #last:not(:empty) {
+        padding: 15px 18px;
+        border-left: 3px solid #16866c;
+        background: #edf4ee;
+      }
+      #summary {
+        font-size: 14px;
+      }
+      .code {
+        font-family: ui-monospace, monospace;
+        font-size: 13px;
+      }
+      #copy {
+        background: white;
+        color: #126451;
+        border: 1px solid #bdd0c3;
+        font-size: 14px;
+      }
+      #link {
+        font:
+          14px/1.5 ui-monospace,
+          monospace;
+        overflow-wrap: anywhere;
+        user-select: all;
+      }
+      #link:not(:empty) {
+        margin-top: 10px;
+      }
+      @media (max-width: 700px) {
+        main {
+          grid-template-columns: 1fr;
+          gap: 14px;
+          margin: 18px 0;
+        }
+        #screen {
+          width: min(100%, 300px);
+          margin: auto;
+        }
+        body {
+          padding-top: 20px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="head"><b>谢松伦作品集　/　真机验收</b><span id="status">正在读取</span></div>
+    <h1>用手机走一遍作品集</h1>
+    <p>只在可信的家庭或办公网络中使用。电脑与手机需要连接同一个局域网，验收期间请保持电脑唤醒。</p>
+    <main>
+      <div>
+        <h2 id="step">开启临时连接</h2>
+        <p id="hint">电脑先显示二维码，再用手机系统相机扫码，在 Safari 或 Chrome 里打开。</p>
+        <label id="picker">电脑网络地址<br /><select id="network"></select></label>
+        <div class="controls">
+          <button id="start" disabled>开启 30 分钟验收</button><button id="stop" hidden>关闭连接</button
+          ><button id="copy" hidden>显示一次性链接</button>
+        </div>
+        <div id="link"></div>
+        <p id="error" role="alert"></p>
+        <ul>
+          <li>二维码仅能配对一个浏览器。换设备前请重新开启。</li>
+          <li>局域网通过 HTTP 传输。仅提供本次静态快照和验收表，编辑器与草稿不会开放。</li>
+          <li>关闭连接、退出启动终端或超时均会停止分享。关闭浏览器标签页不会提前停止服务。</li>
+        </ul>
+      </div>
+      <div id="screen">
+        <img id="qr" alt="手机验收一次性二维码" hidden />
+        <div id="blank">
+          <b>未开放</b>
+          <p>开启后在这里扫码</p>
+        </div>
+      </div>
+    </main>
+    <section>
+      <div class="head">
+        <h2 id="recordTitle">本次实测记录</h2>
+        <span id="summary"></span>
+      </div>
+      <p id="last"></p>
+      <p id="empty">尚无手机提交。扫码、模拟浏览器和自动检查都不会标记真机通过。</p>
+      <small
+        >每次提交都保存在本机主工程的
+        <span class="code">.local/device-results/</span> 目录。完成一台手机后请关闭连接。</small
+      >
+    </section>
+    <script>
+      const $ = (id) => document.getElementById(id),
+        labels = [
+          '首页与作品',
+          '阅读和返回',
+          '视频',
+          '照片与声音',
+          '3D 互动',
+          '旧链接与双语',
+          '附件与异常页',
+        ];
+      let busy = false,
+        lastLink = '',
+        serial = 0;
+      async function api(action, options = {}) {
+        const response = await fetch('/' + action, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json', 'X-Local-Desk': '__ADMIN__' },
+          body: JSON.stringify(options),
+        });
+        const data = await response.json();
+        if (!response.ok) throw Error(data.error);
+        return data;
+      }
+      function draw(info) {
+        const { active, addresses, latest, revision, kind } = info;
+        const paired = active?.used,
+          available = addresses.length > 0;
+        const old = $('network').value;
+        if (
+          addresses.map((i) => i.ip).join() !==
+          Array.from($('network').options)
+            .map((o) => o.value)
+            .join()
+        ) {
+          $('network').replaceChildren(...addresses.map((a) => new Option(a.name + ' · ' + a.ip, a.ip)));
+          if (addresses.some((a) => a.ip === old)) $('network').value = old;
+        }
+        $('status').textContent = active
+          ? '剩余 ' + Math.max(1, Math.ceil((active.expires - Date.now()) / 60000)) + ' 分钟'
+          : '仅本机可见';
+        $('step').textContent = paired ? '手机已配对' : active ? '用手机扫描二维码' : '开启临时连接';
+        $('hint').textContent = paired
+          ? '请在手机上打开各项任务，试用后回到验收表提交结果。'
+          : active
+            ? '用手机相机扫码，在 Safari 或 Chrome 点「连接并开始验收」。不要转发链接。'
+            : available
+              ? '请选择与手机同一网络的地址。默认不对外提供访问。'
+              : '没有可用的私有网络地址。连接可信 Wi-Fi 后，此处会自动更新。';
+        $('picker').hidden = $('start').hidden = !!active;
+        $('start').disabled = busy || !available;
+        $('stop').hidden = !active;
+        $('stop').disabled = busy;
+        $('copy').hidden = !active?.url;
+        if (lastLink !== active?.url) {
+          lastLink = active?.url;
+          $('link').textContent = '';
+        }
+        $('qr').hidden = !active?.qr;
+        if (active?.qr && $('qr').getAttribute('src') !== active.qr) $('qr').src = active.qr;
+        if (!active?.qr) $('qr').removeAttribute('src');
+        $('blank').hidden = !!active?.qr;
+        $('blank').innerHTML = paired
+          ? '<b>已连接</b><p>一次性链接已失效</p>'
+          : '<b>未开放</b><p>开启后在这里扫码</p>';
+        $('summary').textContent = kind + ' · ' + revision.slice(0, 12);
+        $('recordTitle').textContent = info.fromHistory ? '本版本上次提交 · 本次待测' : '本次实测记录';
+        $('empty').hidden = !!latest;
+        $('last').textContent = latest
+          ? [
+              latest.device + ' · ' + new Date(latest.time).toLocaleString('zh-CN') + ' · 用户提交',
+              ...latest.answers.map(
+                (k, n) => labels[n] + '　' + { todo: '待测', pass: '通过', issue: '有问题' }[k],
+              ),
+              latest.note,
+            ]
+              .filter(Boolean)
+              .join('\n')
+          : '';
+      }
+      async function refresh(action = 'state') {
+        if (busy && action === 'state') return;
+        const id = ++serial;
+        busy = true;
+        $('start').disabled = $('stop').disabled = true;
+        try {
+          const v = await api(action, { ip: $('network').value });
+          if (id !== serial) return;
+          busy = false;
+          draw(v);
+          if (action !== 'state') $('error').textContent = '';
+        } catch (e) {
+          if (id !== serial) return;
+          busy = false;
+          $('error').textContent =
+            action === 'state' ? '无法连接电脑上的验收服务。请重新启动。' : e.message;
+          $('start').disabled = $('stop').disabled = false;
+        }
+      }
+      $('start').onclick = () => refresh('start');
+      $('stop').onclick = () => refresh('stop');
+      $('copy').onclick = () => {
+        $('link').textContent = $('link').textContent ? '' : lastLink;
+      };
+      refresh();
+      setInterval(() => refresh(), 2600);
+    </script>
+  </body>
+</html>

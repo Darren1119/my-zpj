@@ -1,0 +1,335 @@
+{
+  "archive": {
+    "name": "Archive",
+    "eyebrow": {
+      "zh": "历史作品",
+      "en": "Past Work"
+    },
+    "intro": {
+      "zh": "过去参与的企业级产品项目：视频剪辑、经营分析、视频云体验和设计系统建设。",
+      "en": "Past enterprise product work: video editing, analytics, video-cloud UX, and design-system work."
+    },
+    "previous": {
+      "name": {
+        "zh": "旧版作品集 · 含<b>动态演示</b>",
+        "en": "Previous Portfolio · With <b>Motion Demos</b>"
+      },
+      "desc": {
+        "zh": "部分项目的动态效果与视频演示收录在旧版作品集《Product Designer-谢松伦》，想看动效可前往查看。",
+        "en": "Motion effects and video walkthroughs of several projects live in the previous portfolio. Click to view."
+      },
+      "href": "https://www.yuque.com/dacaibao/zakds2?#"
+    },
+    "cards": [
+      {
+        "id": "onvideo",
+        "featured": true,
+        "photo": {
+          "src": "/assets/images/optimized/images/projects/onvideo-card-1200.webp",
+          "width": 1400,
+          "height": 788,
+          "srcSet": "/assets/images/optimized/images/projects/onvideo-card-480.webp 480w, /assets/images/optimized/images/projects/onvideo-card-1200.webp 1200w, /assets/images/optimized/images/projects/onvideo-card-1400.webp 1400w",
+          "sizes": "(max-width: 640px) 45vw, 320px",
+          "alt": {
+            "zh": "快手云剪 Onvideo",
+            "en": "Kuaishou Onvideo"
+          }
+        },
+        "tag": {
+          "zh": "视频 SaaS · 快手",
+          "en": "Video SaaS · Kuaishou"
+        },
+        "title": {
+          "zh": "快手云剪 Onvideo — 从 0 到 1",
+          "en": "Kuaishou Onvideo — 0 to 1 Rebuild"
+        },
+        "description": {
+          "zh": "面向多端协同视频剪辑的 SaaS 产品。参与视觉与交互重构，梳理剪辑链路、协作方式和关键操作，沉淀 10+ 外观专利、1 项发明专利。",
+          "en": "A SaaS product for collaborative cloud video editing. Rebuilt key visual and interaction flows around editing, collaboration, and core operations, with 10+ design patents and 1 invention patent."
+        },
+        "meta": [
+          {
+            "zh": "Web 端",
+            "en": "Web Platform"
+          },
+          {
+            "zh": "0→1 重构",
+            "en": "0→1 Rebuild"
+          },
+          {
+            "zh": "该产品 10+ 专利",
+            "en": "10+ Patents (this product)"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "babi",
+        "photo": {
+          "src": "/assets/images/optimized/images/projects/babi-card-1200.webp",
+          "width": 1400,
+          "height": 775,
+          "srcSet": "/assets/images/optimized/images/projects/babi-card-480.webp 480w, /assets/images/optimized/images/projects/babi-card-1200.webp 1200w, /assets/images/optimized/images/projects/babi-card-1400.webp 1400w",
+          "sizes": "(max-width: 640px) 45vw, 320px",
+          "alt": {
+            "zh": "BABI 经营分析平台",
+            "en": "BABI Analytics Platform"
+          }
+        },
+        "tag": {
+          "zh": "数据分析 · 字节跳动",
+          "en": "Analytics · ByteDance"
+        },
+        "title": {
+          "zh": "BABI 经营分析平台重构",
+          "en": "BABI Analytics Platform Rebuild"
+        },
+        "description": {
+          "zh": "从 0 到 1 主导 BABI 产品重构与易用性优化，与 PM 共同重构产品架构，视觉交互全面升级，获公司内部认可。",
+          "en": "Led BABI analytics platform rebuild from 0 to 1, restructured product architecture with PM, comprehensively upgraded visual and interaction design."
+        },
+        "meta": [
+          {
+            "zh": "B 端中台",
+            "en": "B2B Platform"
+          },
+          {
+            "zh": "0→1 重构",
+            "en": "0→1 Rebuild"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "videocloud",
+        "tag": {
+          "zh": "视频云 · 火山引擎",
+          "en": "Video Cloud · Volcano Engine"
+        },
+        "title": {
+          "zh": "视频云基础体验优化",
+          "en": "Video Cloud UX Optimization"
+        },
+        "description": {
+          "zh": "统筹视频点播、RTC、VelmageX 等多个产品体验优化，梳理并推动解决 600+ 体验问题，补齐表单、文案、状态和组件规范。",
+          "en": "Coordinated UX work across video on-demand, RTC, VelmageX and more, driving 600+ issue fixes across forms, copy, states, and component rules."
+        },
+        "meta": [
+          {
+            "zh": "600+ 问题",
+            "en": "600+ Issues"
+          },
+          {
+            "zh": "多产品统筹",
+            "en": "Multi-product"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "material",
+        "photo": {
+          "src": "/assets/images/optimized/images/projects/material-card-1200.webp",
+          "width": 1400,
+          "height": 1031,
+          "srcSet": "/assets/images/optimized/images/projects/material-card-480.webp 480w, /assets/images/optimized/images/projects/material-card-1200.webp 1200w, /assets/images/optimized/images/projects/material-card-1400.webp 1400w",
+          "sizes": "(max-width: 640px) 45vw, 320px",
+          "alt": {
+            "zh": "多媒体中台物料库建设",
+            "en": "Multimedia Component Library"
+          }
+        },
+        "tag": {
+          "zh": "设计系统 · 字节跳动",
+          "en": "Design System · ByteDance"
+        },
+        "title": {
+          "zh": "多媒体中台物料库建设",
+          "en": "Multimedia Component Library"
+        },
+        "description": {
+          "zh": "推动视频云物料库建设，完成通用页面 80% 覆盖率，共建设 39 组件、11 区块、8 页面，模块数达物料团队第一。",
+          "en": "Built the Video Cloud component library — 39 components, 11 blocks, 8 pages, achieving 80% coverage of common pages."
+        },
+        "meta": [
+          {
+            "zh": "39 组件",
+            "en": "39 Components"
+          },
+          {
+            "zh": "设计系统",
+            "en": "Design System"
+          }
+        ],
+        "arrow": true
+      }
+    ]
+  },
+  "signal": {
+    "name": "Signal",
+    "eyebrow": {
+      "zh": "AI 思考",
+      "en": "AI Thinking"
+    },
+    "intro": {
+      "zh": "关于 AI 与设计工作的思考，以及 Paige 实践中留下的具体记录。",
+      "en": "Thinking about AI and design work, alongside concrete notes from building Paige."
+    },
+    "cards": [
+      {
+        "id": "signal-ai-team",
+        "tag": {
+          "zh": "AI 与团队工作 · 方向总览",
+          "en": "AI & Teamwork · Overview"
+        },
+        "title": {
+          "zh": "设计团队需要怎样的 AI 工具",
+          "en": "What AI Tools Does a Design Team Need?"
+        },
+        "description": {
+          "zh": "从需求理解、方案比较到持续修改与团队复用，思考 AI 工具如何参与设计工作。",
+          "en": "How AI tools can support design work, from understanding requirements and comparing options to delivery and team reuse."
+        },
+        "meta": [
+          {
+            "zh": "文章 · 中文",
+            "en": "Essay · Chinese"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "signal-agents",
+        "tag": {
+          "zh": "AI 思考 · 工具实测",
+          "en": "Signal · Hands-on"
+        },
+        "title": {
+          "zh": "针对 CC 和 codex 的真实对比",
+          "en": "CC vs codex, for real"
+        },
+        "description": {
+          "zh": "用 Paige 里的同一个真实需求，对比 CC 和 codex 的处理方式。两边测试都通过，但具体输入暴露出不同的默认判断和风险。",
+          "en": "I switch between CC and codex daily, but never had a clear sense of how they differ. So I gave both the same real task, watched the whole thing, and verified the results myself."
+        },
+        "meta": [
+          {
+            "zh": "文章 · 工具实测",
+            "en": "Essay · Hands-on"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "signal-audit",
+        "tag": {
+          "zh": "AI 记录 · 指标复查",
+          "en": "Signal · Metric Audit"
+        },
+        "title": {
+          "zh": "通过不等于做对",
+          "en": "Passing Isn't Being Right"
+        },
+        "description": {
+          "zh": "一次指标看起来很好之后的复查：字段复用、语言混排、PRD 漏页都没有被原来的检查暴露出来。",
+          "en": "A metric audit after the indicators looked good: entity reuse, mixed language, and a missing PRD page were not exposed by the original checks."
+        },
+        "meta": [
+          {
+            "zh": "文章 · 复查记录",
+            "en": "Essay · Audit Note"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "signal-reliability",
+        "tag": {
+          "zh": "AI 记录 · 失败处理",
+          "en": "Signal · Failure Handling"
+        },
+        "title": {
+          "zh": "一个看不见的提交按钮",
+          "en": "The Invisible Submit Button"
+        },
+        "description": {
+          "zh": "Paige 曾生成一个结构正确但按钮透明的弹窗。后来我把模型动作收窄成操作词表，并用 diff 记录真实变化。",
+          "en": "Paige once generated a structurally correct dialog with an invisible button. I then narrowed model actions into operation vocabularies and used diffs to record real changes."
+        },
+        "meta": [
+          {
+            "zh": "文章 · 失败处理",
+            "en": "Essay · Failure Handling"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "signal-reuse",
+        "tag": {
+          "zh": "AI 记录 · 复用取舍",
+          "en": "Signal · Reuse Decision"
+        },
+        "title": {
+          "zh": "我为什么没自研 JSON 解析",
+          "en": "Why I Didn't Build JSON Parsing"
+        },
+        "description": {
+          "zh": "Paige 里结构化输出复用现成能力；我把时间留给 PageModel、渲染约束、评价器和失败日志。",
+          "en": "In Paige, structured output uses existing tooling; I kept my effort for PageModel, rendering constraints, evaluators, and failure logs."
+        },
+        "meta": [
+          {
+            "zh": "文章 · 复用 vs 自建",
+            "en": "Essay · Reuse vs Build"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "signal-discipline",
+        "tag": {
+          "zh": "AI 思考 · 踩坑",
+          "en": "Signal · A Mistake"
+        },
+        "title": {
+          "zh": "我动了不该动的那层",
+          "en": "The Layer I Shouldn't Have Touched"
+        },
+        "description": {
+          "zh": "一次把字段决策放错层导致的质量退化。大脑可以灵活迭代，生成层必须稳定，这是后来才补上的架构纪律。",
+          "en": "A real mistake: I stuffed a data decision into the presentation layer and degraded a stable output path. The fix: keep fixed rendering responsibilities away from the model."
+        },
+        "meta": [
+          {
+            "zh": "文章 · 架构纪律",
+            "en": "Essay · Discipline"
+          }
+        ],
+        "arrow": true
+      },
+      {
+        "id": "signal-agent",
+        "tag": {
+          "zh": "AI 记录 · PRD 回路",
+          "en": "Signal · PRD Loop"
+        },
+        "title": {
+          "zh": "Paige 读 PRD 为什么要回路",
+          "en": "Why Paige Reads PRDs as a Loop"
+        },
+        "description": {
+          "zh": "一次性生成只是转换。Paige 读 PRD 保留回路，是因为它需要根据评价器指出的漏页、错字段再修一轮。",
+          "en": "One-shot generation is just transformation. Paige keeps a PRD loop because it needs evaluator feedback on missing pages and wrong fields before repairing."
+        },
+        "meta": [
+          {
+            "zh": "文章 · PRD 回路",
+            "en": "Essay · PRD Loop"
+          }
+        ],
+        "arrow": true
+      }
+    ]
+  }
+}

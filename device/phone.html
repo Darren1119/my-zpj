@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex,nofollow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>手机验收 · 谢松伦作品集</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        font:
+          16px/1.65 -apple-system,
+          BlinkMacSystemFont,
+          'PingFang SC',
+          sans-serif;
+        background: #fafbf7;
+        color: #192f29;
+        margin: auto;
+        width: min(92%, 620px);
+        padding: 30px 0 58px;
+      }
+      small {
+        color: #506964;
+        letter-spacing: 0.05em;
+      }
+      h1 {
+        font-size: 30px;
+        margin: 12px 0 0;
+      }
+      h2 {
+        font-size: 18px;
+        margin: 0;
+      }
+      p {
+        margin: 7px 0 14px;
+        color: #445a54;
+        font-size: 15px;
+      }
+      a {
+        color: #086453;
+        text-underline-offset: 4px;
+      }
+      header {
+        border-bottom: 1px solid #afc4bc;
+        padding: 0 0 17px;
+      }
+      .progress,
+      .title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+      progress {
+        accent-color: #006656;
+        flex: 1;
+        height: 9px;
+        max-width: 64%;
+      }
+      section {
+        padding: 22px 0;
+        border-bottom: 1px solid #d6dfd9;
+      }
+      .idx {
+        font-size: 14px;
+        color: #057156;
+        margin-right: 9px;
+        font-weight: 500;
+      }
+      .choices {
+        display: flex;
+        gap: 6px;
+      }
+      button,
+      select,
+      textarea {
+        font: inherit;
+        border: 1px solid #ced9d3;
+        color: #283932;
+        background: white;
+        border-radius: 7px;
+        padding: 10px;
+        min-height: 46px;
+        touch-action: manipulation;
+      }
+      .choices button {
+        flex: 1;
+        font-size: 15px;
+      }
+      button[aria-pressed='true'] {
+        background: #21533f;
+        color: white;
+      }
+      button.issue[aria-pressed='true'] {
+        background: #963e20;
+      }
+      button.todo[aria-pressed='true'] {
+        color: #44564e;
+        background: #e6ece7;
+      }
+      select,
+      textarea,
+      #save {
+        display: block;
+        width: 100%;
+        margin: 8px 0 16px;
+      }
+      #save {
+        background: #006656;
+        color: #fff;
+        margin-top: 18px;
+        font-weight: 600;
+      }
+      #note {
+        color: #154c38;
+      }
+      #note[data-error='true'] {
+        color: #923f25;
+      }
+      input {
+        height: 19px;
+        width: 19px;
+        vertical-align: middle;
+        accent-color: #006656;
+      }
+      a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+      }
+      button:focus-visible,
+      a:focus-visible {
+        outline: 3px solid #29906e;
+        outline-offset: 2px;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <small>谢松伦作品集 · __REV__</small>
+      <h1>手机验收</h1>
+      <p>
+        逐项打开页面，实测后回到这个标签页记录结果。未测试的项目请留在「待测」。请让电脑和手机保持在同一可信网络。
+      </p>
+      <div class="progress"><span id="count">已测 0 / 7</span><progress max="7" value="0"></progress></div>
+      <small id="restored" role="status"></small>
+    </header>
+    <div id="checks"></div>
+    <section>
+      <h2>保存到这台电脑</h2>
+      <p>结果仅发送给开启验收的 Mac。可以先记录一部分。备注中请勿填写私人信息。</p>
+      <label
+        >手机系统<select id="os">
+          <option value="">请选择</option>
+          <option>iOS</option>
+          <option>Android</option>
+          <option>其他</option>
+        </select></label
+      >
+      <label
+        >设备及现象，可选<textarea
+          id="remark"
+          rows="4"
+          maxlength="480"
+          placeholder="如 iPhone 15 · Safari。第 3 项横屏后返回位置不对。"
+        ></textarea>
+      </label>
+      <label><input id="real" type="checkbox" /> 我在实体手机上操作并记录了以上结果</label>
+      <button id="save">提交实测记录</button>
+      <p id="note" aria-live="polite"></p>
+    </section>
+    <script>
+      const rows = [
+        ['首页与作品', '/#work', '点开 AI 作品文件夹，左右切换、横竖屏旋转，关闭后检查页面能否继续滚动。'],
+        [
+          '阅读和返回',
+          '/work/paige/',
+          '展开目录并跳转，拉到底部进入延伸阅读，再点返回。确认回到刚才的阅读位置。',
+        ],
+        ['视频与系统控件', '/work/paige/', '播放演示，暂停并拖动进度，进出全屏，再切到其他 App 后回来。'],
+        [
+          '照片与声音',
+          '/human/',
+          '打开旅行地图、放大并切换照片，关闭相册。点声音按钮试听，再关闭，检查日夜切换。',
+        ],
+        [
+          '3D 互动',
+          '/work/island/',
+          '进入展示和探索模式，试着旋转、缩放、退出。确认可以返回作品详情，重新打开后仍能使用。',
+        ],
+        [
+          '旧链接与双语',
+          '/#project/metrics/mx-en-02',
+          '确认到达对应章节。切换语言并刷新，检查语言和章节是否保留。',
+        ],
+        ['附件与异常页', '/not-a-real-page/', '确认错误页可回首页。再打开个人介绍 PDF，检查放大和返回。'],
+      ];
+      const $ = (id) => document.getElementById(id),
+        results = Array(rows.length).fill('todo'),
+        key = 'xsl-phone-__DRAFT__';
+      let lastSaved = '';
+      const form = () =>
+        JSON.stringify({
+          answers: results,
+          physical: $('real').checked,
+          device: $('os').value,
+          note: $('remark').value,
+        });
+      function persist() {
+        const current = form();
+        $('save').disabled = current === lastSaved;
+        $('note').dataset.error = false;
+        $('note').textContent = current === lastSaved ? '记录已保存在电脑上。' : '记录有修改，请提交。';
+        try {
+          sessionStorage.setItem(key, JSON.stringify({ current, lastSaved }));
+        } catch {
+          $('restored').textContent = '浏览器无法暂存，请提交后再刷新。';
+        }
+      }
+      try {
+        const saved = JSON.parse(sessionStorage.getItem(key));
+        if (saved?.current) {
+          const value = JSON.parse(saved.current);
+          if (
+            value.answers?.length === rows.length &&
+            value.answers.every((x) => ['todo', 'pass', 'issue'].includes(x))
+          ) {
+            results.splice(0, rows.length, ...value.answers);
+            $('os').value = value.device;
+            $('real').checked = value.physical === true;
+            $('remark').value = value.note;
+            lastSaved = saved.lastSaved || '';
+            persist();
+            $('restored').textContent = '已恢复本次连接的记录。';
+          }
+        }
+      } catch {}
+      for (const name of ['os', 'remark', 'real']) $(name).addEventListener('input', persist);
+      function show(n) {
+        for (const btn of document.querySelectorAll('button[data-index="' + n + '"]'))
+          btn.setAttribute('aria-pressed', String(results[n] === btn.value));
+        const done = results.filter((k) => k !== 'todo').length;
+        $('count').textContent = '已测 ' + done + ' / ' + rows.length;
+        document.querySelector('progress').value = done;
+      }
+      for (const [n, [title, path, desc]] of rows.entries()) {
+        const section = document.createElement('section');
+        section.innerHTML =
+          '<div class="title"><h2><span class="idx">0' +
+          (n + 1) +
+          '</span>' +
+          title +
+          '</h2><a href="' +
+          path +
+          '" target="_blank" rel="noopener">打开页面 ↗</a></div><p>' +
+          desc +
+          '</p>' +
+          (n === 6
+            ? '<a href="/personal-info.pdf" target="_blank" rel="noopener">个人介绍 PDF ↗</a>'
+            : '') +
+          '<div class="choices" role="group" aria-label="' +
+          title +
+          '"></div>';
+        for (const [keyName, label] of [
+          ['todo', '待测'],
+          ['pass', '通过'],
+          ['issue', '有问题'],
+        ]) {
+          const b = document.createElement('button');
+          b.textContent = label;
+          b.value = b.className = keyName;
+          b.dataset.index = n;
+          b.onclick = () => {
+            results[n] = keyName;
+            show(n);
+            persist();
+          };
+          section.querySelector('.choices').appendChild(b);
+        }
+        $('checks').appendChild(section);
+        show(n);
+      }
+      $('save').onclick = async () => {
+        const note = $('note');
+        note.dataset.error = true;
+        if (!$('real').checked || !$('os').value) {
+          note.textContent = '请选择手机系统，并确认使用实体设备。';
+          return;
+        }
+        if (results.every((r) => r === 'todo')) {
+          note.textContent = '请先实测至少一项。';
+          return;
+        }
+        if (results.includes('issue') && !$('remark').value.trim()) {
+          note.textContent = '请在备注中写明问题出现在第几步。';
+          return;
+        }
+        const submitted = form();
+        const fields = document.querySelectorAll('button,select,textarea,input');
+        for (const field of fields) field.disabled = true;
+        try {
+          const r = await fetch('/__check/result', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'X-Device-Check': '__ACTION__' },
+            body: submitted,
+          });
+          if (!r.ok) throw Error();
+          lastSaved = submitted;
+          persist();
+          note.dataset.error = false;
+          note.textContent = '记录已保存在电脑上。请回到电脑查看结果。';
+        } catch {
+          note.textContent = '未能提交。请检查连接和电脑上的有效期，保留本页后重试。';
+        } finally {
+          for (const field of fields) field.disabled = false;
+          $('save').disabled = form() === lastSaved;
+        }
+      };
+    </script>
+  </body>
+</html>

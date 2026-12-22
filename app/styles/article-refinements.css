@@ -1,0 +1,62 @@
+/* Article-specific interaction refinements and further reading, applied after the common reading refinements. */
+html:has(#teamAiZoom[open]),
+body:has(#teamAiZoom[open]) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+#teamAiZoom::backdrop {
+  touch-action: none;
+}
+#teamAiZoom .zoom-error {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex: none;
+  font-size: 14px;
+  line-height: 1.5;
+}
+#teamAiZoom .zoom-error button {
+  align-self: center;
+}
+#teamAiZoom .zoom-viewport[aria-busy='true'] {
+  cursor: progress;
+}
+.resource-workshop-detail .detail-body strong {
+  color: var(--resource-ink);
+}
+.resource-workshop-detail .detail-toc :is(a, .detail-toc-title) {
+  color: var(--resource-muted);
+}
+.resource-workshop-detail .detail-toc a.active {
+  color: var(--resource-ink);
+}
+.resource-workshop-detail :focus-visible {
+  outline-color: var(--resource-ink);
+}
+.further-reading h2 {
+  font: 640 clamp(20px, 1.85vw, 23px)/1.45 var(--cn);
+  letter-spacing: -0.018em;
+  color: var(--ink);
+  margin: 0 0 20px;
+}
+.further-reading h2 {
+  border-bottom: 1px solid var(--faint);
+}
+.further-reading {
+  margin-top: 68px;
+  border-bottom: 1px solid var(--faint);
+}
+.further-reading h2 {
+  font-size: 19px;
+  border-bottom: none;
+  margin-bottom: 14px;
+}
+@media (max-width: 660px) {
+  .further-reading h2 {
+    font-size: 19px;
+  }
+}
+#teamAiZoom .zoom-error[hidden] {
+  display: none;
+}

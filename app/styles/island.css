@@ -1,0 +1,706 @@
+/* Makers’ Island scenes, introduction and design journal. */
+#page-detail.island-detail {
+  padding-top: 48px;
+  background: var(--paper);
+  min-height: 0;
+}
+main:has(.island-detail.active) + .site-footer {
+  display: none;
+}
+.island-detail .detail-wrap {
+  --bar: 64px;
+  --gutter: clamp(14px, 2.2vw, 36px);
+  position: relative;
+  max-width: 1680px;
+  height: calc(100vh - 48px);
+  height: calc(100dvh - 48px);
+  min-height: 340px;
+  padding: 0 var(--gutter) var(--gutter);
+  overflow: hidden;
+  background: var(--paper);
+  font-family: var(--cn);
+}
+.island-detail #detailBack {
+  position: absolute;
+  top: 0;
+  left: var(--gutter);
+  height: var(--bar);
+  margin: 0;
+  z-index: 1;
+}
+.island-detail #detail-content {
+  height: 100%;
+  display: grid;
+  grid-template-rows: var(--bar) minmax(0, 1fr);
+}
+.island-bar,
+.island-actions,
+.island-bar button,
+.island-status {
+  display: flex;
+  align-items: center;
+}
+.island-bar {
+  padding-left: 78px;
+  gap: 16px;
+}
+.island-bar h1 {
+  margin: 0;
+  font: 650 17px/1.4 var(--cn);
+  padding-left: 20px;
+  border-left: 1px solid #dedbd6;
+  letter-spacing: 0;
+}
+.island-copy {
+  font-size: 13px;
+  color: var(--secondary);
+}
+.island-actions {
+  margin-left: auto;
+  gap: 10px;
+}
+.island-bar button,
+.island-status button {
+  gap: 8px;
+  font: 550 13px/1.4 var(--cn);
+  padding: 0 15px;
+  min-height: 38px;
+  justify-content: center;
+  border-radius: 100px;
+  color: var(--ink);
+  background: #f2f1ee;
+  cursor: pointer;
+  border: 0;
+}
+.island-bar button:hover {
+  background: #e9e7e2;
+}
+.island-bar .island-tour,
+.island-status button {
+  background: var(--ink);
+  color: white;
+}
+.island-bar .island-tour:hover {
+  background: #34312d;
+}
+.island-bar button:disabled {
+  opacity: 0.55;
+  cursor: progress;
+}
+.island-scene {
+  position: relative;
+  isolation: isolate;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #256b90;
+}
+.island-scene iframe,
+.island-status {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+.island-status {
+  justify-content: center;
+  gap: 16px;
+  background: #10304042
+    url('/assets/images/optimized/images/projects/island/coast-1280.webp')
+    center/cover;
+  background-blend-mode: multiply;
+  flex-direction: column;
+  color: white;
+  text-shadow: 0 1px 8px #092331;
+  font-size: 15px;
+  font-weight: 600;
+  text-align: center;
+}
+.island-detail .detail-wrap:is(:fullscreen, .island-wide) {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  --gutter: 14px;
+  --bar: 50px;
+  height: 100%;
+  width: 100%;
+  max-width: none;
+  min-height: 0;
+  padding: 0;
+}
+.detail-wrap:is(:fullscreen, .island-wide) .island-bar {
+  padding-right: var(--gutter);
+}
+.detail-wrap:is(:fullscreen, .island-wide) .island-scene {
+  border-radius: 0;
+}
+@media (max-width: 830px) {
+  .island-copy {
+    display: none;
+  }
+}
+@media (max-width: 600px) {
+  .island-detail .detail-wrap {
+    --bar: 56px;
+    --gutter: 10px;
+  }
+  .island-bar {
+    padding-left: 61px;
+    gap: 4px;
+  }
+  .island-bar h1 {
+    padding-left: 10px;
+    font-size: 14px;
+  }
+  .island-actions {
+    gap: 4px;
+  }
+  .island-bar button {
+    padding: 0 10px;
+    gap: 5px;
+    min-height: 36px;
+    font-size: 12px;
+  }
+  .island-expand span {
+    display: none;
+  }
+  .island-scene {
+    border-radius: 12px;
+  }
+}
+@media (max-width: 355px) {
+  .island-bar h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+.island-story .detail-wrap {
+  max-width: 1232px;
+  padding: clamp(8px, 2vh, 24px) clamp(24px, 5vw, 66px) clamp(48px, 8vh, 104px);
+  font-family: var(--cn);
+  overflow: visible;
+}
+.island-story #detailBack {
+  margin: 0 0 clamp(22px, 5vh, 60px);
+}
+.island-essay {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  column-gap: clamp(32px, 6.4vw, 94px);
+  align-items: start;
+}
+.island-prose {
+  grid-column: 1;
+  grid-row: 1;
+}
+.island-prose .island-byline {
+  font: 600 13px/1.5 var(--cn);
+  color: var(--ink);
+  margin: 0 0 22px;
+}
+.island-byline span {
+  display: inline-block;
+  color: var(--secondary);
+  font-weight: 400;
+}
+.island-byline span::before {
+  content: '';
+  display: inline-block;
+  width: 24px;
+  border-top: 1px solid #b5b2ac;
+  margin: 0 12px;
+  vertical-align: middle;
+}
+.island-prose h1 {
+  font: 650 clamp(38px, 4.2vw, 54px)/1.21 var(--cn);
+  margin: 0 0 28px;
+  letter-spacing: -0.035em;
+}
+.island-prose p {
+  font: 400 clamp(16px, 1.35vw, 17px)/1.88 var(--cn);
+  color: #403d38;
+  margin: 0;
+}
+.island-prose p + p {
+  margin-top: 16px;
+}
+.island-drawing {
+  margin: 0;
+  width: 100%;
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+  padding-bottom: 16px;
+  pointer-events: none;
+}
+.island-tree {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 68%;
+  margin: 0 auto;
+  position: relative;
+  font: 500 13px/1.5 var(--cn);
+  color: #225654;
+  text-align: center;
+}
+.island-tree span {
+  white-space: nowrap;
+}
+.island-tree span:first-child {
+  grid-column: span 2;
+  color: var(--ink);
+  font-weight: 600;
+  margin-bottom: 45px;
+}
+.island-tree::before,
+.island-tree::after {
+  content: '';
+  position: absolute;
+  top: calc(1.5em + 6px);
+  left: 50%;
+  height: 15px;
+  border-left: 1px solid #89aaa9;
+}
+.island-tree::after {
+  top: calc(1.5em + 21px);
+  left: 25%;
+  width: 50%;
+  height: 18px;
+  border: 1px solid #89aaa9;
+  border-bottom: none;
+  border-radius: 5px 5px 0 0;
+}
+.island-drawing img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 6px;
+}
+.island-entry {
+  grid-column: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  column-gap: 28px;
+  row-gap: 15px;
+  margin-top: 28px;
+}
+.island-entry a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 46px;
+  color: var(--ink);
+  text-decoration: none;
+  font: 550 15px/1.4 var(--cn);
+}
+.island-entry a:first-child {
+  padding: 0 22px;
+  border-radius: 30px;
+  color: white;
+  background: var(--ink);
+  gap: 18px;
+}
+.island-entry a:first-child span {
+  font-size: 19px;
+  font-weight: 400;
+  transition: transform 0.2s ease;
+}
+.island-entry a:first-child:hover {
+  background: #214e4a;
+}
+.island-entry a:first-child:hover span {
+  transform: translateX(3px);
+}
+.island-entry a + a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.island-entry small {
+  flex: 0 0 100%;
+  color: var(--secondary);
+  font: 400 12px/1.6 var(--cn);
+}
+.island-detail .island-bar {
+  padding-left: 106px;
+}
+:lang(en) .island-detail .island-bar {
+  padding-left: 132px;
+}
+@media (max-width: 870px) {
+  .island-story .detail-wrap {
+    max-width: 620px;
+    padding-top: 6px;
+  }
+  .island-story #detailBack {
+    margin-bottom: 20px;
+  }
+  .island-essay {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 26px;
+  }
+  .island-prose {
+    display: contents;
+  }
+  .island-prose .island-byline,
+  .island-prose h1,
+  .island-prose p + p,
+  .island-entry {
+    margin: 0;
+  }
+  .island-prose h1 {
+    font-size: clamp(34px, 8.3vw, 44px);
+  }
+  .island-drawing {
+    grid-column: 1;
+    grid-row: auto;
+    max-width: 390px;
+    justify-self: center;
+    padding: 0;
+  }
+  .island-tree {
+    font-size: 12px;
+    width: 68%;
+  }
+  .island-prose p {
+    line-height: 1.8;
+  }
+}
+@media (max-width: 600px) {
+  .island-detail .island-bar {
+    padding-left: 92px;
+  }
+  :lang(en) .island-detail .island-bar {
+    padding-left: 114px;
+  }
+  .island-essay {
+    row-gap: 20px;
+  }
+  .island-entry {
+    column-gap: 20px;
+  }
+  .island-entry a {
+    font-size: 14px;
+  }
+  .island-entry a:first-child {
+    padding: 0 17px;
+    gap: 10px;
+  }
+}
+@media (max-width: 420px) {
+  :lang(en) .island-bar h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+@media (max-width: 375px) {
+  .island-bar h1 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+}
+.island-story .island-chapter-link {
+  display: block;
+  grid-column: 1/-1;
+  margin: clamp(36px, 6vh, 64px) 0 0;
+  padding: 0;
+  border: none;
+  background: none;
+  box-shadow: none;
+  overflow: visible;
+}
+.island-story .island-chapter-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font: 550 14px/1.6 var(--cn);
+  padding: 8px 0 14px;
+  min-height: 44px;
+  color: #255e59;
+  text-decoration: none;
+}
+.island-chapter-link a:hover,
+.island-end a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.island-reading {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: minmax(175px, 22%) minmax(0, 730px);
+  gap: clamp(24px, 5.3vw, 78px);
+  align-items: start;
+  border-top: 1px solid var(--faint);
+  padding-top: clamp(38px, 5vw, 68px);
+  --harbor: #20615b;
+}
+.island-reading .detail-toc {
+  position: sticky;
+  display: block;
+  align-self: start;
+  top: 90px;
+  left: auto;
+  transform: none;
+  width: auto;
+  max-height: none;
+  margin: 0;
+  overflow: visible;
+  z-index: 1;
+}
+.island-reading .detail-toc p {
+  color: var(--ink);
+  font: 600 15px/1.7 var(--cn);
+  margin: 3px 0 16px;
+}
+.island-reading .detail-toc ol {
+  list-style: none;
+  padding: 0;
+}
+.island-reading .detail-toc a {
+  display: flex;
+  gap: 13px;
+  padding: 9px 0;
+  margin: 0;
+  border: none;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.island-reading .detail-toc a span {
+  font-variant-numeric: tabular-nums;
+  color: #726d66;
+  font-size: 12px;
+  padding-top: 2px;
+}
+.island-reading .detail-toc a.active,
+.island-reading .detail-toc a.active span,
+.island-reading .detail-toc a:hover {
+  color: var(--harbor);
+}
+.island-reading .detail-toc a.active span {
+  box-shadow: inset 0 -1px var(--harbor);
+}
+.island-sections {
+  min-width: 0;
+}
+.island-reading section + section {
+  margin-top: 68px;
+  padding-top: 60px;
+  border-top: 1px solid var(--faint);
+}
+.island-reading h2 {
+  font: 650 clamp(24px, 2.38vw, 32px)/1.4 var(--cn);
+  letter-spacing: -0.025em;
+  margin: 0 0 25px;
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  text-wrap: balance;
+}
+.island-reading h2 span {
+  font: 500 15px/1 var(--cn);
+  color: var(--harbor);
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+}
+.island-reading section p {
+  font: 400 17px/1.95 var(--cn);
+  color: #36332e;
+  margin: 20px 0 0;
+  text-wrap: pretty;
+}
+.island-reading figure {
+  margin: 32px 0;
+}
+.island-reading figcaption {
+  font: 400 14px/1.75 var(--cn);
+  color: var(--secondary);
+  text-wrap: pretty;
+}
+.island-windows {
+  padding: 26px 30px 22px;
+  background: #143c40;
+  color: #fffbef;
+  border-radius: 12px;
+}
+.island-windows > div {
+  display: grid;
+  grid-template-columns: 98px 1fr 66px;
+  gap: 14px;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.6;
+}
+.island-windows > div + div {
+  margin-top: 13px;
+}
+.island-windows > div span:nth-child(2) {
+  display: grid;
+  grid-template-columns: repeat(13, 1fr);
+}
+.island-windows i {
+  width: 55%;
+  max-width: 16px;
+  aspect-ratio: 4/5;
+  background: #ffc379;
+  border-radius: 40% 40% 1px 1px;
+  box-shadow: 0 0 10px #ffb75530;
+}
+.island-windows span:last-child {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.island-windows figcaption {
+  border-top: 1px solid #ffffff36;
+  color: #e2ede5;
+  margin-top: 18px;
+  padding-top: 14px;
+  font-size: 13px;
+}
+.island-switch {
+  display: flex;
+  gap: clamp(15px, 2vw, 28px);
+  align-items: center;
+  margin-bottom: 14px;
+  border-bottom: 1px solid var(--faint);
+}
+.island-switch button {
+  position: relative;
+  padding: 0 0 7px;
+  min-height: 40px;
+  border: none;
+  cursor: pointer;
+  font: 500 14px/1.5 var(--cn);
+  background: transparent;
+  color: var(--secondary);
+}
+.island-switch button[aria-pressed='true'] {
+  color: var(--harbor);
+  font-weight: 650;
+}
+.island-switch button[aria-pressed='true']::after {
+  position: absolute;
+  content: '';
+  height: 2px;
+  bottom: -1px;
+  left: 0;
+  right: 0;
+  background: currentColor;
+}
+.island-switch button:hover {
+  color: var(--ink);
+}
+.island-comparison img {
+  width: 100%;
+  display: block;
+  border-radius: 12px;
+  object-fit: contain;
+  background: #f5f6f4;
+  height: auto;
+  aspect-ratio: 1200/665;
+}
+.island-comparison[data-study='island-camera'] img {
+  aspect-ratio: 8/5;
+}
+.island-comparison figcaption {
+  margin-top: 12px;
+  min-height: 3.5em;
+}
+.island-end {
+  margin-top: 36px;
+}
+.island-end a {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  font: 550 15px/1.6 var(--cn);
+  color: var(--paper);
+  background: var(--ink);
+  border-radius: 28px;
+  text-decoration: none;
+  min-height: 46px;
+  padding: 10px 21px;
+}
+.island-end a:hover {
+  background: #214e4a;
+}
+@media (max-width: 870px) {
+  .island-story .island-chapter-link {
+    margin-top: 10px;
+  }
+  .island-chapter-link a {
+    padding-bottom: 0;
+  }
+  .island-reading {
+    display: block;
+    padding-top: 18px;
+  }
+  .island-reading .detail-toc {
+    position: static;
+    border-bottom: 1px solid var(--faint);
+    padding-bottom: 18px;
+    margin-bottom: 40px;
+  }
+  .island-reading .detail-toc p {
+    display: none;
+  }
+  .island-reading .detail-toc ol {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 10px;
+  }
+  .island-reading .detail-toc a {
+    gap: 8px;
+  }
+  .island-reading section p {
+    font-size: 16px;
+    line-height: 1.85;
+  }
+  .island-reading h2 {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+  .island-reading section + section {
+    margin-top: 42px;
+    padding-top: 36px;
+  }
+  .island-reading figure {
+    margin: 24px 0;
+  }
+  .island-reading figcaption {
+    font-size: 13px;
+  }
+}
+@media (max-width: 540px) {
+  .island-windows {
+    padding: 19px 16px 15px;
+  }
+  .island-windows > div {
+    grid-template-columns: 72px 1fr 43px;
+    gap: 6px;
+    font-size: 13px;
+  }
+  :lang(en) .island-windows > div {
+    grid-template-columns: 80px 1fr 57px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  .island-windows figcaption {
+    margin-top: 14px;
+    padding-top: 12px;
+  }
+  .island-switch button {
+    font-size: 13px;
+  }
+  .island-comparison figcaption {
+    min-height: 5.25em;
+  }
+}

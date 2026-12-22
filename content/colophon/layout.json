@@ -1,0 +1,52 @@
+{
+  "zh": {
+    "intro": "lead",
+    "chapters": {
+      "co-01": {
+        "toc": "起点",
+        "number": "01"
+      },
+      "co-02": {
+        "toc": "过程",
+        "number": "02"
+      },
+      "co-03": {
+        "toc": "分工",
+        "number": "03"
+      },
+      "co-04": {
+        "toc": "文案",
+        "number": "04"
+      },
+      "co-05": {
+        "toc": "收尾",
+        "number": "05"
+      }
+    }
+  },
+  "en": {
+    "intro": "lead",
+    "chapters": {
+      "co-en-01": {
+        "toc": "Origin",
+        "number": "01"
+      },
+      "co-en-02": {
+        "toc": "Process",
+        "number": "02"
+      },
+      "co-en-03": {
+        "toc": "Division",
+        "number": "03"
+      },
+      "co-en-04": {
+        "toc": "Words",
+        "number": "04"
+      },
+      "co-en-05": {
+        "toc": "Closing",
+        "number": "05"
+      }
+    }
+  }
+}

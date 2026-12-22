@@ -1,0 +1,12 @@
+{
+  "name": "xsl-phone-check",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "qrcode": "1.5.4"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test check.test.mjs"
+  }
+}

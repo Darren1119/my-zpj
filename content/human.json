@@ -1,0 +1,304 @@
+{
+  "markup": "<div class=\"page-wrap\">\n    <p class=\"page-eyebrow\" data-zh=\"设计之外\" data-en=\"Beyond Design\">设计之外</p>\n    <h1 class=\"page-heading\">Human</h1>\n    <p class=\"page-sub\" data-zh=\"工作之外的我。这份作品集聊了很多 AI，但做这一切的，是一个人。\" data-en=\"Me outside of work. This portfolio talks a lot about AI — but behind it all is a person.\">工作之外的我。这份作品集聊了很多 AI，但做这一切的，是一个人。</p>\n    <div class=\"camp-top\">\n      <span class=\"camp-clock\" id=\"campClock\">BEIJING GMT+8 --:--</span>\n      <span class=\"camp-clock\">40.0°N 116.3°E</span>\n      <button class=\"camp-mode\" id=\"campSound\" aria-pressed=\"false\" aria-label=\"SOUND[OFF] · 环境音开关\" data-aria-label-zh=\"环境音开关\" data-aria-label-en=\"Toggle ambient sound\">SOUND[OFF]</button>\n      <button class=\"camp-mode\" id=\"campMode\">THEME[D]</button>\n    </div>\n    <div class=\"camp-stage\" id=\"campStage\">\n      <img class=\"room-base\" loading=\"lazy\" alt=\"手绘水彩客厅：复古电视与酒柜、鱼竿、旅行地图、沙发、茶几上的餐盘和莫吉托、窗户、落地灯与龟背竹\" draggable=\"false\" data-alt-zh=\"手绘水彩客厅：复古电视与酒柜、鱼竿、旅行地图、沙发、茶几上的餐盘和莫吉托、窗户、落地灯与龟背竹\" data-alt-en=\"Watercolor living room with a retro TV, drinks cabinet, fishing rod, travel map, sofa, food and mojito, window, floor lamp and monstera\" data-media-original=\"/assets/images/human/room-day.jpg\" src=\"/assets/images/optimized/images/human/room-day-1280.webp\" width=\"1536\" height=\"1024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/room-day-480.webp 480w, /assets/images/optimized/images/human/room-day-1280.webp 1280w, /assets/images/optimized/images/human/room-day-1536.webp 1536w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n      <img class=\"room-base-night\" loading=\"lazy\" alt=\"\" aria-hidden=\"true\" draggable=\"false\" data-media-original=\"/assets/images/human/room-night.jpg\" src=\"/assets/images/optimized/images/human/room-night-1280.webp\" width=\"1536\" height=\"1024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/room-night-480.webp 480w, /assets/images/optimized/images/human/room-night-1280.webp 1280w, /assets/images/optimized/images/human/room-night-1536.webp 1536w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n      <svg class=\"room-hits\" viewBox=\"0 0 1536 1024\" preserveAspectRatio=\"xMidYMid slice\">\n        <rect id=\"campScr\" x=\"0\" y=\"0\" width=\"1\" height=\"1\" opacity=\"0\"/>\n        <text id=\"campScrTxt\" x=\"0\" y=\"0\" opacity=\"0\" font-size=\"1\">off</text>\n        <rect id=\"campScreen\" class=\"camp-hit\" role=\"button\" tabindex=\"0\" x=\"34\" y=\"348\" width=\"288\" height=\"224\" rx=\"14\"><title data-zh=\"影像 · FILM\" data-en=\"Film &amp; TV\">影像 · FILM</title></rect>\n        <rect id=\"campMap\" class=\"camp-hit\" role=\"button\" tabindex=\"0\" x=\"488\" y=\"116\" width=\"424\" height=\"288\" rx=\"14\"><title data-zh=\"探索 · EXPLORE\" data-en=\"Explore\">探索 · EXPLORE</title></rect>\n        <rect class=\"camp-hit hit-window\" role=\"button\" tabindex=\"0\" x=\"1076\" y=\"20\" width=\"280\" height=\"492\" rx=\"16\"><title data-zh=\"开关灯 · DAY/NIGHT\" data-en=\"Switch lights · DAY/NIGHT\">开关灯 · DAY/NIGHT</title></rect>\n        <rect class=\"camp-hit hit-window\" role=\"button\" tabindex=\"0\" x=\"1232\" y=\"216\" width=\"196\" height=\"556\" rx=\"20\"><title data-zh=\"开关灯 · DAY/NIGHT\" data-en=\"Switch lights · DAY/NIGHT\">开关灯 · DAY/NIGHT</title></rect>\n        <g class=\"camp-tagline\">\n          <g class=\"camp-chip tag-film\"><rect x=\"132\" y=\"296\" width=\"92\" height=\"44\" rx=\"22\"/><text x=\"178\" y=\"326\" data-zh=\"影像\" data-en=\"Film\">影像</text></g>\n          <g class=\"camp-chip tag-map\"><rect x=\"643\" y=\"60\" width=\"104\" height=\"44\" rx=\"22\"/><text x=\"695\" y=\"90\" data-zh=\"探索\" data-en=\"Explore\">探索</text></g>\n          <g class=\"camp-chip tag-food\"><rect x=\"726\" y=\"798\" width=\"92\" height=\"44\" rx=\"22\"/><text x=\"772\" y=\"828\" data-zh=\"美食\" data-en=\"Food\">美食</text></g>\n          <g class=\"camp-chip tag-cocktail\"><rect x=\"873\" y=\"798\" width=\"92\" height=\"44\" rx=\"22\"/><text x=\"919\" y=\"828\" data-zh=\"调酒\" data-en=\"Drinks\">调酒</text></g>\n          <g class=\"camp-chip tag-window\"><rect x=\"1142\" y=\"556\" width=\"116\" height=\"44\" rx=\"22\"/><text x=\"1200\" y=\"586\" data-zh=\"开关灯\" data-en=\"Lights\">开关灯</text></g>\n        </g>\n        <text class=\"camp-tag\" x=\"36\" y=\"44\">HUMAN ROOM</text>\n        <text class=\"camp-tag\" x=\"36\" y=\"68\" opacity=\"0.55\">Click the useful things, not the decoration.</text>\n      </svg>\n      <button id=\"campFire\" class=\"camp-prop camp-hot camp-food-button\" type=\"button\" aria-label=\"点击餐盘查看美食照片\" data-aria-label-zh=\"点击餐盘查看美食照片\" data-aria-label-en=\"View food photos\">\n        <span class=\"camp-prop-inner\">\n          <img class=\"camp-prop-img\" alt=\"水彩风格餐盘插画\" draggable=\"false\" data-alt-zh=\"水彩风格餐盘插画\" data-alt-en=\"Watercolor illustration of a plate of food\" loading=\"lazy\" data-media-original=\"/assets/images/human/food_plate_transparent.png\" src=\"/assets/images/optimized/images/human/food_plate_transparent-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/food_plate_transparent-480.webp 480w, /assets/images/optimized/images/human/food_plate_transparent-1280.webp 1280w, /assets/images/optimized/images/human/food_plate_transparent-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n          <img class=\"camp-food-layer camp-food-greens\" alt=\"\" draggable=\"false\" loading=\"lazy\" data-media-original=\"/assets/images/human/food_plate_transparent.png\" src=\"/assets/images/optimized/images/human/food_plate_transparent-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/food_plate_transparent-480.webp 480w, /assets/images/optimized/images/human/food_plate_transparent-1280.webp 1280w, /assets/images/optimized/images/human/food_plate_transparent-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n          <img class=\"camp-food-layer camp-food-chicken\" alt=\"\" draggable=\"false\" loading=\"lazy\" data-media-original=\"/assets/images/human/food_plate_transparent.png\" src=\"/assets/images/optimized/images/human/food_plate_transparent-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/food_plate_transparent-480.webp 480w, /assets/images/optimized/images/human/food_plate_transparent-1280.webp 1280w, /assets/images/optimized/images/human/food_plate_transparent-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n          <img class=\"camp-food-layer camp-food-avocado\" alt=\"\" draggable=\"false\" loading=\"lazy\" data-media-original=\"/assets/images/human/food_plate_transparent.png\" src=\"/assets/images/optimized/images/human/food_plate_transparent-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/food_plate_transparent-480.webp 480w, /assets/images/optimized/images/human/food_plate_transparent-1280.webp 1280w, /assets/images/optimized/images/human/food_plate_transparent-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n          <img class=\"camp-food-layer camp-food-tomato\" alt=\"\" draggable=\"false\" loading=\"lazy\" data-media-original=\"/assets/images/human/food_plate_transparent.png\" src=\"/assets/images/optimized/images/human/food_plate_transparent-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/food_plate_transparent-480.webp 480w, /assets/images/optimized/images/human/food_plate_transparent-1280.webp 1280w, /assets/images/optimized/images/human/food_plate_transparent-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n          <img class=\"camp-food-layer camp-food-quinoa\" alt=\"\" draggable=\"false\" loading=\"lazy\" data-media-original=\"/assets/images/human/food_plate_transparent.png\" src=\"/assets/images/optimized/images/human/food_plate_transparent-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/food_plate_transparent-480.webp 480w, /assets/images/optimized/images/human/food_plate_transparent-1280.webp 1280w, /assets/images/optimized/images/human/food_plate_transparent-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n          <span class=\"camp-food-shine\" aria-hidden=\"true\"></span>\n        </span>\n      </button>\n      <button id=\"campShaker\" class=\"camp-prop camp-hot camp-cocktail-button\" type=\"button\" aria-label=\"点击鸡尾酒查看调酒照片\" data-aria-label-zh=\"点击鸡尾酒查看调酒照片\" data-aria-label-en=\"View cocktail photos\">\n        <span class=\"camp-prop-inner\">\n          <img class=\"camp-prop-img\" alt=\"水彩风格鸡尾酒插画\" draggable=\"false\" data-alt-zh=\"水彩风格鸡尾酒插画\" data-alt-en=\"Watercolor cocktail illustration\" loading=\"lazy\" data-media-original=\"/assets/images/human/cocktail_transparent.png\" src=\"/assets/images/optimized/images/human/cocktail_transparent-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/cocktail_transparent-480.webp 480w, /assets/images/optimized/images/human/cocktail_transparent-1280.webp 1280w, /assets/images/optimized/images/human/cocktail_transparent-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\">\n          <span class=\"camp-liquid-layer\" aria-hidden=\"true\">\n            <span class=\"camp-ice-piece camp-ice-1\"></span>\n            <span class=\"camp-ice-piece camp-ice-2\"></span>\n            <span class=\"camp-ice-piece camp-ice-3\"></span>\n          </span>\n        </span>\n      </button>\n      <div class=\"room-pop\" id=\"roomPop\" role=\"dialog\" aria-labelledby=\"roomPopTitle\" aria-hidden=\"true\" inert>\n        <button class=\"room-pop-close\" id=\"roomPopClose\" type=\"button\" aria-label=\"收起\" data-aria-label-zh=\"收起\" data-aria-label-en=\"Collapse\">×</button>\n        <div class=\"room-pop-copy\">\n          <span id=\"roomPopKicker\">Human</span>\n          <h2 id=\"roomPopTitle\" data-zh=\"会做一桌菜\" data-en=\"A full table, cooked by hand\">会做一桌菜</h2>\n          <p id=\"roomPopText\">照片会从你点击的物件里飞出来。</p>\n        </div>\n        <div class=\"room-pop-stack\" id=\"roomPopStack\"></div>\n      </div>\n    </div>\n    <div class=\"room-lightbox\" id=\"roomLightbox\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"roomLightboxCaption\" aria-hidden=\"true\" inert>\n      <button class=\"room-lightbox-nav room-lightbox-prev\" id=\"roomLightboxPrev\" type=\"button\" aria-label=\"上一张\" data-aria-label-zh=\"上一张\" data-aria-label-en=\"Previous photo\">‹</button>\n      <div class=\"room-lightbox-frame\" role=\"dialog\" aria-modal=\"true\" aria-label=\"放大查看照片\" data-aria-label-zh=\"放大查看照片\" data-aria-label-en=\"Enlarge photo\">\n        <button class=\"room-lightbox-close\" id=\"roomLightboxClose\" type=\"button\" aria-label=\"关闭\" data-aria-label-zh=\"关闭\" data-aria-label-en=\"Close\">×</button>\n        <img id=\"roomLightboxImg\" alt=\"\">\n        <p class=\"room-lightbox-caption\" id=\"roomLightboxCaption\"></p>\n      </div>\n      <button class=\"room-lightbox-nav room-lightbox-next\" id=\"roomLightboxNext\" type=\"button\" aria-label=\"下一张\" data-aria-label-zh=\"下一张\" data-aria-label-en=\"Next photo\">›</button>\n    </div>\n\n    <div class=\"camp-tabs\" id=\"campTabs\">\n      <button class=\"camp-tab on\" data-panel=\"food\" data-zh=\"美食\" data-en=\"Food\">美食</button>\n      <button class=\"camp-tab\" data-panel=\"cocktail\" data-zh=\"调酒\" data-en=\"Cocktails\">调酒</button>\n      <button class=\"camp-tab\" data-panel=\"film\" data-zh=\"影像\" data-en=\"Screen\">影像</button>\n      <button class=\"camp-tab\" data-panel=\"explore\" data-zh=\"探索\" data-en=\"Explore\">探索</button>\n      <button class=\"camp-tab\" data-panel=\"resilience\" data-zh=\"韧性\" data-en=\"Resilience\">韧性</button>\n    </div>\n\n    <div class=\"camp-panel on\" id=\"panel-food\">\n      <h2 data-zh=\"会做一桌菜\" data-en=\"A full table, cooked by hand\">会做一桌菜</h2>\n      <p data-zh=\"高兴的日子做一桌菜，难过的日子也做一桌菜。有一阵沉迷烤恰巴塔，手撕肋排是保留节目，勃艮第红酒炖牛肉要配一杯自己调的莫吉托。工具也认真——最称手的是一把日本堺的实光厨刀。\" data-en=\"On good days I cook a full table; on bad days, also a full table. There was a ciabatta phase; pull-apart ribs are the signature; boeuf bourguignon gets paired with a mojito I mix myself. I take tools seriously too — my favorite is a Jikko knife from Sakai, Japan.\">高兴的日子做一桌菜，难过的日子也做一桌菜。有一阵沉迷烤恰巴塔，手撕肋排是保留节目，勃艮第红酒炖牛肉要配一杯自己调的莫吉托。工具也认真——最称手的是一把日本堺的实光厨刀。</p>\n      <div class=\"camp-shots\">\n        <figure class=\"camp-photo\"><img alt=\"一日三餐\" loading=\"lazy\" data-alt-zh=\"一日三餐\" data-alt-en=\"Three meals a day\" data-media-original=\"/assets/images/human/meals.jpg\" src=\"/assets/images/optimized/images/human/meals-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/meals-480.webp 480w, /assets/images/optimized/images/human/meals-1280.webp 1280w, /assets/images/optimized/images/human/meals-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"一日三餐\" data-en=\"Three meals a day\">一日三餐</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"超级好吃的手撕肋排\" loading=\"lazy\" data-alt-zh=\"超级好吃的手撕肋排\" data-alt-en=\"Pull-apart ribs, seriously good\" data-media-original=\"/assets/images/human/ribs.jpg\" src=\"/assets/images/optimized/images/human/ribs-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/ribs-480.webp 480w, /assets/images/optimized/images/human/ribs-1280.webp 1280w, /assets/images/optimized/images/human/ribs-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"超级好吃的手撕肋排\" data-en=\"Pull-apart ribs, seriously good\">超级好吃的手撕肋排</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"有一阵很喜欢做恰巴塔\" loading=\"lazy\" data-alt-zh=\"有一阵很喜欢做恰巴塔\" data-alt-en=\"The ciabatta phase\" data-media-original=\"/assets/images/human/ciabatta.jpg\" src=\"/assets/images/optimized/images/human/ciabatta-1280.webp\" width=\"1440\" height=\"1080\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/ciabatta-480.webp 480w, /assets/images/optimized/images/human/ciabatta-1280.webp 1280w, /assets/images/optimized/images/human/ciabatta-1440.webp 1440w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"有一阵很喜欢做恰巴塔\" data-en=\"The ciabatta phase\">有一阵很喜欢做恰巴塔</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"勃艮第红酒炖牛肉，配莫吉托\" loading=\"lazy\" data-alt-zh=\"勃艮第红酒炖牛肉，配莫吉托\" data-alt-en=\"Boeuf bourguignon, with a mojito\" data-media-original=\"/assets/images/human/boeuf.jpg\" src=\"/assets/images/optimized/images/human/boeuf-1280.webp\" width=\"1440\" height=\"1080\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/boeuf-480.webp 480w, /assets/images/optimized/images/human/boeuf-1280.webp 1280w, /assets/images/optimized/images/human/boeuf-1440.webp 1440w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"勃艮第红酒炖牛肉，配莫吉托\" data-en=\"Boeuf bourguignon, with a mojito\">勃艮第红酒炖牛肉，配莫吉托</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"最喜欢的厨刀——日本 堺 · 实光\" loading=\"lazy\" data-alt-zh=\"最喜欢的厨刀——日本 堺 · 实光\" data-alt-en=\"Favorite knife — Jikko, Sakai, Japan\" data-media-original=\"/assets/images/human/knife.jpg\" src=\"/assets/images/optimized/images/human/knife-1280.webp\" width=\"1446\" height=\"1086\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/knife-480.webp 480w, /assets/images/optimized/images/human/knife-1280.webp 1280w, /assets/images/optimized/images/human/knife-1446.webp 1446w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"最喜欢的厨刀——日本 堺 · 实光\" data-en=\"Favorite knife — Jikko, Sakai, Japan\">最喜欢的厨刀——日本 堺 · 实光</figcaption></figure>\n      </div>\n    </div>\n\n    <div class=\"camp-panel\" id=\"panel-cocktail\">\n      <h2 data-zh=\"调酒，玩得有点认真\" data-en=\"Cocktails, taken a bit seriously\">调酒，玩得有点认真</h2>\n      <p data-zh=\"不是摆着好看的爱好：上过课、修过 whisky 证书、混过调酒师的聚会。从 Gin Tonic 这样的经典一路往深里走——自己写茶酒配方、自己蒸金酒，冰球也是手凿的。\" data-en=\"Not a shelf hobby: courses taken, a whisky certificate earned, bartender meetups crashed. It starts with classics like a gin and tonic and keeps going deeper — my own tea-cocktail recipes, gin distilled at home, ice balls carved by hand.\">不是摆着好看的爱好：上过课、修过 whisky 证书、混过调酒师的聚会。从 Gin Tonic 这样的经典一路往深里走——自己写茶酒配方、自己蒸金酒，冰球也是手凿的。</p>\n      <div class=\"camp-shots camp-shots--s\">\n        <figure class=\"camp-photo\"><img alt=\"最爱的 Gin Tonic\" loading=\"lazy\" data-alt-zh=\"最爱的 Gin Tonic\" data-alt-en=\"The beloved gin and tonic\" data-media-original=\"/assets/images/human/gin-tonic.jpg\" src=\"/assets/images/optimized/images/human/gin-tonic-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/gin-tonic-480.webp 480w, /assets/images/optimized/images/human/gin-tonic-1280.webp 1280w, /assets/images/optimized/images/human/gin-tonic-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"最爱的 Gin Tonic\" data-en=\"The beloved gin and tonic\">最爱的 Gin Tonic</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"Whiskey Sour\" loading=\"lazy\" data-alt-zh=\"Whiskey Sour\" data-alt-en=\"Whiskey sour\" data-media-original=\"/assets/images/human/whiskey-sour.jpg\" src=\"/assets/images/optimized/images/human/whiskey-sour-844.webp\" width=\"844\" height=\"1500\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/whiskey-sour-480.webp 480w, /assets/images/optimized/images/human/whiskey-sour-844.webp 844w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"Whiskey Sour\" data-en=\"Whiskey sour\">Whiskey Sour</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"Guava Sour\" loading=\"lazy\" data-alt-zh=\"Guava Sour\" data-alt-en=\"Guava sour\" data-media-original=\"/assets/images/human/guava-sour.jpg\" src=\"/assets/images/optimized/images/human/guava-sour-1280.webp\" width=\"1440\" height=\"1080\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/guava-sour-480.webp 480w, /assets/images/optimized/images/human/guava-sour-1280.webp 1280w, /assets/images/optimized/images/human/guava-sour-1440.webp 1440w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"Guava Sour\" data-en=\"Guava sour\">Guava Sour</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"Mint Julep\" loading=\"lazy\" data-alt-zh=\"Mint Julep\" data-alt-en=\"Mint julep\" data-media-original=\"/assets/images/human/mint-julep.jpg\" src=\"/assets/images/optimized/images/human/mint-julep-1080.webp\" width=\"1080\" height=\"1350\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/mint-julep-480.webp 480w, /assets/images/optimized/images/human/mint-julep-1080.webp 1080w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"Mint Julep\" data-en=\"Mint julep\">Mint Julep</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"Blue Lagoon\" loading=\"lazy\" data-alt-zh=\"Blue Lagoon\" data-alt-en=\"Blue lagoon\" data-media-original=\"/assets/images/human/blue-lagoon.jpg\" src=\"/assets/images/optimized/images/human/blue-lagoon-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/blue-lagoon-480.webp 480w, /assets/images/optimized/images/human/blue-lagoon-1280.webp 1280w, /assets/images/optimized/images/human/blue-lagoon-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"Blue Lagoon\" data-en=\"Blue lagoon\">Blue Lagoon</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"粉色马天尼，杯口是玫瑰花瓣\" loading=\"lazy\" data-alt-zh=\"粉色马天尼，杯口是玫瑰花瓣\" data-alt-en=\"Pink martini, rose-petal rim\" data-media-original=\"/assets/images/human/pink-martini.jpg\" src=\"/assets/images/optimized/images/human/pink-martini-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/pink-martini-480.webp 480w, /assets/images/optimized/images/human/pink-martini-1280.webp 1280w, /assets/images/optimized/images/human/pink-martini-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"粉色马天尼，杯口是玫瑰花瓣\" data-en=\"Pink martini, rose-petal rim\">粉色马天尼，杯口是玫瑰花瓣</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"茶酒 · 东方暮色\" loading=\"lazy\" data-alt-zh=\"茶酒 · 东方暮色\" data-alt-en=\"Tea cocktail · Oriental dusk\" data-media-original=\"/assets/images/human/tea-dusk.jpg\" src=\"/assets/images/optimized/images/human/tea-dusk-1152.webp\" width=\"1152\" height=\"864\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/tea-dusk-480.webp 480w, /assets/images/optimized/images/human/tea-dusk-1152.webp 1152w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"茶酒 · 东方暮色\" data-en=\"Tea cocktail · Oriental dusk\">茶酒 · 东方暮色</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"自己写的茶酒配方\" loading=\"lazy\" data-alt-zh=\"自己写的茶酒配方\" data-alt-en=\"My own tea-cocktail recipes\" data-media-original=\"/assets/images/human/tea-recipe.jpg\" src=\"/assets/images/optimized/images/human/tea-recipe-1280.webp\" width=\"1440\" height=\"1080\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/tea-recipe-480.webp 480w, /assets/images/optimized/images/human/tea-recipe-1280.webp 1280w, /assets/images/optimized/images/human/tea-recipe-1440.webp 1440w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"自己写的茶酒配方\" data-en=\"My own tea-cocktail recipes\">自己写的茶酒配方</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"自制蒸馏金酒\" loading=\"lazy\" data-alt-zh=\"自制蒸馏金酒\" data-alt-en=\"Gin, distilled at home\" data-media-original=\"/assets/images/human/home-gin.jpg\" src=\"/assets/images/optimized/images/human/home-gin-1080.webp\" width=\"1080\" height=\"1440\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/home-gin-480.webp 480w, /assets/images/optimized/images/human/home-gin-1080.webp 1080w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"自制蒸馏金酒\" data-en=\"Gin, distilled at home\">自制蒸馏金酒</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"第一次手凿冰球\" loading=\"lazy\" data-alt-zh=\"第一次手凿冰球\" data-alt-en=\"First hand-carved ice ball\" data-media-original=\"/assets/images/human/ice-ball.jpg\" src=\"/assets/images/optimized/images/human/ice-ball-1080.webp\" width=\"1080\" height=\"1888\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/ice-ball-480.webp 480w, /assets/images/optimized/images/human/ice-ball-1080.webp 1080w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"第一次手凿冰球\" data-en=\"First hand-carved ice ball\">第一次手凿冰球</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"Whisky 课程证书\" loading=\"lazy\" data-alt-zh=\"Whisky 课程证书\" data-alt-en=\"Whisky course certificate\" data-media-original=\"/assets/images/human/whisky-cert.jpg\" src=\"/assets/images/optimized/images/human/whisky-cert-1080.webp\" width=\"1080\" height=\"1350\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/whisky-cert-480.webp 480w, /assets/images/optimized/images/human/whisky-cert-1080.webp 1080w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"Whisky 课程证书\" data-en=\"Whisky course certificate\">Whisky 课程证书</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"茶酒课程\" loading=\"lazy\" data-alt-zh=\"茶酒课程\" data-alt-en=\"Tea-cocktail class\" data-media-original=\"/assets/images/human/tea-class.jpg\" src=\"/assets/images/optimized/images/human/tea-class-1080.webp\" width=\"1080\" height=\"1439\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/tea-class-480.webp 480w, /assets/images/optimized/images/human/tea-class-1080.webp 1080w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"茶酒课程\" data-en=\"Tea-cocktail class\">茶酒课程</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"调酒师聚会\" loading=\"lazy\" data-alt-zh=\"调酒师聚会\" data-alt-en=\"Bartender meetup\" data-media-original=\"/assets/images/human/bartender-meet.jpg\" src=\"/assets/images/optimized/images/human/bartender-meet-850.webp\" width=\"850\" height=\"566\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/bartender-meet-480.webp 480w, /assets/images/optimized/images/human/bartender-meet-850.webp 850w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"调酒师聚会\" data-en=\"Bartender meetup\">调酒师聚会</figcaption></figure>\n      </div>\n    </div>\n\n    <div class=\"camp-panel\" id=\"panel-film\">\n      <h2 data-zh=\"重看次数最多的两部\" data-en=\"The two I rewatch most\">重看次数最多的两部</h2>\n      <p data-zh=\"一部剧一部电影，讲的其实是同一种人：不聪明，但一直走。\" data-en=\"One series, one film — both about the same kind of person: not brilliant, but never stops walking.\">一部剧一部电影，讲的其实是同一种人：不聪明，但一直走。</p>\n      <div class=\"camp-shots\">\n        <figure class=\"camp-photo\"><img alt=\"士兵突击海报\" loading=\"lazy\" data-alt-zh=\"士兵突击海报\" data-alt-en=\"Soldiers Sortie poster\" data-media-original=\"/assets/images/human/soldiers-sortie.webp\" src=\"/assets/images/optimized/images/human/soldiers-sortie-1280.webp\" width=\"3840\" height=\"2160\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/soldiers-sortie-480.webp 480w, /assets/images/optimized/images/human/soldiers-sortie-1280.webp 1280w, /assets/images/optimized/images/human/soldiers-sortie-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"士兵突击 · 2006\" data-en=\"Soldiers Sortie · 2006\">士兵突击 · 2006</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"钢七连九宫格剧照\" loading=\"lazy\" data-alt-zh=\"钢七连九宫格剧照\" data-alt-en=\"Soldiers Sortie photo grid\" data-media-original=\"/assets/images/human/soldiers-cast.jpg\" src=\"/assets/images/optimized/images/human/soldiers-cast-459.webp\" width=\"459\" height=\"435\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/soldiers-cast-459.webp 459w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"钢七连\" data-en=\"Steel Seventh Company\">钢七连</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"阿甘正传海报\" loading=\"lazy\" data-alt-zh=\"阿甘正传海报\" data-alt-en=\"Forrest Gump poster\" data-media-original=\"/assets/images/human/forrest-gump.webp\" src=\"/assets/images/optimized/images/human/forrest-gump-1000.webp\" width=\"1000\" height=\"1500\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/forrest-gump-480.webp 480w, /assets/images/optimized/images/human/forrest-gump-1000.webp 1000w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"阿甘正传 · 1994\" data-en=\"Forrest Gump · 1994\">阿甘正传 · 1994</figcaption></figure>\n      </div>\n      <div class=\"camp-tickets\">\n        <div class=\"camp-ticket\"><b data-zh=\"士兵突击\" data-en=\"Soldiers Sortie\">士兵突击</b><i>Soldiers Sortie · 2006 · Series</i><p data-zh=\"不抛弃，不放弃。一个不聪明的人，把一件事做到底，做成了所有聪明人做不成的样子。\" data-en=\"Never abandon, never give up. A slow man sees one thing through — further than any of the clever ones.\">不抛弃，不放弃。一个不聪明的人，把一件事做到底，做成了所有聪明人做不成的样子。</p></div>\n        <div class=\"camp-ticket\"><b data-zh=\"阿甘正传\" data-en=\"Forrest Gump\">阿甘正传</b><i>Forrest Gump · 1994 · Film</i><p data-zh=\"Run, Forrest, run. 想不明白的时候，先跑起来，路会在跑的过程里出现。\" data-en=\"Run, Forrest, run. When thinking fails, start running — the road shows up while you run.\">Run, Forrest, run. 想不明白的时候，先跑起来，路会在跑的过程里出现。</p></div>\n      </div>\n      <div class=\"camp-shots camp-shots--film\">\n        <figure class=\"camp-photo\"><img alt=\"士兵突击\" loading=\"lazy\" data-alt-zh=\"士兵突击\" data-alt-en=\"Soldiers Sortie\" data-media-original=\"/assets/images/human/soldiers-sortie.webp\" src=\"/assets/images/optimized/images/human/soldiers-sortie-1280.webp\" width=\"3840\" height=\"2160\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/soldiers-sortie-480.webp 480w, /assets/images/optimized/images/human/soldiers-sortie-1280.webp 1280w, /assets/images/optimized/images/human/soldiers-sortie-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"士兵突击 · 不抛弃，不放弃\" data-en=\"Soldiers Sortie · Never abandon, never give up\">士兵突击 · 不抛弃，不放弃</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"阿甘正传\" loading=\"lazy\" data-alt-zh=\"阿甘正传\" data-alt-en=\"Forrest Gump\" data-media-original=\"/assets/images/human/forrest-gump.webp\" src=\"/assets/images/optimized/images/human/forrest-gump-1000.webp\" width=\"1000\" height=\"1500\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/forrest-gump-480.webp 480w, /assets/images/optimized/images/human/forrest-gump-1000.webp 1000w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"阿甘正传 · Run, Forrest, run.\" data-en=\"Forrest Gump · Run, Forrest, run.\">阿甘正传 · Run, Forrest, run.</figcaption></figure>\n      </div>\n    </div>\n\n    <div class=\"camp-panel\" id=\"panel-explore\">\n      <h2 data-zh=\"盖过章的地方\" data-en=\"Stamped places\">盖过章的地方</h2>\n      <p data-zh=\"每到一个地方，比起景点，更喜欢看当地人怎么过日子。\" data-en=\"Everywhere I go, I care less about the sights and more about how locals live an ordinary day.\">每到一个地方，比起景点，更喜欢看当地人怎么过日子。</p>\n      <div class=\"camp-map\"><svg viewBox=\"0 0 880 300\" role=\"img\" aria-label=\"旅行漫画地图：日本、泰国、意大利、西西里、新加坡\" data-aria-label-zh=\"旅行漫画地图：日本、泰国、意大利、西西里、新加坡\" data-aria-label-en=\"Illustrated travel map: Japan, Thailand, Italy, Sicily and Singapore\">\n        <rect width=\"880\" height=\"300\" fill=\"#eaf1f9\"/>\n        <path d=\"M60 210 C120 150 200 170 250 200 C300 232 240 262 170 256 C110 252 30 244 60 210 Z\" fill=\"#f6f1e6\" stroke=\"#14110d\" stroke-width=\"3\"/>\n        <path d=\"M330 120 C380 90 440 100 470 130 C500 162 450 196 390 188 C340 182 296 146 330 120 Z\" fill=\"#f6f1e6\" stroke=\"#14110d\" stroke-width=\"3\"/>\n        <path d=\"M560 70 C610 50 660 66 680 96 C700 128 650 150 600 142 C556 136 520 90 560 70 Z\" fill=\"#f6f1e6\" stroke=\"#14110d\" stroke-width=\"3\"/>\n        <path d=\"M700 190 C740 172 790 184 806 208 C822 234 780 252 740 246 C702 240 668 206 700 190 Z\" fill=\"#f6f1e6\" stroke=\"#14110d\" stroke-width=\"3\"/>\n        <path d=\"M470 240 C500 226 540 234 552 252 C564 272 532 286 500 282 C470 278 444 254 470 240 Z\" fill=\"#f6f1e6\" stroke=\"#14110d\" stroke-width=\"3\"/>\n        <path d=\"M170 224 L390 156 L610 104 L760 216 L512 260 Z\" fill=\"none\" stroke=\"#1a22ff\" stroke-width=\"2\" stroke-dasharray=\"6 5\" opacity=\"0.65\"/>\n        <g font-family=\"ui-monospace,Menlo,monospace\" font-size=\"13\" fill=\"#14110d\">\n          <circle cx=\"610\" cy=\"104\" r=\"7\" fill=\"#ff3b16\" stroke=\"#14110d\" stroke-width=\"2\"/><text x=\"624\" y=\"96\" data-zh=\"JP 日本 · 鸟居与便利店\" data-en=\"JP Japan · Shrines &amp; shops\">JP 日本 · 鸟居与便利店</text>\n          <circle cx=\"512\" cy=\"260\" r=\"7\" fill=\"#ff3b16\" stroke=\"#14110d\" stroke-width=\"2\"/><text x=\"380\" y=\"292\" data-zh=\"TH 泰国 · 大象与冬阴功\" data-en=\"TH Thailand · Elephants &amp; tom yum\">TH 泰国 · 大象与冬阴功</text>\n          <circle cx=\"170\" cy=\"224\" r=\"7\" fill=\"#ff3b16\" stroke=\"#14110d\" stroke-width=\"2\"/><text x=\"60\" y=\"200\" data-zh=\"IT 意大利 · 斗兽场\" data-en=\"IT Italy · Colosseum\">IT 意大利 · 斗兽场</text>\n          <circle cx=\"220\" cy=\"248\" r=\"7\" fill=\"#ff3b16\" stroke=\"#14110d\" stroke-width=\"2\"/><text x=\"236\" y=\"266\" data-zh=\"SICILY 西西里 · 火山与柠檬\" data-en=\"Sicily · Volcanoes &amp; lemons\">SICILY 西西里 · 火山与柠檬</text>\n          <circle cx=\"760\" cy=\"216\" r=\"7\" fill=\"#ff3b16\" stroke=\"#14110d\" stroke-width=\"2\"/><text x=\"700\" y=\"188\" data-zh=\"SG 新加坡 · 鱼尾狮\" data-en=\"SG Singapore · Merlion\">SG 新加坡 · 鱼尾狮</text>\n        </g>\n        <text x=\"24\" y=\"36\" font-family=\"ui-monospace,Menlo,monospace\" font-size=\"12\" fill=\"#5f5a52\" data-zh=\"ROUTE LOG · 手绘不保证比例\" data-en=\"ROUTE LOG · Sketch, not to scale\">ROUTE LOG · 手绘不保证比例</text>\n      </svg></div>\n      <div class=\"camp-shots camp-shots--s\">\n        <figure class=\"camp-photo\"><img alt=\"日本寺庙\" loading=\"lazy\" data-alt-zh=\"日本寺庙\" data-alt-en=\"Temple in Japan\" data-media-original=\"/assets/images/human/travel-jp-temple.jpg\" src=\"/assets/images/optimized/images/human/travel-jp-temple-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/travel-jp-temple-480.webp 480w, /assets/images/optimized/images/human/travel-jp-temple-1280.webp 1280w, /assets/images/optimized/images/human/travel-jp-temple-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"日本 · 寺庙\" data-en=\"Japan · Temple\">日本 · 寺庙</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"奈良小鹿\" loading=\"lazy\" data-alt-zh=\"奈良小鹿\" data-alt-en=\"Deer in Nara\" data-media-original=\"/assets/images/human/travel-jp-nara.jpg\" src=\"/assets/images/optimized/images/human/travel-jp-nara-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/travel-jp-nara-480.webp 480w, /assets/images/optimized/images/human/travel-jp-nara-1280.webp 1280w, /assets/images/optimized/images/human/travel-jp-nara-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"奈良 · 小鹿\" data-en=\"Nara · Deer\">奈良 · 小鹿</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"日本环球影城\" loading=\"lazy\" data-alt-zh=\"日本环球影城\" data-alt-en=\"Universal Studios Japan\" data-media-original=\"/assets/images/human/travel-jp-usj.jpg\" src=\"/assets/images/optimized/images/human/travel-jp-usj-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/travel-jp-usj-480.webp 480w, /assets/images/optimized/images/human/travel-jp-usj-1280.webp 1280w, /assets/images/optimized/images/human/travel-jp-usj-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"日本 · 环球影城\" data-en=\"Japan · USJ\">日本 · 环球影城</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"泰国大皇宫\" loading=\"lazy\" data-alt-zh=\"泰国大皇宫\" data-alt-en=\"Grand Palace in Thailand\" data-media-original=\"/assets/images/human/travel-th-arch1.jpg\" src=\"/assets/images/optimized/images/human/travel-th-arch1-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/travel-th-arch1-480.webp 480w, /assets/images/optimized/images/human/travel-th-arch1-1280.webp 1280w, /assets/images/optimized/images/human/travel-th-arch1-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"泰国 · 大皇宫\" data-en=\"Thailand · Grand Palace\">泰国 · 大皇宫</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"泰国寺庙\" loading=\"lazy\" data-alt-zh=\"泰国寺庙\" data-alt-en=\"Temple in Thailand\" data-media-original=\"/assets/images/human/travel-th-arch2.jpg\" src=\"/assets/images/optimized/images/human/travel-th-arch2-1280.webp\" width=\"3024\" height=\"4032\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/travel-th-arch2-480.webp 480w, /assets/images/optimized/images/human/travel-th-arch2-1280.webp 1280w, /assets/images/optimized/images/human/travel-th-arch2-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"泰国 · 寺庙\" data-en=\"Thailand · Temple\">泰国 · 寺庙</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"斯米兰群岛\" loading=\"lazy\" data-alt-zh=\"斯米兰群岛\" data-alt-en=\"Similan Islands\" data-media-original=\"/assets/images/human/travel-th-similan.jpg\" src=\"/assets/images/optimized/images/human/travel-th-similan-1280.webp\" width=\"4032\" height=\"3024\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/travel-th-similan-480.webp 480w, /assets/images/optimized/images/human/travel-th-similan-1280.webp 1280w, /assets/images/optimized/images/human/travel-th-similan-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"泰国 · 斯米兰群岛\" data-en=\"Thailand · Similan\">泰国 · 斯米兰群岛</figcaption></figure>\n        <figure class=\"camp-photo\"><img alt=\"西西里\" loading=\"lazy\" data-alt-zh=\"西西里\" data-alt-en=\"Sicily\" data-media-original=\"/assets/images/human/travel-sicily.jpg\" src=\"/assets/images/optimized/images/human/travel-sicily-1280.webp\" width=\"1920\" height=\"1080\" decoding=\"async\" srcset=\"/assets/images/optimized/images/human/travel-sicily-480.webp 480w, /assets/images/optimized/images/human/travel-sicily-1280.webp 1280w, /assets/images/optimized/images/human/travel-sicily-1920.webp 1920w\" sizes=\"(max-width: 640px) 45vw, 320px\"><figcaption data-zh=\"意大利 · 西西里\" data-en=\"Italy · Sicily\">意大利 · 西西里</figcaption></figure>\n      </div>\n    </div>\n\n    <div class=\"camp-panel\" id=\"panel-now\">\n      <h2 data-zh=\"活人感清单\" data-en=\"Proof of life\">活人感清单</h2>\n      <p data-zh=\"钓鱼是耐心练习，露营是重启方式，咖啡是每天的开机键。大部分灵感不在工位上，在大自然里。\" data-en=\"Fishing trains patience; camping is my reset; coffee is the daily power button. Most ideas don't come at the desk — they come outdoors.\">钓鱼是耐心练习，露营是重启方式，咖啡是每天的开机键。大部分灵感不在工位上，在大自然里。</p>\n      <div class=\"camp-chips\">\n        <span class=\"camp-chip\"><em>●</em><span data-zh=\"钓鱼\" data-en=\"Fishing\">钓鱼</span></span>\n        <span class=\"camp-chip\"><em>●</em><span data-zh=\"露营\" data-en=\"Camping\">露营</span></span>\n        <span class=\"camp-chip\"><em>●</em><span data-zh=\"手冲咖啡\" data-en=\"Pour-over coffee\">手冲咖啡</span></span>\n        <span class=\"camp-chip\"><em>●</em><span data-zh=\"大自然\" data-en=\"Nature\">大自然</span></span>\n        <span class=\"camp-chip\"><em>●</em><span data-zh=\"热爱生活\" data-en=\"Loving the ordinary\">热爱生活</span></span>\n      </div>\n    </div>\n\n    <div class=\"camp-panel\" id=\"panel-resilience\">\n      <h2 data-zh=\"韧性\" data-en=\"Resilience\">韧性</h2>\n      <p class=\"camp-quote\" data-zh=\"我不太相信一夜之间的改变，更相信长期做一件事时形成的稳定性。从西北的一座小城出发，很多路都不是提前铺好的，只能自己判断、自己补课、自己往前走。《士兵突击》和《阿甘正传》我重看了很多遍，大概也是因为我喜欢那种<mark>慢一点但不停下来</mark>的人。\" data-en=\"I don't really believe in overnight transformation. I trust the steadiness that comes from staying with something for a long time. I started from a small city in the northwest, and many roads were not paved in advance. I had to judge, learn, and keep moving. I rewatch Soldiers Sortie and Forrest Gump because I like people who are <mark>slower, but do not stop</mark>.\">我不太相信一夜之间的改变，更相信长期做一件事时形成的稳定性。从西北的一座小城出发，很多路都不是提前铺好的，只能自己判断、自己补课、自己往前走。《士兵突击》和《阿甘正传》我重看了很多遍，大概也是因为我喜欢那种<mark>慢一点但不停下来</mark>的人。</p>\n    </div>\n\n  </div>",
+  "rooms": {
+    "food": {
+      "kicker": {
+        "zh": "FOOD · 从餐桌里抽出来",
+        "en": "FOOD · pulled from the table"
+      },
+      "title": {
+        "zh": "会做一桌菜",
+        "en": "A full table, cooked by hand"
+      },
+      "text": {
+        "zh": "高兴和难过的时候都会做饭。照片像从桌面底下抽出来的菜单卡。",
+        "en": "Food for good days and bad days. These come out like menu cards from the table."
+      },
+      "items": [
+        {
+          "src": "/assets/images/human/meals.jpg",
+          "zh": "一日三餐",
+          "en": "Three meals a day"
+        },
+        {
+          "src": "/assets/images/human/ribs.jpg",
+          "zh": "手撕肋排",
+          "en": "Pull-apart ribs"
+        },
+        {
+          "src": "/assets/images/human/ciabatta.jpg",
+          "zh": "恰巴塔阶段",
+          "en": "The ciabatta phase"
+        },
+        {
+          "src": "/assets/images/human/boeuf.jpg",
+          "zh": "勃艮第红酒炖牛肉，配莫吉托",
+          "en": "Boeuf bourguignon, with a mojito"
+        },
+        {
+          "src": "/assets/images/human/knife.jpg",
+          "zh": "最喜欢的厨刀 · 日本堺实光",
+          "en": "Favorite knife · Jikko, Sakai"
+        }
+      ]
+    },
+    "cocktail": {
+      "kicker": {
+        "zh": "COCKTAIL · 从摇酒器后面弹出",
+        "en": "COCKTAIL · from behind the shaker"
+      },
+      "title": {
+        "zh": "调酒，玩得有点认真",
+        "en": "Cocktails, taken a bit seriously"
+      },
+      "text": {
+        "zh": "经典杯、茶酒配方、手凿冰球和证书，像吧台上的小卡片摊开。",
+        "en": "Classics, tea recipes, carved ice and certificates, laid out like bar notes."
+      },
+      "items": [
+        {
+          "src": "/assets/images/human/gin-tonic.jpg",
+          "zh": "最爱的 Gin Tonic",
+          "en": "The beloved gin and tonic"
+        },
+        {
+          "src": "/assets/images/human/whiskey-sour.jpg",
+          "zh": "Whiskey Sour",
+          "en": "Whiskey sour"
+        },
+        {
+          "src": "/assets/images/human/guava-sour.jpg",
+          "zh": "Guava Sour",
+          "en": "Guava sour"
+        },
+        {
+          "src": "/assets/images/human/mint-julep.jpg",
+          "zh": "Mint Julep",
+          "en": "Mint julep"
+        },
+        {
+          "src": "/assets/images/human/blue-lagoon.jpg",
+          "zh": "Blue Lagoon",
+          "en": "Blue lagoon"
+        },
+        {
+          "src": "/assets/images/human/pink-martini.jpg",
+          "zh": "粉色马天尼，杯口是玫瑰花瓣",
+          "en": "Pink martini, rose-petal rim"
+        },
+        {
+          "src": "/assets/images/human/tea-dusk.jpg",
+          "zh": "茶酒 · 东方暮色",
+          "en": "Tea cocktail · Oriental dusk"
+        },
+        {
+          "src": "/assets/images/human/tea-recipe.jpg",
+          "zh": "自己写的茶酒配方",
+          "en": "My own tea-cocktail recipes"
+        },
+        {
+          "src": "/assets/images/human/home-gin.jpg",
+          "zh": "自制蒸馏金酒",
+          "en": "Gin, distilled at home"
+        },
+        {
+          "src": "/assets/images/human/ice-ball.jpg",
+          "zh": "第一次手凿冰球",
+          "en": "First hand-carved ice ball"
+        },
+        {
+          "src": "/assets/images/human/whisky-cert.jpg",
+          "zh": "Whisky 课程证书",
+          "en": "Whisky course certificate"
+        },
+        {
+          "src": "/assets/images/human/tea-class.jpg",
+          "zh": "茶酒课程",
+          "en": "Tea-cocktail class"
+        },
+        {
+          "src": "/assets/images/human/bartender-meet.jpg",
+          "zh": "调酒师聚会",
+          "en": "Bartender meetup"
+        }
+      ]
+    },
+    "film": {
+      "kicker": {
+        "zh": "SCREEN · 从窗边展开",
+        "en": "SCREEN · unfolded by the window"
+      },
+      "title": {
+        "zh": "重看次数最多的两部",
+        "en": "The two I rewatch most"
+      },
+      "text": {
+        "zh": "一部剧，一部电影，都是关于普通人一步一步往前走。",
+        "en": "One series, one film, both about ordinary people moving one step at a time."
+      },
+      "items": [
+        {
+          "src": "/assets/images/human/soldiers-sortie.webp",
+          "zh": "士兵突击 · 不抛弃，不放弃",
+          "en": "Soldiers Sortie · Never abandon, never give up",
+          "x": -130,
+          "y": -108,
+          "r": -4
+        },
+        {
+          "src": "/assets/images/human/forrest-gump.webp",
+          "zh": "阿甘正传 · Run, Forrest, run.",
+          "en": "Forrest Gump · Run, Forrest, run.",
+          "x": 118,
+          "y": -110,
+          "r": 5
+        },
+        {
+          "src": "/assets/images/human/soldiers-cast.jpg",
+          "zh": "钢七连",
+          "en": "Steel Seventh Company",
+          "x": -8,
+          "y": 34,
+          "r": 2
+        }
+      ]
+    },
+    "explore": {
+      "kicker": {
+        "zh": "MAP · 从地图边缘展开",
+        "en": "MAP · unfolded from the map"
+      },
+      "title": {
+        "zh": "盖过章的地方",
+        "en": "Stamped places"
+      },
+      "text": {
+        "zh": "不只是去景点，更想看当地人怎么过普通的一天。",
+        "en": "Less about sights, more about how locals live an ordinary day."
+      },
+      "items": [
+        {
+          "src": "/assets/images/human/travel-jp-temple.jpg",
+          "zh": "日本 · 寺庙",
+          "en": "Japan · Temple"
+        },
+        {
+          "src": "/assets/images/human/travel-jp-nara.jpg",
+          "zh": "奈良 · 小鹿",
+          "en": "Nara · Deer"
+        },
+        {
+          "src": "/assets/images/human/travel-jp-usj.jpg",
+          "zh": "日本 · 环球影城",
+          "en": "Japan · USJ"
+        },
+        {
+          "src": "/assets/images/human/travel-th-arch1.jpg",
+          "zh": "泰国 · 大皇宫",
+          "en": "Thailand · Grand Palace"
+        },
+        {
+          "src": "/assets/images/human/travel-th-arch2.jpg",
+          "zh": "泰国 · 寺庙",
+          "en": "Thailand · Temple"
+        },
+        {
+          "src": "/assets/images/human/travel-th-similan.jpg",
+          "zh": "泰国 · 斯米兰群岛",
+          "en": "Thailand · Similan Islands"
+        },
+        {
+          "src": "/assets/images/human/travel-sicily.jpg",
+          "zh": "意大利 · 西西里",
+          "en": "Italy · Sicily"
+        }
+      ]
+    },
+    "now": {
+      "kicker": {
+        "zh": "NOW · 从书柜和收音机里翻出来",
+        "en": "NOW · from the shelf and radio"
+      },
+      "title": {
+        "zh": "活人感清单",
+        "en": "Proof of life"
+      },
+      "text": {
+        "zh": "钓鱼、露营、手冲咖啡、大自然。灵感经常不在工位上。",
+        "en": "Fishing, camping, pour-over coffee and nature. Ideas often arrive away from the desk."
+      },
+      "items": [
+        {
+          "note": {
+            "zh": "钓鱼\\n耐心练习",
+            "en": "Fishing\\nPractice in patience"
+          },
+          "x": -230,
+          "y": -106,
+          "r": -5
+        },
+        {
+          "note": {
+            "zh": "露营\\n重启方式",
+            "en": "Camping\\nReset button"
+          },
+          "x": -14,
+          "y": -132,
+          "r": 4
+        },
+        {
+          "note": {
+            "zh": "手冲咖啡\\n每天的开机键",
+            "en": "Pour-over coffee\\nDaily power key"
+          },
+          "x": 188,
+          "y": -96,
+          "r": -3
+        }
+      ]
+    },
+    "resilience": {
+      "kicker": {
+        "zh": "RESILIENCE · 长期主义",
+        "en": "RESILIENCE · long game"
+      },
+      "title": {
+        "zh": "韧性",
+        "en": "Resilience"
+      },
+      "text": {
+        "zh": "起点不高，很多路也不是提前铺好的。比起突然爆发，我更相信稳定地补课、判断和往前走。",
+        "en": "The starting point was not high, and many roads were not paved ahead of time. I trust steady learning, judgment, and forward motion more than sudden breakthroughs."
+      },
+      "items": [
+        {
+          "note": {
+            "zh": "一步一步",
+            "en": "One step at a time"
+          },
+          "x": -210,
+          "y": -98,
+          "r": -5
+        },
+        {
+          "note": {
+            "zh": "慢一点，但不停下来",
+            "en": "Slower, but not stopped"
+          },
+          "x": 10,
+          "y": -126,
+          "r": 5
+        },
+        {
+          "note": {
+            "zh": "持续补课，持续判断",
+            "en": "Keep learning, keep judging"
+          },
+          "x": 214,
+          "y": -84,
+          "r": -3
+        }
+      ]
+    }
+  }
+}

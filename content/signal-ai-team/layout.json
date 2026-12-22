@@ -1,0 +1,20 @@
+{
+  "zh": {
+    "wrapper": "team-ai-article",
+    "intro": "team-ai-subtitle",
+    "blocks": {
+      "media-01": "<figure class=\"team-ai-figure\"><a href=\"/assets/images/articles/design-team-ai/iteration.svg\" data-team-ai-zoom=\"\"><picture><source media=\"(max-width:900px)\" srcset=\"/assets/images/articles/design-team-ai/iteration-mobile.svg\" width=\"640\" height=\"1380\"><img src=\"/assets/images/articles/design-team-ai/iteration.svg\" alt=\"让项目依据参与每一轮修改\" width=\"1200\" height=\"800\" loading=\"lazy\" data-media-original=\"/assets/images/articles/design-team-ai/iteration.svg\" decoding=\"async\"></picture><span class=\"team-ai-zoom-hint\">放大查看 ↗</span></a><figcaption>项目资料参与每轮修改，检查结果用于下一步调整。执行过程中也可确认和接管。</figcaption></figure>",
+      "media-02": "<figure class=\"team-ai-figure\"><a href=\"/assets/images/articles/design-team-ai/reuse.svg\" data-team-ai-zoom=\"\"><picture><source media=\"(max-width:900px)\" srcset=\"/assets/images/articles/design-team-ai/reuse-mobile.svg\" width=\"640\" height=\"1192\"><img src=\"/assets/images/articles/design-team-ai/reuse.svg\" alt=\"设计决定如何被后续成员复用\" width=\"1200\" height=\"800\" loading=\"lazy\" data-media-original=\"/assets/images/articles/design-team-ai/reuse.svg\" decoding=\"async\"></picture><span class=\"team-ai-zoom-hint\">放大查看 ↗</span></a><figcaption>保留决定的理由与适用条件，让后续成员能够判断何时沿用、何时重新确认。</figcaption></figure>",
+      "media-03": "<div class=\"team-ai-table\"><table><thead><tr><th scope=\"col\">评价维度</th><th scope=\"col\">核心问题</th><th scope=\"col\">观察重点</th></tr></thead><tbody><tr><th scope=\"row\">任务结果</th><td>能否达到交付要求？</td><td>需求满足、返工成本</td></tr><tr><th scope=\"row\">协作过程</th><td>是否减少整体负担？</td><td>重复解释、检查与沟通投入</td></tr><tr><th scope=\"row\">持续采用</th><td>其他成员能否持续使用？</td><td>独立完成任务、资料维护成本</td></tr></tbody></table></div>"
+    }
+  },
+  "en": {
+    "wrapper": "team-ai-article",
+    "intro": "team-ai-subtitle",
+    "blocks": {
+      "media-01": "<figure class=\"team-ai-figure\"><a href=\"/assets/images/articles/design-team-ai/iteration-en.svg\" data-team-ai-zoom=\"\"><picture><source media=\"(max-width:900px)\" srcset=\"/assets/images/articles/design-team-ai/iteration-mobile-en.svg\" width=\"640\" height=\"1380\"><img src=\"/assets/images/articles/design-team-ai/iteration-en.svg\" alt=\"Project context in every revision\" width=\"1200\" height=\"800\" loading=\"lazy\" data-media-original=\"/assets/images/articles/design-team-ai/iteration-en.svg\" decoding=\"async\"></picture><span class=\"team-ai-zoom-hint\">View larger ↗</span></a><figcaption>Project context informs every revision, and check results guide the next adjustment. People can clarify decisions or take over during execution.</figcaption></figure>",
+      "media-02": "<figure class=\"team-ai-figure\"><a href=\"/assets/images/articles/design-team-ai/reuse-en.svg\" data-team-ai-zoom=\"\"><picture><source media=\"(max-width:900px)\" srcset=\"/assets/images/articles/design-team-ai/reuse-mobile-en.svg\" width=\"640\" height=\"1192\"><img src=\"/assets/images/articles/design-team-ai/reuse-en.svg\" alt=\"Make design decisions reusable\" width=\"1200\" height=\"800\" loading=\"lazy\" data-media-original=\"/assets/images/articles/design-team-ai/reuse-en.svg\" decoding=\"async\"></picture><span class=\"team-ai-zoom-hint\">View larger ↗</span></a><figcaption>Preserve the reasoning and conditions behind a decision, so later contributors can tell when to reuse it and when to check again.</figcaption></figure>",
+      "media-03": "<div class=\"team-ai-table\"><table><thead><tr><th scope=\"col\">Dimension</th><th scope=\"col\">Key question</th><th scope=\"col\">What to observe</th></tr></thead><tbody><tr><th scope=\"row\">Task outcome</th><td>Does it meet delivery requirements?</td><td>Requirements met; rework effort</td></tr><tr><th scope=\"row\">Collaboration</th><td>Does it reduce the overall workload?</td><td>Repeated explanations; checking and communication effort</td></tr><tr><th scope=\"row\">Sustained adoption</th><td>Can other members keep using it?</td><td>Independent task completion; documentation upkeep</td></tr></tbody></table></div>"
+    }
+  }
+}

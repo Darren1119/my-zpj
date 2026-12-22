@@ -1,0 +1,12 @@
+{
+  "zh": {
+    "blocks": {
+      "media-01": "<figure style=\"margin:30px 0;border:1px solid var(--faint);border-radius:10px;overflow:hidden;font-family:var(--sans)\"><div style=\"padding:13px 18px;font-size:13px;color:var(--mute);border-bottom:1px solid var(--faint)\">输入：<b style=\"color:var(--ink)\">手机号 · 电话 · 地址</b></div><div style=\"display:grid;grid-template-columns:1fr 1fr\"><div style=\"padding:18px;border-right:1px solid var(--faint)\"><div style=\"font-size:11px;letter-spacing:.12em;color:var(--mute);margin-bottom:9px\">CC</div><div style=\"font-size:15px;color:var(--ink);line-height:1.8\">Phone · <span style=\"background:color-mix(in srgb,var(--accent) 15%,transparent);color:var(--accent);padding:1px 6px;border-radius:4px;font-weight:600\">Phone</span> · Address</div><div style=\"font-size:12.5px;color:var(--mute);margin-top:10px\">叫法统一了，留了两个 Phone</div></div><div style=\"padding:18px\"><div style=\"font-size:11px;letter-spacing:.12em;color:var(--mute);margin-bottom:9px\">codex</div><div style=\"font-size:15px;color:var(--ink);line-height:1.8\">Phone · Address</div><div style=\"font-size:12.5px;color:var(--mute);margin-top:10px\">把重复的合成了一个</div></div></div></figure>"
+    }
+  },
+  "en": {
+    "blocks": {
+      "media-01": "<figure style=\"margin:30px 0;border:1px solid var(--faint);border-radius:10px;overflow:hidden;font-family:var(--sans)\"><div style=\"padding:13px 18px;font-size:13px;color:var(--mute);border-bottom:1px solid var(--faint)\">Input: <b style=\"color:var(--ink)\">手机号 · 电话 · 地址</b></div><div style=\"display:grid;grid-template-columns:1fr 1fr\"><div style=\"padding:18px;border-right:1px solid var(--faint)\"><div style=\"font-size:11px;letter-spacing:.12em;color:var(--mute);margin-bottom:9px\">CC</div><div style=\"font-size:15px;color:var(--ink);line-height:1.8\">Phone · <span style=\"background:color-mix(in srgb,var(--accent) 15%,transparent);color:var(--accent);padding:1px 6px;border-radius:4px;font-weight:600\">Phone</span> · Address</div><div style=\"font-size:12.5px;color:var(--mute);margin-top:10px\">Names unified, but two Phones left</div></div><div style=\"padding:18px\"><div style=\"font-size:11px;letter-spacing:.12em;color:var(--mute);margin-bottom:9px\">codex</div><div style=\"font-size:15px;color:var(--ink);line-height:1.8\">Phone · Address</div><div style=\"font-size:12.5px;color:var(--mute);margin-top:10px\">Merged the duplicate into one</div></div></div></figure>"
+    }
+  }
+}

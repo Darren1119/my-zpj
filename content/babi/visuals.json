@@ -1,0 +1,666 @@
+{
+  "hero": {
+    "src": "/assets/images/optimized/images/projects/babi-card-1200.webp",
+    "width": 1400,
+    "height": 775,
+    "srcSet": "/assets/images/optimized/images/projects/babi-card-480.webp 480w, /assets/images/optimized/images/projects/babi-card-1200.webp 1200w, /assets/images/optimized/images/projects/babi-card-1400.webp 1400w",
+    "sizes": "(max-width:760px) 94vw, 960px"
+  },
+  "flow": [
+    {
+      "section": {
+        "zh": "一 · 设计调研报告",
+        "en": "Part 1 · Design Research Report"
+      },
+      "sectionEn": "Design Research Report",
+      "step": {
+        "zh": "产品理解",
+        "en": "Understanding"
+      },
+      "zh": "BABI 的全景过于复杂，角色、功能、部门多维交叉。这里用一个简化的例子，帮助快速理解整个产品的运转逻辑。",
+      "en": "BABI's full picture is overwhelming — roles, functions and departments all intersect. A simplified example here helps grasp how the whole product works.",
+      "image": {
+        "src": "/assets/images/projects/babi/01.jpg",
+        "width": 1400,
+        "height": 790,
+        "srcSet": "/assets/images/optimized/images/projects/babi/01-480.webp 480w, /assets/images/optimized/images/projects/babi/01-1200.webp 1200w, /assets/images/optimized/images/projects/babi/01-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "核心问题 ①",
+        "en": "Problem ①"
+      },
+      "zh": "<strong>不分角色、无差别统一首页。</strong>所有用户进来都是同一个商品管理页，展示全部功能，多数用户用不到，徒增认知负担。<em>解决：分角色重构首页，明确不同角色使用路径。</em>",
+      "en": "<strong>One uniform homepage for all roles.</strong> Everyone lands on the same product-management page showing every feature — most irrelevant, adding cognitive load. <em>Fix: role-specific homepage with clear paths per role.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/02.jpg",
+        "width": 1400,
+        "height": 756,
+        "srcSet": "/assets/images/optimized/images/projects/babi/02-480.webp 480w, /assets/images/optimized/images/projects/babi/02-1200.webp 1200w, /assets/images/optimized/images/projects/babi/02-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "核心问题 ②",
+        "en": "Problem ②"
+      },
+      "zh": "<strong>缺乏明确引导，用户两眼一抹黑。</strong>进入后没有任何引导，不知道去哪完成任务，需要专人辅导。<em>解决：新增新手引导，对专业词汇进行释义。</em>",
+      "en": "<strong>No guidance — users left in the dark.</strong> No onboarding on entry; users don't know where to go and need hand-holding. <em>Fix: add onboarding with terminology explanations.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/03.jpg",
+        "width": 1280,
+        "height": 691,
+        "srcSet": "/assets/images/optimized/images/projects/babi/03-480.webp 480w, /assets/images/optimized/images/projects/babi/03-1200.webp 1200w, /assets/images/optimized/images/projects/babi/03-1280.webp 1280w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "核心问题 ③",
+        "en": "Problem ③"
+      },
+      "zh": "<strong>菜单组织混乱，选择进入成本高。</strong>没有区分角色，找功能要反复点开菜单逐一查找，访谈中多人吐槽找不到。<em>解决：按角色权限定制导航菜单，仅展示相关项。</em>",
+      "en": "<strong>Chaotic menu, high entry cost.</strong> Without role differentiation, users dig through menus repeatedly — a common interview complaint. <em>Fix: role-based navigation showing only relevant items.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/04.jpg",
+        "width": 1400,
+        "height": 749,
+        "srcSet": "/assets/images/optimized/images/projects/babi/04-480.webp 480w, /assets/images/optimized/images/projects/babi/04-1200.webp 1200w, /assets/images/optimized/images/projects/babi/04-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "核心问题 ④",
+        "en": "Problem ④"
+      },
+      "zh": "<strong>细节交互不合理，操作成本高。</strong>极端数据下图表可视化无优化，想要的数据无法选择。<em>解决：优化极端数据下的可视化图表，逐一梳理细节交互。</em>",
+      "en": "<strong>Unreasonable detail interactions.</strong> Charts aren't optimized for extreme data; users can't select the data they want. <em>Fix: optimize visualization for extreme data and refine each interaction.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/05.jpg",
+        "width": 1400,
+        "height": 750,
+        "srcSet": "/assets/images/optimized/images/projects/babi/05-480.webp 480w, /assets/images/optimized/images/projects/babi/05-1200.webp 1200w, /assets/images/optimized/images/projects/babi/05-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "用户角色梳理",
+        "en": "User Roles"
+      },
+      "zh": "通过角色梳理，将 BABI 用户分为<strong>商品方 / 业务方 / 支持方</strong>三类。其中商品方使用频率最高、优先级最高，本次重点聚焦商品方。",
+      "en": "Users were grouped into <strong>Merchandise / Business / Support</strong>. Merchandise had the highest frequency and priority, so this round focused there.",
+      "image": {
+        "src": "/assets/images/projects/babi/06.jpg",
+        "width": 1400,
+        "height": 635,
+        "srcSet": "/assets/images/optimized/images/projects/babi/06-480.webp 480w, /assets/images/optimized/images/projects/babi/06-1200.webp 1200w, /assets/images/optimized/images/projects/babi/06-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "卡点梳理",
+        "en": "Bottlenecks"
+      },
+      "zh": "商品负责人共梳理出 <strong>11 项卡点</strong>：创建商品 5 项、商品管理 1 项、查看交易情况 5 项，下面按三个场景逐一展开。",
+      "en": "The merchandise owner has <strong>11 bottlenecks</strong>: 5 in creating goods, 1 in management, 5 in reviewing transactions — unpacked below across three scenarios.",
+      "image": {
+        "src": "/assets/images/projects/babi/07.jpg",
+        "width": 1400,
+        "height": 758,
+        "srcSet": "/assets/images/optimized/images/projects/babi/07-480.webp 480w, /assets/images/optimized/images/projects/babi/07-1200.webp 1200w, /assets/images/optimized/images/projects/babi/07-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "场景一 · 创建商品",
+        "en": "Scenario 1 · Create"
+      },
+      "zh": "创建商品流程极为繁琐：首页 → Beta 首页 → 发起工单 → 调价对比，需在线上线下、不同版本间来回切换。",
+      "en": "Creating goods is extremely tedious: home → beta home → work order → price comparison, switching back and forth between online/offline and versions.",
+      "image": {
+        "src": "/assets/images/projects/babi/08.jpg",
+        "width": 1400,
+        "height": 759,
+        "srcSet": "/assets/images/optimized/images/projects/babi/08-480.webp 480w, /assets/images/optimized/images/projects/babi/08-1200.webp 1200w, /assets/images/optimized/images/projects/babi/08-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "分析 & 思路",
+        "en": "Analysis"
+      },
+      "zh": "环节都必要，无法删减，但可尽量线上化：<em>统一版本、给出唯一入口、提交失败明确提示、新增智能调价、上架改为线上工单流转。</em>",
+      "en": "All steps are essential, but can be streamlined online: <em>unify versions, one clear entry, explicit failure prompts, intelligent pricing, and an online work-order flow for listing.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/09.jpg",
+        "width": 1400,
+        "height": 757,
+        "srcSet": "/assets/images/optimized/images/projects/babi/09-480.webp 480w, /assets/images/optimized/images/projects/babi/09-1200.webp 1200w, /assets/images/optimized/images/projects/babi/09-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "场景二 · 商品管理",
+        "en": "Scenario 2 · Manage"
+      },
+      "zh": "进入商品管理场景——商品首页与管理页面。",
+      "en": "Entering the merchandise-management scenario — product home and management pages.",
+      "image": {
+        "src": "/assets/images/projects/babi/10.jpg",
+        "width": 1400,
+        "height": 751,
+        "srcSet": "/assets/images/optimized/images/projects/babi/10-480.webp 480w, /assets/images/optimized/images/projects/babi/10-1200.webp 1200w, /assets/images/optimized/images/projects/babi/10-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "三大诉求",
+        "en": "Three Needs"
+      },
+      "zh": "商品管理场景下用户主要有三个诉求：<strong>信息核对、查看/修改计费项、查看商品。</strong>",
+      "en": "Three core needs here: <strong>information verification, viewing/editing billing items, and viewing merchandise.</strong>",
+      "image": {
+        "src": "/assets/images/projects/babi/11.jpg",
+        "width": 1400,
+        "height": 750,
+        "srcSet": "/assets/images/optimized/images/projects/babi/11-480.webp 480w, /assets/images/optimized/images/projects/babi/11-1200.webp 1200w, /assets/images/optimized/images/projects/babi/11-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "信息核对",
+        "en": "Verification"
+      },
+      "zh": "产品上线前需核对定价、类目、计费项。卡点：调价要靠新旧 Excel 手动对比，成本高。<em>解决：新增往期数据，便于回调对比。</em>",
+      "en": "Before launch, users verify pricing, categories and billing items. Bottleneck: adjustments require manual old-vs-new Excel comparison. <em>Fix: add historical data for easy comparison.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/12.jpg",
+        "width": 1400,
+        "height": 751,
+        "srcSet": "/assets/images/optimized/images/projects/babi/12-480.webp 480w, /assets/images/optimized/images/projects/babi/12-1200.webp 1200w, /assets/images/optimized/images/projects/babi/12-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "查看/修改计费项",
+        "en": "Billing Items"
+      },
+      "zh": "当成本与收入差异大于 5%，计费项已无法满足商品发展，需要进行调整。",
+      "en": "When cost-income divergence exceeds 5%, the billing items no longer fit and need adjusting.",
+      "image": {
+        "src": "/assets/images/projects/babi/13.jpg",
+        "width": 1400,
+        "height": 751,
+        "srcSet": "/assets/images/optimized/images/projects/babi/13-480.webp 480w, /assets/images/optimized/images/projects/babi/13-1200.webp 1200w, /assets/images/optimized/images/projects/babi/13-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "查看商品",
+        "en": "View Products"
+      },
+      "zh": "查看有哪些商品可用，基本靠线下沟通，直接找服务方新建——流程缺乏线上化承载。",
+      "en": "Checking available items relies on offline communication — directly asking the service side to create new ones, with no online support.",
+      "image": {
+        "src": "/assets/images/projects/babi/14.jpg",
+        "width": 1280,
+        "height": 687,
+        "srcSet": "/assets/images/optimized/images/projects/babi/14-480.webp 480w, /assets/images/optimized/images/projects/babi/14-1200.webp 1200w, /assets/images/optimized/images/projects/babi/14-1280.webp 1280w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "场景三 · 商品计量",
+        "en": "Scenario 3 · Metering"
+      },
+      "zh": "查看商品推量是否成功。卡点：数据无法下钻、缺同比环比、数据过多无法直观展示。<em>解决：新增数据下钻，优化极端数据图表。</em>",
+      "en": "Checking whether promotion succeeded. Bottleneck: no drill-down, no YoY/QoQ, too much data to read. <em>Fix: add drill-down and optimize extreme-data charts.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/15.jpg",
+        "width": 1400,
+        "height": 750,
+        "srcSet": "/assets/images/optimized/images/projects/babi/15-480.webp 480w, /assets/images/optimized/images/projects/babi/15-1200.webp 1200w, /assets/images/optimized/images/projects/babi/15-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "商品收入 / 成本",
+        "en": "Revenue / Cost"
+      },
+      "zh": "查看数据是否符合预期、是否有未摊销成本。卡点：聚合项不足、分析维度少。<em>解决：新增选择器与表头筛选，减少跳转。</em>",
+      "en": "Checking data against expectations and unamortized costs. Bottleneck: weak aggregation, few dimensions. <em>Fix: add a selector and header filters to cut navigation.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/16.jpg",
+        "width": 1400,
+        "height": 751,
+        "srcSet": "/assets/images/optimized/images/projects/babi/16-480.webp 480w, /assets/images/optimized/images/projects/babi/16-1200.webp 1200w, /assets/images/optimized/images/projects/babi/16-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "服务树成本",
+        "en": "Service Tree"
+      },
+      "zh": "另一视角查看成本。卡点：看不到资源/人力比例需手算、聚合项时隐时现、缺表头筛选。<em>解决：新增比例数据、展开原因、补筛选项。</em>",
+      "en": "Cost from another angle. Bottleneck: resource/labor ratio must be calculated by hand, aggregation flickers, no header filters. <em>Fix: add ratio data, expand reasons, add filters.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/17.jpg",
+        "width": 1400,
+        "height": 752,
+        "srcSet": "/assets/images/optimized/images/projects/babi/17-480.webp 480w, /assets/images/optimized/images/projects/babi/17-1200.webp 1200w, /assets/images/optimized/images/projects/babi/17-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "section": {
+        "zh": "二 · 易用性体验问题（9 项）",
+        "en": "Part 2 · Usability Issues (9)"
+      },
+      "sectionEn": "Experience Issues",
+      "step": {
+        "zh": "体验问题 ① · 布局",
+        "en": "Issue ① · Layout"
+      },
+      "zh": "人力计费-商品关联配置中，二次确认位置过于隐蔽，用户以为成功其实没成功。<em>解决：二次确认改为弹窗。</em>",
+      "en": "In billing config, the secondary confirmation is too hidden — users think it succeeded when it didn't. <em>Fix: turn it into a pop-up.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/18.jpg",
+        "width": 1400,
+        "height": 854,
+        "srcSet": "/assets/images/optimized/images/projects/babi/18-480.webp 480w, /assets/images/optimized/images/projects/babi/18-1200.webp 1200w, /assets/images/optimized/images/projects/babi/18-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ② · 交互",
+        "en": "Issue ② · Interaction"
+      },
+      "zh": "产品中抽屉一般从右侧出现，这里却变成左侧，不符合用户心理预期、且不统一。<em>解决：统一抽屉使用规范。</em>",
+      "en": "Drawers usually open from the right, but here they're on the left — inconsistent and unexpected. <em>Fix: standardize drawer behavior.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/19.jpg",
+        "width": 1400,
+        "height": 840,
+        "srcSet": "/assets/images/optimized/images/projects/babi/19-480.webp 480w, /assets/images/optimized/images/projects/babi/19-1200.webp 1200w, /assets/images/optimized/images/projects/babi/19-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ③ · 引导",
+        "en": "Issue ③ · Guidance"
+      },
+      "zh": "没有新手引导，首次使用不知道该用聚合项去操作。<em>解决：添加新手引导，给予常用操作路径提示。</em>",
+      "en": "No onboarding — first-timers don't know to use aggregation. <em>Fix: add onboarding with hints on common paths.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/20.jpg",
+        "width": 1400,
+        "height": 840,
+        "srcSet": "/assets/images/optimized/images/projects/babi/20-480.webp 480w, /assets/images/optimized/images/projects/babi/20-1200.webp 1200w, /assets/images/optimized/images/projects/babi/20-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ④ · 交互",
+        "en": "Issue ④ · Interaction"
+      },
+      "zh": "聚合项是高频操作，但随数据量不同，展示形式与内容也不同，让很多用户产生疑问。<em>解决：将聚合项规则直观展示。</em>",
+      "en": "Aggregation is high-frequency, but its display changes with data volume, confusing users. <em>Fix: present the aggregation rules clearly.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/21.jpg",
+        "width": 1400,
+        "height": 757,
+        "srcSet": "/assets/images/optimized/images/projects/babi/21-480.webp 480w, /assets/images/optimized/images/projects/babi/21-1200.webp 1200w, /assets/images/optimized/images/projects/babi/21-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ⑤ · 交互",
+        "en": "Issue ⑤ · Interaction"
+      },
+      "zh": "报警列表藏在\"基础管理\"里，菜单层级又多又深，用户找不到报警中心。<em>解决：首页重构即可解决。</em>",
+      "en": "The alarm list is buried in \"Basic Management\" with deep menus — users can't find it. <em>Fix: resolved by the homepage rebuild.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/22.jpg",
+        "width": 1400,
+        "height": 755,
+        "srcSet": "/assets/images/optimized/images/projects/babi/22-480.webp 480w, /assets/images/optimized/images/projects/babi/22-1200.webp 1200w, /assets/images/optimized/images/projects/babi/22-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ⑥ · 交互",
+        "en": "Issue ⑥ · Interaction"
+      },
+      "zh": "导出是高频功能，但点击导出后并不导出、只给一个提示，导致用户导出失败。<em>解决：修改文案，加入导出列表或重构导出逻辑。</em>",
+      "en": "Export is high-frequency, but clicking it only shows a notice instead of exporting — causing failures. <em>Fix: revise copy, add to an export list, or rebuild the logic.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/23.jpg",
+        "width": 1400,
+        "height": 756,
+        "srcSet": "/assets/images/optimized/images/projects/babi/23-480.webp 480w, /assets/images/optimized/images/projects/babi/23-1200.webp 1200w, /assets/images/optimized/images/projects/babi/23-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ⑦ · 可视化",
+        "en": "Issue ⑦ · Visualization"
+      },
+      "zh": "预算模块表格数据可读性差，无法直观看出趋势与对比。<em>解决：新增表头筛选项 + 数据可视化图表。</em>",
+      "en": "The budget module's tables are hard to read — trends and comparisons aren't visible. <em>Fix: add header filters and data-visualization charts.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/24.jpg",
+        "width": 1400,
+        "height": 840,
+        "srcSet": "/assets/images/optimized/images/projects/babi/24-480.webp 480w, /assets/images/optimized/images/projects/babi/24-1200.webp 1200w, /assets/images/optimized/images/projects/babi/24-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ⑧ · 体验",
+        "en": "Issue ⑧ · Experience"
+      },
+      "zh": "成本监控中报警时间很模糊，用户分不清是报警时间还是账单时间。<em>解决：两个时间都具体列出来。</em>",
+      "en": "In cost monitoring, alarm time is ambiguous — users can't tell it from billing time. <em>Fix: show both times explicitly.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/25.jpg",
+        "width": 1400,
+        "height": 846,
+        "srcSet": "/assets/images/optimized/images/projects/babi/25-480.webp 480w, /assets/images/optimized/images/projects/babi/25-1200.webp 1200w, /assets/images/optimized/images/projects/babi/25-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "体验问题 ⑨ · 体验",
+        "en": "Issue ⑨ · Experience"
+      },
+      "zh": "成本明细缺表头筛选项，每次想筛选都得先导出，拉长整个流程。<em>解决：添加表头筛选项，减少无效流程。</em>",
+      "en": "Cost details lack header filters, so any filtering means exporting first — prolonging the flow. <em>Fix: add header filters to cut wasted steps.</em>",
+      "image": {
+        "src": "/assets/images/projects/babi/26.jpg",
+        "width": 1400,
+        "height": 839,
+        "srcSet": "/assets/images/optimized/images/projects/babi/26-480.webp 480w, /assets/images/optimized/images/projects/babi/26-1200.webp 1200w, /assets/images/optimized/images/projects/babi/26-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "section": {
+        "zh": "三 · 首页体验升级",
+        "en": "Part 3 · Homepage Upgrade"
+      },
+      "sectionEn": "Homepage Experience Upgrade",
+      "step": {
+        "zh": "问题 · 导航混乱",
+        "en": "Problem · Navigation"
+      },
+      "zh": "BABI 共有 <strong>8 个一级菜单、52 个二级菜单、27 个三级菜单</strong>，功能繁杂、规划不清。新用户首登落在商品管理页，面对海量菜单无处下手，老用户也常找不到常用功能（如成本监控）。",
+      "en": "BABI has <strong>8 top-level, 52 second-level and 27 third-level menus</strong> — complex and poorly planned. New users land on product management and drown in menus; even veterans struggle to find common features (e.g. cost monitoring).",
+      "image": {
+        "src": "/assets/images/projects/babi/27.jpg",
+        "width": 1400,
+        "height": 757,
+        "srcSet": "/assets/images/optimized/images/projects/babi/27-480.webp 480w, /assets/images/optimized/images/projects/babi/27-1200.webp 1200w, /assets/images/optimized/images/projects/babi/27-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "设计目标",
+        "en": "Design Goals"
+      },
+      "zh": "基于\"分角色自定义首页\"重构：<strong>功能</strong>上满足各角色快速获取信息与处理任务；<strong>交互</strong>上提升效率、统一方案、降低学习成本；<strong>视觉</strong>上清晰层级、轻松而更具生命力。",
+      "en": "Rebuild around a role-based custom homepage: <strong>function</strong> — fast info & task handling per role; <strong>interaction</strong> — higher efficiency, unified patterns, lower learning cost; <strong>visual</strong> — clear hierarchy, light and full of vitality.",
+      "image": {
+        "src": "/assets/images/projects/babi/28.jpg",
+        "width": 1400,
+        "height": 787,
+        "srcSet": "/assets/images/optimized/images/projects/babi/28-480.webp 480w, /assets/images/optimized/images/projects/babi/28-1200.webp 1200w, /assets/images/optimized/images/projects/babi/28-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "设计理念 · 生命共同体",
+        "en": "Concept · Living Community"
+      },
+      "zh": "BABI 的使命不是从商品盈利，而是把企业打造成一个有机、健康、持续的\"生命共同体\"。于是提出\"有生命力的\"设计内核——用阳光、绿叶、花卉具象化抽象的商业名词：<strong>阳光 = 商品收入，绿叶 = 商品成本，花卉 = 利润</strong>，把冰冷的经营数据翻译成一套有温度、有生命力的视觉语言。",
+      "en": "BABI's mission isn't profit from goods but building the company into an organic, healthy, living community. Hence a design core of \"vitality\" — symbolizing business terms with sunlight, leaves and flowers: <strong>sunlight = revenue, leaves = cost, flowers = profit</strong>, translating cold data into a warm, living visual language.",
+      "image": {
+        "src": "/assets/images/projects/babi/29.jpg",
+        "width": 1224,
+        "height": 1584,
+        "srcSet": "/assets/images/optimized/images/projects/babi/29-480.webp 480w, /assets/images/optimized/images/projects/babi/29-1200.webp 1200w, /assets/images/optimized/images/projects/babi/29-1224.webp 1224w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "功能分区",
+        "en": "Layout"
+      },
+      "zh": "首页划分为六大区域：顶部导航、左侧导航、筛选区、核心数据区、待办任务区、公告区，并采用最符合用户习惯的 <strong>F 型动线</strong>，信息由上至下与使用逻辑一致。",
+      "en": "The homepage splits into six areas — top nav, left nav, filters, core data, to-dos, announcements — using a habit-friendly <strong>F-shaped flow</strong>, top-to-bottom matching how users work.",
+      "image": {
+        "src": "/assets/images/projects/babi/30.jpg",
+        "width": 1400,
+        "height": 775,
+        "srcSet": "/assets/images/optimized/images/projects/babi/30-480.webp 480w, /assets/images/optimized/images/projects/babi/30-1200.webp 1200w, /assets/images/optimized/images/projects/babi/30-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "数据与导航",
+        "en": "Data & Nav"
+      },
+      "zh": "核心数据可多维度切换、并支持数据卡片一键分享至飞书；导航则以\"<strong>千人千面</strong>\"为基准，按角色重组——不同角色看到不同导航，所看即所得。",
+      "en": "Core data switches across dimensions and shares to Feishu as a card in one click; navigation is reorganized by role on a \"<strong>personalized for each user</strong>\" basis — different roles see different menus, what you see is what you get.",
+      "image": {
+        "src": "/assets/images/projects/babi/31.jpg",
+        "width": 1400,
+        "height": 775,
+        "srcSet": "/assets/images/optimized/images/projects/babi/31-480.webp 480w, /assets/images/optimized/images/projects/babi/31-1200.webp 1200w, /assets/images/optimized/images/projects/babi/31-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "空间优化",
+        "en": "Space"
+      },
+      "zh": "调研发现多数用户并不频繁切菜单，于是左侧菜单默认收起。核心数据区占比从旧版 <strong>85.28%</strong> 提升到 <strong>95.83%</strong>，信息密度与有效性显著提升。",
+      "en": "Research showed most users rarely switch menus, so the left menu collapses by default. The core-data area grows from <strong>85.28%</strong> to <strong>95.83%</strong> of the screen — markedly denser, more effective.",
+      "image": {
+        "src": "/assets/images/projects/babi/32.jpg",
+        "width": 943,
+        "height": 1163,
+        "srcSet": "/assets/images/optimized/images/projects/babi/32-480.webp 480w, /assets/images/optimized/images/projects/babi/32-943.webp 943w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "section": {
+        "zh": "四 · 易用性升级（一）：新用户引导",
+        "en": "Part 4 · Usability (1): Onboarding"
+      },
+      "sectionEn": "Usability Experience Upgrade 1",
+      "step": {
+        "zh": "问题分析",
+        "en": "Problem"
+      },
+      "zh": "新用户进入 BABI 直接落在商品管理页，之后再无任何提示，切换页面显示无权限——没人帮忙就\"<strong>进入即结束</strong>\"。本期目标：<em>提升用户自助率</em>。",
+      "en": "New users land on product management with no further prompts; switching pages shows \"no permission\" — without help it's \"<strong>enter and you're done</strong>.\" Goal this round: <em>raise the self-service rate</em>.",
+      "image": {
+        "src": "/assets/images/projects/babi/33.jpg",
+        "width": 1400,
+        "height": 789,
+        "srcSet": "/assets/images/optimized/images/projects/babi/33-480.webp 480w, /assets/images/optimized/images/projects/babi/33-1200.webp 1200w, /assets/images/optimized/images/projects/babi/33-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "思路 · 角色预处理",
+        "en": "Approach"
+      },
+      "zh": "BABI 有几十种角色、近百个菜单。不仅要对用户分类打标签，还要对繁杂功能做预处理——这样用户进入后只需按需选择角色，看到的就是自己实际需要的功能与页面。",
+      "en": "BABI has dozens of roles and nearly a hundred menus. Beyond labeling users, we pre-process the tangle of features — so users just pick a role on entry and see only what they actually need.",
+      "image": {
+        "src": "/assets/images/projects/babi/34.jpg",
+        "width": 971,
+        "height": 600,
+        "srcSet": "/assets/images/optimized/images/projects/babi/34-480.webp 480w, /assets/images/optimized/images/projects/babi/34-971.webp 971w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "设计方案 · 功能分区",
+        "en": "Solution · Layout"
+      },
+      "zh": "首登页分为两栏：<strong>左侧为角色分类选择区，右侧为角色详情展示区</strong>，随所选角色给出更详细丰富的描述。",
+      "en": "The first-login page splits in two: <strong>role selection on the left, role details on the right</strong>, with richer descriptions per chosen role.",
+      "image": {
+        "src": "/assets/images/projects/babi/35.jpg",
+        "width": 1096,
+        "height": 355,
+        "srcSet": "/assets/images/optimized/images/projects/babi/35-480.webp 480w, /assets/images/optimized/images/projects/babi/35-1096.webp 1096w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "设计方案 · 动态引导",
+        "en": "Solution · Guidance"
+      },
+      "zh": "以<strong>动态视频</strong>作为角色详情区的核心来传达信息、引导用户；视频下方再放操作指南——该角色应申请哪些权限、各页面有哪些权限、如何申请。",
+      "en": "A <strong>dynamic video</strong> anchors the role-detail area to convey info and guide users; below it, an action guide — which permissions to request for the role, what each page offers, and how to apply.",
+      "image": {
+        "src": "/assets/images/projects/babi/36.jpg",
+        "width": 1400,
+        "height": 871,
+        "srcSet": "/assets/images/optimized/images/projects/babi/36-480.webp 480w, /assets/images/optimized/images/projects/babi/36-1200.webp 1200w, /assets/images/optimized/images/projects/babi/36-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "最终设计稿",
+        "en": "Final Design"
+      },
+      "zh": "同时从用户视角重写角色文案（如\"商品负责人\"到底负责什么、工作范围、需申请哪些页面）。新用户首次登录即能清晰理解自己的角色与使用路径。",
+      "en": "Role copy was rewritten from the user's perspective (what a \"product owner\" actually does, their scope, which pages to request). New users grasp their role and path right at first login.",
+      "image": {
+        "src": "/assets/images/projects/babi/37.jpg",
+        "width": 1400,
+        "height": 784,
+        "srcSet": "/assets/images/optimized/images/projects/babi/37-480.webp 480w, /assets/images/optimized/images/projects/babi/37-1200.webp 1200w, /assets/images/optimized/images/projects/babi/37-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "section": {
+        "zh": "五 · 易用性升级（二）：核心流程引导",
+        "en": "Part 5 · Usability (2): Flow Guidance"
+      },
+      "sectionEn": "Usability Experience Upgrade 2",
+      "step": {
+        "zh": "流程梳理",
+        "en": "Process"
+      },
+      "zh": "权限开通后用户要进入下一步。以用户最多的<strong>商品负责人</strong>为例——最高频且不可避免的是商品的新增与变更，于是按使用场景梳理出完整的商品变更流程。",
+      "en": "After permissions, users need a next step. Taking the most common role — <strong>product owner</strong> — the unavoidable high-frequency action is adding/changing products, so the full modification flow was mapped by scenario.",
+      "image": {
+        "src": "/assets/images/projects/babi/38.jpg",
+        "width": 1400,
+        "height": 1248,
+        "srcSet": "/assets/images/optimized/images/projects/babi/38-480.webp 480w, /assets/images/optimized/images/projects/babi/38-1200.webp 1200w, /assets/images/optimized/images/projects/babi/38-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "问题 · 长征式流程",
+        "en": "Problem · Long Journey"
+      },
+      "zh": "商品创建流程极其复杂，线上线下交织，一个商品完整创建常需<strong>两周甚至更久</strong>。漫长流程让用户面临三大痛点：<em>遗忘</em>（走到哪了）、<em>困惑</em>（下一步是什么）、<em>释意</em>（专业名词看不懂）。",
+      "en": "Product creation is extremely complex, online and offline intertwined, often taking <strong>two weeks or more</strong>. This long march brings three pains: <em>forgetting</em> (where am I), <em>confusion</em> (what's next), <em>ambiguity</em> (what do these terms mean).",
+      "image": {
+        "src": "/assets/images/projects/babi/39.jpg",
+        "width": 1400,
+        "height": 2257,
+        "srcSet": "/assets/images/optimized/images/projects/babi/39-480.webp 480w, /assets/images/optimized/images/projects/babi/39-1200.webp 1200w, /assets/images/optimized/images/projects/babi/39-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "设计方案 · 信息提示区",
+        "en": "Solution · Prompt Area"
+      },
+      "zh": "设计核心是\"清晰明确的流程指引\"：在首页顶部新增<strong>信息提示区</strong>，左侧是不同角色的关键目标，右侧是该目标的主要任务与流程；并通过文案明确告知\"进度随时保存、可随时回来继续\"，减少焦虑。",
+      "en": "The core direction is clear process guidance: a new <strong>information prompt area</strong> atop the homepage — key objectives per role on the left, their main tasks and flow on the right — with copy assuring \"progress is saved, resume anytime\" to ease anxiety.",
+      "image": {
+        "src": "/assets/images/projects/babi/40.jpg",
+        "width": 1400,
+        "height": 1146,
+        "srcSet": "/assets/images/optimized/images/projects/babi/40-480.webp 480w, /assets/images/optimized/images/projects/babi/40-1200.webp 1200w, /assets/images/optimized/images/projects/babi/40-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "主节点 / 子节点",
+        "en": "Main / Sub Nodes"
+      },
+      "zh": "创建流程存在\"主流程 - 子流程\"的场景，因此每个子节点也直接展示给用户，让用户随时知道自己处在整个流程的哪一步。",
+      "en": "The flow has main-process / sub-process scenarios, so each sub-node is shown directly — users always know exactly where they are.",
+      "image": {
+        "src": "/assets/images/projects/babi/41.jpg",
+        "width": 1310,
+        "height": 340,
+        "srcSet": "/assets/images/optimized/images/projects/babi/41-480.webp 480w, /assets/images/optimized/images/projects/babi/41-1200.webp 1200w, /assets/images/optimized/images/projects/babi/41-1310.webp 1310w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "收起状态",
+        "en": "Collapsed"
+      },
+      "zh": "点击关闭后提示区收起，仅展示主节点进度——在\"强引导\"与\"界面简洁\"之间取得平衡，老用户也不会被反复打扰。",
+      "en": "Clicking close collapses the area to show only main-node progress — balancing strong guidance with a clean interface, so veterans aren't repeatedly interrupted.",
+      "image": {
+        "src": "/assets/images/projects/babi/42.jpg",
+        "width": 1400,
+        "height": 153,
+        "srcSet": "/assets/images/optimized/images/projects/babi/42-480.webp 480w, /assets/images/optimized/images/projects/babi/42-1200.webp 1200w, /assets/images/optimized/images/projects/babi/42-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    }
+  ]
+}

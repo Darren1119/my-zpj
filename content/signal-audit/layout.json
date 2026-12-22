@@ -1,0 +1,7 @@
+{
+  "zh": {
+    "blocks": {
+      "media-01": "<figure class=\"detail-example\"><div class=\"detail-example-head\">系统显示：<b>覆盖提示看起来正常</b>。复查以后，实际还有三类安静发生的问题。</div><div class=\"detail-example-grid three\"><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Entity</div><div class=\"detail-example-line\">订单详情复用了商家字段</div><div class=\"detail-example-note\">匹配逻辑只看“附近唯一实体”，没有确认对象是否一致。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Language</div><div class=\"detail-example-line\">Merchant Name · 联系人</div><div class=\"detail-example-note\">结构检查都通过，但界面已经出现中英混排。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Plan</div><div class=\"detail-example-line\">PRD 明确列出的页被漏掉</div><div class=\"detail-example-note\">下游把错误计划做得很合规，覆盖提示仍然好看。</div></div></div></figure>"
+    }
+  }
+}

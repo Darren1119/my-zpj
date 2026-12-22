@@ -1,0 +1,3 @@
+The Multimedia Middle Platform was built on Arco, but the nature of B2B products plus heavy repetition across pages/functions left the foundational components fragmented and hard to reuse. Meanwhile the team faced a huge, varied demand load — modularization was needed to lift reuse rate and overall R&D efficiency.
+
+**Role: Owner | Team: 6 designers.** Three problems before the library: **inefficiency** (repetitive work, wasted manpower), **low quality** (tight timelines, inconsistent fidelity), and **inconsistency** (products related but not visually/interactively so). The goal was simple: *high quality, high efficiency, overall consistency*. The full build process follows.

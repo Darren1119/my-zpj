@@ -1,0 +1,131 @@
+{
+  "hero": {
+    "src": "/assets/images/optimized/images/projects/material-card-1200.webp",
+    "width": 1400,
+    "height": 1031,
+    "srcSet": "/assets/images/optimized/images/projects/material-card-480.webp 480w, /assets/images/optimized/images/projects/material-card-1200.webp 1200w, /assets/images/optimized/images/projects/material-card-1400.webp 1400w",
+    "sizes": "(max-width:760px) 94vw, 960px"
+  },
+  "flow": [
+    {
+      "step": {
+        "zh": "背景与产出",
+        "en": "Background"
+      },
+      "zh": "作为 Owner 协调 6 人设计团队，把控整体进度、为多个问题排优先级，建立物料库的<strong>组件 / 区块 / 页面</strong>三大模块，并把控设计侧产出的稳定性。",
+      "en": "As Owner I coordinated a 6-person team, controlled progress and priorities, and established the three modules — <strong>components / blocks / pages</strong> — while keeping design output stable.",
+      "image": {
+        "src": "/assets/images/projects/material/01.jpg",
+        "width": 1400,
+        "height": 644,
+        "srcSet": "/assets/images/optimized/images/projects/material/01-480.webp 480w, /assets/images/optimized/images/projects/material/01-1200.webp 1200w, /assets/images/optimized/images/projects/material/01-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "第一步 · 物料判定",
+        "en": "Step 1 · Determine"
+      },
+      "zh": "判断哪些模块值得沉淀：依据<strong>业务属性</strong>（如多媒体中台特有的视频卡片）与<strong>高复用性</strong>（在多个平台反复出现）。",
+      "en": "Decide what's worth abstracting, by <strong>business attribute</strong> (e.g. the platform-specific video card) and <strong>high reusability</strong> (recurring across platforms).",
+      "image": {
+        "src": "/assets/images/projects/material/02.jpg",
+        "width": 1400,
+        "height": 647,
+        "srcSet": "/assets/images/optimized/images/projects/material/02-480.webp 480w, /assets/images/optimized/images/projects/material/02-1200.webp 1200w, /assets/images/optimized/images/projects/material/02-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "第二步 · 资产整合",
+        "en": "Step 2 · Integrate"
+      },
+      "zh": "先把高频可复用的大模块多维度拆分，再由各产品线把匹配的页面统一上传。我们把整个平台从十个维度进行了拆分。",
+      "en": "Break high-frequency reusable modules into dimensions, then have each product line upload matching pages. The whole platform was split across ten dimensions.",
+      "image": {
+        "src": "/assets/images/projects/material/03.jpg",
+        "width": 1400,
+        "height": 727,
+        "srcSet": "/assets/images/optimized/images/projects/material/03-480.webp 480w, /assets/images/optimized/images/projects/material/03-1200.webp 1200w, /assets/images/optimized/images/projects/material/03-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "十维度拆分",
+        "en": "Ten Dimensions"
+      },
+      "zh": "配置页、订单页、列表页、开通流程、详情页、概览页、创建页、用量统计、结果页、其他页面——覆盖中台的全部页面类型。",
+      "en": "Config, order, list, opening flow, detail, overview, create, usage stats, result, and others — covering every page type on the platform.",
+      "image": {
+        "src": "/assets/images/projects/material/04.jpg",
+        "width": 1400,
+        "height": 423,
+        "srcSet": "/assets/images/optimized/images/projects/material/04-480.webp 480w, /assets/images/optimized/images/projects/material/04-1200.webp 1200w, /assets/images/optimized/images/projects/material/04-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "第三步 · 定义物料",
+        "en": "Step 3 · Define"
+      },
+      "zh": "每个物料都包含两部分：<strong>定性说明</strong>（对使用者描述具体用途与注意事项）+ <strong>具体样式</strong>（视觉、交互与多状态展示）。",
+      "en": "Each material has two parts: <strong>qualitative description</strong> (usage and caveats for whoever uses it) + <strong>concrete style</strong> (visuals, interaction, multi-state display).",
+      "image": {
+        "src": "/assets/images/projects/material/05.jpg",
+        "width": 1400,
+        "height": 708,
+        "srcSet": "/assets/images/optimized/images/projects/material/05-480.webp 480w, /assets/images/optimized/images/projects/material/05-1200.webp 1200w, /assets/images/optimized/images/projects/material/05-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "达成共识",
+        "en": "Consensus"
+      },
+      "zh": "落地的关键是共识：<strong>对外</strong>先与研发达成共识、明确目标与结果，双向奔赴；<strong>对内</strong>挖掘团队痛点、解决共性问题，提升积极性。",
+      "en": "Buy-in is key: <strong>externally</strong>, align with R&D on goals and outcomes; <strong>internally</strong>, surface team pain points and solve shared problems to raise motivation.",
+      "image": {
+        "src": "/assets/images/projects/material/06.jpg",
+        "width": 964,
+        "height": 715,
+        "srcSet": "/assets/images/optimized/images/projects/material/06-480.webp 480w, /assets/images/optimized/images/projects/material/06-964.webp 964w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "建立机制",
+        "en": "Mechanism"
+      },
+      "zh": "资产收拢，便于高效查找；完善文档，让设计与研发有明确共识；固定节点同步、信息对齐，稳步推进。",
+      "en": "Consolidate assets for fast retrieval; refine docs for shared consensus; sync at fixed milestones and advance steadily.",
+      "image": {
+        "src": "/assets/images/projects/material/07.jpg",
+        "width": 1400,
+        "height": 969,
+        "srcSet": "/assets/images/optimized/images/projects/material/07-480.webp 480w, /assets/images/optimized/images/projects/material/07-1200.webp 1200w, /assets/images/optimized/images/projects/material/07-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    },
+    {
+      "step": {
+        "zh": "结果",
+        "en": "Result"
+      },
+      "zh": "通用页面 <strong>80% 覆盖率</strong>，共建设 <strong>39 组件、11 区块、8 页面</strong>，模块数达物料团队第一。表格、条件新增等常用件不再重复设计，显著提升产研效率。",
+      "en": "<strong>80% coverage</strong> of common pages — <strong>39 components, 11 blocks, 8 pages</strong>, first in the team by module count. Common pieces like tables are no longer redesigned, markedly improving efficiency.",
+      "image": {
+        "src": "/assets/images/projects/material/08.jpg",
+        "width": 1400,
+        "height": 1030,
+        "srcSet": "/assets/images/optimized/images/projects/material/08-480.webp 480w, /assets/images/optimized/images/projects/material/08-1200.webp 1200w, /assets/images/optimized/images/projects/material/08-1400.webp 1400w",
+        "sizes": "(max-width:760px) 94vw, 960px"
+      }
+    }
+  ]
+}

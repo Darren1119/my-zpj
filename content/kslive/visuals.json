@@ -1,0 +1,74 @@
+{
+  "hero": {
+    "src": "/assets/images/projects/videocloud/06.jpg",
+    "width": 1400,
+    "height": 787,
+    "srcSet": "/assets/images/optimized/images/projects/videocloud/06-480.webp 480w, /assets/images/optimized/images/projects/videocloud/06-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/06-1400.webp 1400w",
+    "sizes": "(max-width:760px) 94vw, 960px"
+  },
+  "gallery": [
+    {
+      "src": "/assets/images/projects/videocloud/01.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/01-480.webp 480w, /assets/images/optimized/images/projects/videocloud/01-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/01-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/02.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/02-480.webp 480w, /assets/images/optimized/images/projects/videocloud/02-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/02-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/03.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/03-480.webp 480w, /assets/images/optimized/images/projects/videocloud/03-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/03-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/04.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/04-480.webp 480w, /assets/images/optimized/images/projects/videocloud/04-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/04-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/05.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/05-480.webp 480w, /assets/images/optimized/images/projects/videocloud/05-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/05-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/06.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/06-480.webp 480w, /assets/images/optimized/images/projects/videocloud/06-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/06-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/07.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/07-480.webp 480w, /assets/images/optimized/images/projects/videocloud/07-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/07-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/08.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/08-480.webp 480w, /assets/images/optimized/images/projects/videocloud/08-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/08-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    },
+    {
+      "src": "/assets/images/projects/videocloud/09.jpg",
+      "width": 1400,
+      "height": 787,
+      "srcSet": "/assets/images/optimized/images/projects/videocloud/09-480.webp 480w, /assets/images/optimized/images/projects/videocloud/09-1200.webp 1200w, /assets/images/optimized/images/projects/videocloud/09-1400.webp 1400w",
+      "sizes": "(max-width:760px) 94vw, 960px"
+    }
+  ]
+}

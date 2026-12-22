@@ -1,0 +1,48 @@
+{
+  "zh": {
+    "intro": "lead",
+    "chapters": {
+      "mx-01": {
+        "toc": "拆成三层",
+        "number": "01"
+      },
+      "mx-02": {
+        "toc": "虚荣指标陷阱",
+        "number": "02"
+      },
+      "mx-03": {
+        "toc": "A/B 真实结论",
+        "number": "03"
+      },
+      "mx-04": {
+        "toc": "量不到的那层",
+        "number": "04"
+      }
+    },
+    "blocks": {
+      "media-01": "<figure class=\"detail-summary\"><div class=\"detail-summary-head\"><b>三层度量：每层管不同的问题</b><span class=\"detail-summary-tag\">FRAMEWORK</span></div><div class=\"detail-summary-body\"><div class=\"summary-grid three\"><div class=\"summary-card\"><div class=\"summary-label\">L1</div><div class=\"summary-title\">系统健康</div><div class=\"summary-text\">产物合法吗（每页过不过不变量），乱说的地方有没有被门拦下（拦截率）。指标正常只代表没崩，不代表有用。</div></div><div class=\"summary-card\"><div class=\"summary-label\">L2</div><div class=\"summary-title\">产物有用</div><div class=\"summary-text\">忠实度（有没有漏掉点名的页、有没有凭空编页）、缺口闭合率、语言一致性、内容厚度。</div></div><div class=\"summary-card\"><div class=\"summary-label\">L3</div><div class=\"summary-title\">真用户价值</div><div class=\"summary-text\">任务成功率、人工接管率、省下的时间、留存。这层我现在量不到，必须诚实标注。</div></div></div><div class=\"summary-caption\">分层的原因：上面两层看起来不错时，第三层仍然可能没有真实用户价值。</div></div></figure>",
+      "media-02": "<figure class=\"detail-example\"><div class=\"detail-example-head\">同一批 10 场景语料 · <b>确定性 planner vs LLM 完整版</b>（挑关键的几个数）</div><div class=\"detail-example-grid three\"><div class=\"detail-example-cell\"><div class=\"detail-example-label\">produced_rate</div><div class=\"detail-example-line\">0.4 → 1.0</div><div class=\"detail-example-note\">口语 PRD 只有大模型读得懂，这是它最大的价值。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">hallucination</div><div class=\"detail-example-line\">0 → 0.6</div><div class=\"detail-example-note\">大模型对模糊需求会瞎编页：一条「做个后台能管理一些数据」，它编出 4 个我没要的页。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">lang / 延迟</div><div class=\"detail-example-line\">1.0 → 0.76 · 1ms → 2.6s</div><div class=\"detail-example-note\">7 处中文漏译被不变量逮住；多页大模型规划的时间成本也要一起算。</div></div></div></figure>"
+    }
+  },
+  "en": {
+    "intro": "lead",
+    "chapters": {
+      "mx-en-01": {
+        "toc": "Three Layers",
+        "number": "01"
+      },
+      "mx-en-02": {
+        "toc": "The Vanity Trap",
+        "number": "02"
+      },
+      "mx-en-03": {
+        "toc": "Real A/B Numbers",
+        "number": "03"
+      },
+      "mx-en-04": {
+        "toc": "The Missing Layer",
+        "number": "04"
+      }
+    }
+  }
+}

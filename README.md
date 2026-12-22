@@ -1,44 +1,115 @@
-# Xie Songlun Portfolio
+# 谢松伦作品集 · Next.js 主工程
 
-这是谢松伦的个人作品集网站。当前项目是静态网站，代码托管在 GitHub，正式投递使用 Vercel 域名。
+[xsl-design.com](https://xsl-design.com/) 的源码由 [Darren1119/my-zpj](https://github.com/Darren1119/my-zpj) 的 `main` 分支维护。Next.js App Router 将作品、文章和专题导出为静态页面。旧版源码可在 [迁移前的提交](https://github.com/Darren1119/my-zpj/tree/143b49701fdca451ef2b840e15c9c98d9701f853) 查看。
 
-## 文件说明
+**日常更新**　编辑器将草稿保存在本机。「应用到本机」会更新源码和本机预览。提交到 GitHub 后可在 [Actions](https://github.com/Darren1119/my-zpj/actions/workflows/portfolio-quality.yml) 查看自动验收结果。当前配置下推送代码不会发布网站。正式发布另行操作，详见 [发布与回滚](发布与回滚.md)。
 
-- `index.html`：网站主体内容、样式和交互
-- `assets/`：图片、音频、视频等素材
-- `personal-info.pdf`：简历 PDF
-- `CLAUDE.md`：给 Claude Code / 其他 AI 编码工具的项目交接说明
+## 从 GitHub 开始
 
-## 当前线上地址
+使用 Node.js 24 和 npm。首次检出后在终端依次运行以下命令。
 
-- Vercel 正式地址：`https://xiesonglun-portfolio.vercel.app`
-- GitHub 仓库：`https://github.com/Darren1119/my-zpj`
-- GitHub 远端：`git@github.com:Darren1119/my-zpj.git`
-- 生产分支：`main`
-
-## 更新网站的简单流程
-
-1. 修改本地文件。
-2. 本地预览，确认内容和图片正常。
-3. 提交并推送到 GitHub。
-4. 用 Vercel CLI 发布到正式地址。
-
-常用命令：
-
-```bash
-cd "/Users/xiesonglun/Documents/New project 5"
-git status --short
-git add index.html assets personal-info.pdf README.md CLAUDE.md
-git commit -m "Update portfolio"
-git push origin main
-npx vercel --prod --yes
+```sh
+git clone https://github.com/Darren1119/my-zpj.git
+cd my-zpj
+npm ci --ignore-scripts --no-audit
+npm run check
+npm run build
+npm run preview
 ```
 
-本地预览：
+打开终端显示的本机地址。按 Control + C 关闭预览。运行 `npm run studio` 可编辑内容。下方的双击入口适用于 macOS。
 
-```bash
-cd "/Users/xiesonglun/Documents/New project 5"
-python3 -m http.server 4174
+| 想做什么 | 从哪里开始 |
+| --- | --- |
+| 看网站 | 双击 [启动预览.command](启动预览.command)，打开 [本机作品集](http://127.0.0.1:48736/) |
+| 写文章、补作品、换图 | 双击 [打开内容编辑器.command](打开内容编辑器.command)，打开 [内容编辑器](http://127.0.0.1:48737/) |
+| 手机上实际操作 | 双击 [手机验收.command](手机验收.command)，按下方步骤扫码。 |
+
+请保留整个目录。预览和编辑器只监听这台电脑的回环地址，局域网里的手机无法直接访问。关闭启动它们的终端或按 Control + C 可以停止服务。在其他电脑上需要 Node.js 24，图片转换插件与电脑平台有关，换系统后请重新安装依赖。
+
+## 有手机时怎么验收
+
+1. 手机和电脑连同一个可信 Wi-Fi，保持电脑唤醒。双击「手机验收」。控制页只在电脑上打开，默认未开放手机连接。首次使用可能需要安装二维码依赖。
+2. 检查页面显示的版本号。优先使用与当前源码和测试记录完全匹配的静态包。如果验收包缺失或已过时，工具会重新构建一份临时预览，并标明「未做发布验收」。
+3. 选择局域网地址，点「开启 30 分钟验收」。用手机相机扫码，在 Safari 或 Chrome 中点「连接并开始验收」。一个二维码只绑定一个浏览器。电脑仅分享网页快照和验收表，编辑器、源稿和本机文件不共享。连接使用局域网 HTTP，请勿使用公共网络。
+4. 逐项操作，每次回到验收表记录结果。异常项请注明机型、浏览器和复现步骤。没测的项目保留「待测」。在当前标签页刷新可恢复本次暂存。点击提交后，记录才会保存到电脑的 `.local/device-results/`，其中包含版本号、时间、系统和七项结果。
+5. 在电脑点「关闭连接」或退出启动终端。关闭网页标签不会立即终止服务。更换设备需重新开启。另在手机浏览器打开受保护的云端地址，可核对 HTTPS 下的剪贴板等系统能力。局域网 HTTP 和 HTTPS 的权限可能不同。
+
+## 改一篇已经有的文章
+
+1. 在内容库搜索“Paige”或“metrics”，选择一篇文章。点击中文或 English 修改对应的标题与正文。
+2. 用工具条插图、加粗或插入二级标题。右侧对照正文排版。小窗口可以切换编辑与预览。目录、弹层和定制图集请在应用后的完整页面里确认。
+3. 按 ⌘ S 或点击「保存草稿」。草稿只存在这台电脑里，可以先写中文。离开前记得保存，未保存的文字只在当前窗口。
+4. 两种语言写完后点击「应用到本机」。程序先在临时目录生成全部页面并检查双语、资源及原有章节链接。成功后本机源码和预览一起更新。打开「查看本机页面」确认，之前打开的网页需要刷新。
+5. 想退回上一版时点「撤销上次应用」。最近一次应用可一键撤销，撤下的双语稿会被归档。若外部又改过构建所需的文件，撤销会停止，避免用旧内容盖过新工作。
+
+两个窗口同时编辑时，先保存的版本保留，后保存的窗口会提示另存副本。在「已归档的草稿」里可查看两种语言并复制。若同名草稿已存在，先归档现在这份再恢复。若底稿已改变，从副本中复制需要的段落到最新稿，确认后再保存。
+
+## 新增内容
+
+| 类型 | 必填及去向 |
+| --- | --- |
+| 文章 | 选择 AI 与设计、研究与实验或开发手记。可选「首页精选」。非精选内容从首页展开全部文章进入。生成 `/writing/短名/`。 |
+| 作品 | 选择 AI 作品或复杂 B 端产品，上传封面，可填写双语卡片文案。生成 `/work/短名/` 并加入相应文件夹。 |
+| 建站说明 | 编辑原有的 `/colophon/`，只有一个入口。 |
+
+网址短名用小写英文字母开头，可带数字和连字符，如 `design-notes`。首次保存后锁定短名和类型，便于保持链接稳定。现有作品保留原文件夹。Archive 和 Signal 是单独策划的索引，新增内容会出现在首页相应区域，索引的精选顺序仍由 `content/indexes.json` 管理。
+
+正文用 Markdown 书写。标题填在单独的标题栏，正文从引言或二级标题开始。例如
+
+```md
+我想说明这次设计里最重要的一个选择。
+
+## 观察
+
+- 先记录实际操作
+- 再解释做这个决定的原因
+
+**关键结论** 与 [相关作品](/work/paige/)。
 ```
 
-然后打开 `http://127.0.0.1:4174/`。
+- 中英文二级标题数量与顺序要对应。编辑器应用时会补固定编号。旧文中的 `{#mx-02}` 是章节网址的一部分，修改标题文字时保留编号。带 `-en-` 的历史英文编号可继续使用。
+- `{{media-01}}` 代表一整组定制图文。可整段移到别处，前后各空一行，同一个标记保留一次。模板存于该条目的 `layout.json`。`visuals.json` 另外管理长图流程与说明。
+- 插图可选静态 JPG、PNG、WebP、AVIF，单张上限 12 MiB 和 3500 万像素。在本机按比例压缩到最多 2200 × 3000 的 WebP，保留原始文件供自己备份。方括号里写图片说明。单独成段的图片可在正式版式里点开查看。正文不接受直接粘贴的 HTML。
+- 造物岛的 3D 场景和手记继续由 `content/island.json`、`content/notes.json`、`components/Island.jsx` 和 `public/assets/island/` 等维护。Human 房间、资料页的定制交互、作品详细元数据和图文模板仍在源码里管理。
+
+## 工程怎么分工
+
+```text
+本机草稿  →  临时构建与检查  →  content/、public/ 和 out/
+                                      ↓
+                 确定版本后单独构建候选包  →  浏览器验收  →  本地待发布包
+```
+
+- `app/` 负责网址和页面，`components/` 负责展示与交互，`lib/` 负责读取内容、旧链接和页面行为。作品、文章、建站说明共用阅读组件。
+- `app/styles/` 按页面使用范围拆出 14 份 CSS，保留全局类名与必要的覆盖顺序。`index.css` 载入排版与外框，首页、索引、Human 和造物岛采用各自样式，`reading.css` 统一安排阅读页的规则顺序。`scripts/check-styles.mjs` 检查入口、重复项、变量与依赖。
+- `content/catalog.json` 管理条目与双语标题，`content/home.json` 决定首页分组和顺序。18 个条目的 `zh.md`、`en.md` 是日常正文。`public/` 中的文件会公开，私有资料请勿放入。
+- `.local/` 只在本机，包含草稿、归档、暂存图片和还原点。它被 Git 忽略，换电脑时需单独备份。`out/` 是可重建的本机预览。`.releases/` 存放独立候选包与验收结果。不要手改生成的网页，下一次构建会更新它们。
+- 编辑器是本机单人工作台。它不提供云端同步、多人权限或永久版本历史。重要修改请备份源码、图片和草稿。中途断电后若发现预览缺失，先备份 `.local/history/` 和 `content/`，确认内容后再重新构建。
+
+## 开发与验收
+
+完整验收需要根目录、浏览器测试和手机验收工具三套依赖。只编辑和预览时可跳过后两套。
+
+```sh
+npm ci --ignore-scripts --no-audit
+npm ci --prefix qa --ignore-scripts --no-audit
+npm ci --prefix device --ignore-scripts --no-audit
+(cd qa && npx --no-install playwright install chromium firefox webkit)
+```
+
+本机测试默认使用已安装的 Google Chrome，使用 Playwright 自带 Chromium 时设置 `CHROMIUM_BUNDLED=1`。如需自定义浏览器缓存目录，请在安装和测试时使用相同的 `PLAYWRIGHT_BROWSERS_PATH`。
+
+| 命令 | 作用 |
+| --- | --- |
+| `npm run studio` | 启动本机编辑器与已有预览。若缺少预览，先 `npm run build`。 |
+| `npm run check` | 检查 CSS、内容、素材、旧书签和自动化单元测试。 |
+| `npm run build` | 在隔离目录构建并更新 `out/`。本机预览标为不收录。 |
+| `npm run qa` | 对本机预览执行 20 组测试，自动开启临时端口。 |
+| `npm run release:rehearse`、`npm run qa:editor` | 在独立副本演练失败恢复、编辑、插图与撤销。 |
+| `npm run release:local` | 从检查、构建、演练到候选包验收和打包，全程无上传。 |
+| `npm test --prefix device`、`node device/browser.mjs` | 前者检查配对、过期与记录。后者在打包后用回环地址演练真实页面、视频和表单，模拟提交只在内存中，结果在 `.local/device-simulation/`。 |
+| `npm run qa:breakpoints`、`npm run qa:soak` | 需要本机预览在运行。补测临界宽度与长时间交互。后者默认每分钟一轮，共 61 轮，`ROUNDS`、`INTERVAL_MS` 可调整。 |
+| `npm run qa:parity`、`npm run qa:visual` | 可选迁移对比，另需本机原站与之前的 Next.js 预览。`BASELINE` 默认 48715，`VISUAL_BASELINE` 默认 48726，`ORIGIN` 默认 48736。环境变量值写成完整的本机地址。 |
+
+本机生成的报告和截图位于 `qa/`，额外存放的 `验证记录/` 只在本机保留。验收中请等待构建结束再应用其他改稿。发布前置条件和失败处理见 [发布与回滚](发布与回滚.md)。

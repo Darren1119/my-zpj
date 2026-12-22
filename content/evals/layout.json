@@ -1,0 +1,44 @@
+{
+  "zh": {
+    "intro": "lead",
+    "chapters": {
+      "ev-01": {
+        "toc": "先建考题集",
+        "number": "01"
+      },
+      "ev-02": {
+        "toc": "70 分与失败归类",
+        "number": "02"
+      },
+      "ev-03": {
+        "toc": "组件信号分流",
+        "number": "03"
+      },
+      "ev-04": {
+        "toc": "检查习惯",
+        "number": "04"
+      }
+    }
+  },
+  "en": {
+    "intro": "lead",
+    "chapters": {
+      "ev-en-01": {
+        "toc": "Build the Exam First",
+        "number": "01"
+      },
+      "ev-en-02": {
+        "toc": "70% and Buckets",
+        "number": "02"
+      },
+      "ev-en-03": {
+        "toc": "Signal Routing",
+        "number": "03"
+      },
+      "ev-en-04": {
+        "toc": "Method",
+        "number": "04"
+      }
+    }
+  }
+}

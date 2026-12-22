@@ -1,0 +1,742 @@
+{
+  "island": {
+    "title": {
+      "zh": "造物岛",
+      "en": "Makers’ Island"
+    },
+    "group": "work"
+  },
+  "resource-workshop": {
+    "group": "work",
+    "title": {
+      "zh": "资源位工坊",
+      "en": "Creative Workshop"
+    },
+    "tag": {
+      "zh": "AI 实践 · 资源位工坊",
+      "en": "AI Practice · Creative Workshop"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "独立设计与实现",
+          "en": "Independent Design & Build"
+        }
+      },
+      {
+        "label": {
+          "zh": "阶段",
+          "en": "Stage"
+        },
+        "value": {
+          "zh": "早期原型 · 初步可用",
+          "en": "Early, Usable Prototype"
+        }
+      }
+    ],
+    "subtitles": {
+      "zh": "决胜千里之外——一个设计师借助 AI，去解决过去解决不了的全球化难题",
+      "en": "Designing across distance: using AI to address a global production problem previously out of reach"
+    }
+  },
+  "signal-ai-team": {
+    "group": "writing",
+    "title": {
+      "zh": "设计团队需要怎样的 AI 工具",
+      "en": "What AI Tools Does a Design Team Need?"
+    },
+    "tag": {
+      "zh": "AI 与团队工作",
+      "en": "AI & Teamwork"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "内容",
+          "en": "Format"
+        },
+        "value": {
+          "zh": "方向总览",
+          "en": "Overview"
+        }
+      },
+      {
+        "label": {
+          "zh": "语言",
+          "en": "Language"
+        },
+        "value": {
+          "zh": "中文",
+          "en": "English"
+        }
+      }
+    ]
+  },
+  "colophon": {
+    "group": "about",
+    "title": {
+      "zh": "这个站是怎么被做出来的",
+      "en": "How This Site Was Made"
+    },
+    "tag": {
+      "zh": "制作记 · Colophon",
+      "en": "Colophon"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "工具",
+          "en": "Tools"
+        },
+        "value": "Claude Code"
+      },
+      {
+        "label": {
+          "zh": "周期",
+          "en": "Timeline"
+        },
+        "value": {
+          "zh": "两天 + 持续迭代",
+          "en": "2 days + ongoing"
+        }
+      },
+      {
+        "label": {
+          "zh": "上线",
+          "en": "Deploys"
+        },
+        "value": {
+          "zh": "15+ 次",
+          "en": "15+"
+        }
+      },
+      {
+        "label": {
+          "zh": "性质",
+          "en": "Nature"
+        },
+        "value": {
+          "zh": "独立设计与构建",
+          "en": "Solo, with AI"
+        }
+      }
+    ]
+  },
+  "harness": {
+    "group": "writing",
+    "title": {
+      "zh": "AI 替你干活的时候，界面该说什么",
+      "en": "While AI Works for You, What Should the Screen Say"
+    },
+    "tag": {
+      "zh": "Agent 体验研究 · 独立评审",
+      "en": "Agent UX Research · Independent Review"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "对象",
+          "en": "Subject"
+        },
+        "value": {
+          "zh": "DeepSeek Harness 预览版",
+          "en": "DeepSeek Harness Preview"
+        }
+      },
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "体验分析 · 独立完成",
+          "en": "UX Analysis · Solo"
+        }
+      },
+      {
+        "label": {
+          "zh": "方法",
+          "en": "Method"
+        },
+        "value": {
+          "zh": "录屏逐帧回看 + 同类对照",
+          "en": "Frame-by-frame + Benchmark"
+        }
+      },
+      {
+        "label": {
+          "zh": "样本",
+          "en": "Sample"
+        },
+        "value": {
+          "zh": "1297 秒 · 10 关键帧",
+          "en": "1,297s · 10 Keyframes"
+        }
+      }
+    ]
+  },
+  "onvideo": {
+    "group": "work",
+    "title": {
+      "zh": "快手云剪 Onvideo — 从 0 到 1",
+      "en": "Kuaishou Onvideo — 0 to 1 Rebuild"
+    },
+    "tag": {
+      "zh": "视频 SaaS · 快手",
+      "en": "Video SaaS · Kuaishou"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "公司",
+          "en": "Company"
+        },
+        "value": "Kuaishou"
+      },
+      {
+        "label": {
+          "zh": "时间",
+          "en": "Period"
+        },
+        "value": "2020 — 2021"
+      },
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "主导设计师",
+          "en": "Lead Designer"
+        }
+      },
+      {
+        "label": {
+          "zh": "平台",
+          "en": "Platform"
+        },
+        "value": "Web"
+      }
+    ]
+  },
+  "babi": {
+    "group": "work",
+    "title": {
+      "zh": "BABI 经营分析平台重构",
+      "en": "BABI Analytics Platform Rebuild"
+    },
+    "tag": {
+      "zh": "数据分析 · 字节跳动",
+      "en": "Analytics · ByteDance"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "公司",
+          "en": "Company"
+        },
+        "value": "ByteDance"
+      },
+      {
+        "label": {
+          "zh": "时间",
+          "en": "Period"
+        },
+        "value": "2021 — 2023"
+      },
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "主导设计师",
+          "en": "Lead Designer"
+        }
+      },
+      {
+        "label": {
+          "zh": "类型",
+          "en": "Type"
+        },
+        "value": {
+          "zh": "B 端中台",
+          "en": "B2B Platform"
+        }
+      }
+    ]
+  },
+  "kslive": {
+    "group": "work",
+    "title": {
+      "zh": "直播工作室与多媒体产品设计",
+      "en": "Live Studio & Multimedia Product Design"
+    },
+    "tag": {
+      "zh": "多媒体产品 · 快手",
+      "en": "Multimedia · Kuaishou"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "公司",
+          "en": "Company"
+        },
+        "value": "Kuaishou"
+      },
+      {
+        "label": {
+          "zh": "时间",
+          "en": "Period"
+        },
+        "value": "2020 — 2021"
+      },
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "产品设计师",
+          "en": "Product Designer"
+        }
+      },
+      {
+        "label": {
+          "zh": "专利",
+          "en": "Patents"
+        },
+        "value": {
+          "zh": "申请 5+ · 含 1 项发明",
+          "en": "5+ Filed · 1 Invention"
+        }
+      }
+    ]
+  },
+  "videocloud": {
+    "group": "work",
+    "title": {
+      "zh": "视频云基础体验优化",
+      "en": "Video Cloud UX Optimization"
+    },
+    "tag": {
+      "zh": "视频云 · 火山引擎",
+      "en": "Video Cloud · Volcano Engine"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "公司",
+          "en": "Company"
+        },
+        "value": "ByteDance · Volcano Engine"
+      },
+      {
+        "label": {
+          "zh": "时间",
+          "en": "Period"
+        },
+        "value": "2021 — 2023"
+      },
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "产品设计师",
+          "en": "Product Designer"
+        }
+      },
+      {
+        "label": {
+          "zh": "规模",
+          "en": "Scale"
+        },
+        "value": {
+          "zh": "600+ 问题",
+          "en": "600+ Issues"
+        }
+      }
+    ]
+  },
+  "material": {
+    "group": "work",
+    "title": {
+      "zh": "多媒体中台物料库建设",
+      "en": "Multimedia Component Library"
+    },
+    "tag": {
+      "zh": "设计系统 · 字节跳动",
+      "en": "Design System · ByteDance"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "公司",
+          "en": "Company"
+        },
+        "value": "ByteDance · Volcano Engine"
+      },
+      {
+        "label": {
+          "zh": "时间",
+          "en": "Period"
+        },
+        "value": "2021 — 2023"
+      },
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "主导设计师",
+          "en": "Lead Designer"
+        }
+      },
+      {
+        "label": {
+          "zh": "成果",
+          "en": "Output"
+        },
+        "value": {
+          "zh": "39 组件 · 11 区块 · 8 页面",
+          "en": "39 Components · 11 Blocks · 8 Pages"
+        }
+      }
+    ]
+  },
+  "paige": {
+    "group": "work",
+    "title": {
+      "zh": "Paige 这一年，从手动配页面到 AI 按需求做设计",
+      "en": "A year of Paige: from configuring pages to designing from requirements"
+    },
+    "related": [
+      "metrics",
+      "evals",
+      "signal-agent"
+    ],
+    "tag": {
+      "zh": "AI 实践 · Paige",
+      "en": "AI Practice · Paige"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "独立设计与实现",
+          "en": "Independent Design & Build"
+        }
+      },
+      {
+        "label": {
+          "zh": "阶段",
+          "en": "Stage"
+        },
+        "value": {
+          "zh": "本机试用与验证",
+          "en": "Local Trials & Validation"
+        }
+      }
+    ],
+    "subtitles": {
+      "zh": "模型在进步，与AI的工作模式也在改变",
+      "en": "As models improve, the way we work with AI changes too"
+    }
+  },
+  "metrics": {
+    "group": "writing",
+    "title": {
+      "zh": "Paige 评测：0 产出也会骗过指标",
+      "en": "Paige Evals: When Zero Output Misleads Metrics"
+    },
+    "tag": {
+      "zh": "Agent 评测 · 指标陷阱",
+      "en": "Agent Evals · Metric Trap"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "独立设计 + 构建",
+          "en": "Solo Design + Build"
+        }
+      },
+      {
+        "label": {
+          "zh": "载体",
+          "en": "Vehicle"
+        },
+        "value": {
+          "zh": "Paige 度量套件",
+          "en": "Paige Eval Suite"
+        }
+      },
+      {
+        "label": {
+          "zh": "语料",
+          "en": "Corpus"
+        },
+        "value": {
+          "zh": "10 场景 · 多难度",
+          "en": "10 Scenarios"
+        }
+      },
+      {
+        "label": {
+          "zh": "性质",
+          "en": "Nature"
+        },
+        "value": {
+          "zh": "实测记录",
+          "en": "Real Runs"
+        }
+      }
+    ]
+  },
+  "evals": {
+    "group": "writing",
+    "title": {
+      "zh": "用考题集探索设计稿识别如何提升",
+      "en": "Using a Benchmark to Improve Design-file Recognition"
+    },
+    "tag": {
+      "zh": "评测驱动 · 方法探索",
+      "en": "Eval-driven · Method"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "角色",
+          "en": "Role"
+        },
+        "value": {
+          "zh": "独立设计 + 构建",
+          "en": "Solo Design + Build"
+        }
+      },
+      {
+        "label": {
+          "zh": "考题",
+          "en": "Items"
+        },
+        "value": {
+          "zh": "12 张真实设计稿",
+          "en": "12 Real Files"
+        }
+      },
+      {
+        "label": {
+          "zh": "进展",
+          "en": "Progress"
+        },
+        "value": {
+          "zh": "从 70% 开始",
+          "en": "From 70%"
+        }
+      },
+      {
+        "label": {
+          "zh": "性质",
+          "en": "Nature"
+        },
+        "value": {
+          "zh": "评测驱动迭代",
+          "en": "Eval-driven Iteration"
+        }
+      }
+    ]
+  },
+  "signal-agents": {
+    "group": "writing",
+    "title": {
+      "zh": "针对 CC 和 codex 的真实对比",
+      "en": "CC vs codex, for real"
+    },
+    "tag": {
+      "zh": "AI 思考 · 工具实测",
+      "en": "Signal · Hands-on"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "主题",
+          "en": "Topic"
+        },
+        "value": {
+          "zh": "工具实测",
+          "en": "Hands-on"
+        }
+      },
+      {
+        "label": {
+          "zh": "对比",
+          "en": "Versus"
+        },
+        "value": "CC · codex"
+      }
+    ]
+  },
+  "signal-audit": {
+    "group": "writing",
+    "title": {
+      "zh": "通过不等于做对",
+      "en": "Passing Isn't Being Right"
+    },
+    "tag": {
+      "zh": "AI 记录 · 指标复查",
+      "en": "Signal · Metric Audit"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "主题",
+          "en": "Topic"
+        },
+        "value": {
+          "zh": "指标复查",
+          "en": "Metric Audit"
+        }
+      },
+      {
+        "label": {
+          "zh": "来自",
+          "en": "From"
+        },
+        "value": "Paige"
+      }
+    ]
+  },
+  "signal-reliability": {
+    "group": "writing",
+    "title": {
+      "zh": "一个看不见的提交按钮",
+      "en": "The Invisible Submit Button"
+    },
+    "tag": {
+      "zh": "AI 记录 · 失败处理",
+      "en": "Signal · Failure Handling"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "主题",
+          "en": "Topic"
+        },
+        "value": {
+          "zh": "失败处理",
+          "en": "Failure Handling"
+        }
+      },
+      {
+        "label": {
+          "zh": "来自",
+          "en": "From"
+        },
+        "value": "Paige"
+      }
+    ]
+  },
+  "signal-reuse": {
+    "group": "writing",
+    "title": {
+      "zh": "我为什么没自研 JSON 解析",
+      "en": "Why I Didn't Build JSON Parsing"
+    },
+    "tag": {
+      "zh": "AI 记录 · 复用取舍",
+      "en": "Signal · Reuse Decision"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "主题",
+          "en": "Topic"
+        },
+        "value": {
+          "zh": "复用 vs 自建",
+          "en": "Reuse vs Build"
+        }
+      },
+      {
+        "label": {
+          "zh": "来自",
+          "en": "From"
+        },
+        "value": "Paige"
+      }
+    ]
+  },
+  "signal-discipline": {
+    "group": "writing",
+    "title": {
+      "zh": "我动了不该动的那层",
+      "en": "The Layer I Shouldn't Have Touched"
+    },
+    "tag": {
+      "zh": "AI 思考 · 踩坑",
+      "en": "Signal · A Mistake"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "主题",
+          "en": "Topic"
+        },
+        "value": {
+          "zh": "架构纪律",
+          "en": "Architecture Discipline"
+        }
+      },
+      {
+        "label": {
+          "zh": "来自",
+          "en": "From"
+        },
+        "value": "Paige"
+      }
+    ]
+  },
+  "signal-agent": {
+    "group": "writing",
+    "title": {
+      "zh": "Paige 读 PRD 为什么要回路",
+      "en": "Why Paige Reads PRDs as a Loop"
+    },
+    "tag": {
+      "zh": "AI 记录 · PRD 回路",
+      "en": "Signal · PRD Loop"
+    },
+    "meta": [
+      {
+        "label": {
+          "zh": "主题",
+          "en": "Topic"
+        },
+        "value": {
+          "zh": "PRD 回路",
+          "en": "PRD Loop"
+        }
+      },
+      {
+        "label": {
+          "zh": "来自",
+          "en": "From"
+        },
+        "value": "Paige"
+      }
+    ]
+  }
+}

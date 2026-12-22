@@ -1,0 +1,7 @@
+{
+  "zh": {
+    "blocks": {
+      "media-01": "<figure class=\"detail-example\"><div class=\"detail-example-head\">我后来用这条线判断：<b>通用基础设施复用，产品判断自己掌握</b></div><div class=\"detail-example-grid\"><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Reuse</div><div class=\"detail-example-line\">JSON 模式 · LLM API · 基础工具协议</div><div class=\"detail-example-note\">这些能力重要，但不是 Paige 的差异化来源。</div></div><div class=\"detail-example-cell\"><div class=\"detail-example-label\">Build</div><div class=\"detail-example-line\">PageModel · 渲染约束 · 评价器</div><div class=\"detail-example-note\">这些决定了什么叫“生成正确”，必须由产品自己掌握。</div></div></div></figure>"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+BABI is an internal business analytics system I took over at ByteDance — essentially Byte's "master ledger," handling cost accounting across business lines. It had run for 2 years with no dedicated team, stuck in a half-finished state; late 2020 brought its first fixed team and its first UX involvement (me). What follows is the product's authentic growth journey — no final beautification — so you'll see the design language evolving.
+
+## A Three-Stage Methodology {#-}
+
+For a product where roles, functions and departments intersect in many dimensions — understanding it is like painting in 3D space, easy to oversimplify, especially when designers aren't direct users and there's no competitor to reference — I split the work into three stages: **Know** (talks + interviews + hands-on use → a research report) → **Act** (prioritize pain points, start with the homepage rebuild) → **Give back** (judge the "true requirement" behind each request). Below, broken down in the order of the research report.

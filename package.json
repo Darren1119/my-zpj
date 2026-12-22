@@ -1,0 +1,35 @@
+{
+  "name": "xsl-next-portfolio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/build.mjs preview",
+    "dev": "npm run check && next dev --webpack -H 127.0.0.1",
+    "preview": "node scripts/serve.mjs",
+    "studio": "node scripts/start.mjs",
+    "check": "node scripts/check-styles.mjs && node scripts/validate.mjs && node --test tests/*.test.mjs",
+    "release:build": "node scripts/build.mjs candidate",
+    "release:verify": "node scripts/build.mjs verify",
+    "release:qa": "node scripts/quality.mjs",
+    "release:rehearse": "node scripts/rehearse.mjs",
+    "release:package": "node scripts/package.mjs",
+    "qa": "node scripts/quality.mjs --preview",
+    "undo": "node scripts/studio/undo.mjs",
+    "qa:editor": "node qa/editor.cjs",
+    "qa:soak": "node qa/soak.cjs",
+    "release:local": "npm run check && npm run build && npm run release:rehearse && npm run qa:editor && npm run release:build && npm run release:qa && npm run release:package",
+    "qa:breakpoints": "node qa/breakpoints.cjs",
+    "qa:visual": "node qa/visual.cjs",
+    "qa:parity": "node qa/parity.cjs"
+  },
+  "dependencies": {
+    "entities": "8.0.0",
+    "marked": "18.0.9",
+    "next": "16.5.3",
+    "parse5": "8.0.1",
+    "postcss": "8.5.23",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "sharp": "0.35.6"
+  }
+}

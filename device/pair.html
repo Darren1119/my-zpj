@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>连接电脑 · 作品集验收</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        max-width: 430px;
+        margin: 12vh auto;
+        padding: 0 6%;
+        background: #fafbf7;
+        color: #192f29;
+        font:
+          16px/1.7 -apple-system,
+          'PingFang SC',
+          sans-serif;
+      }
+      main {
+        margin: auto;
+        max-width: 350px;
+      }
+      h1 {
+        margin: 14px 0;
+        font-size: 29px;
+      }
+      small {
+        color: #506964;
+      }
+      button {
+        display: block;
+        width: 100%;
+        font: inherit;
+        font-weight: 600;
+        color: white;
+        background: #006656;
+        padding: 13px;
+        border: 0;
+        border-radius: 8px;
+        margin: 24px 0 12px;
+        cursor: pointer;
+      }
+      button:disabled {
+        opacity: 0.65;
+      }
+      #error {
+        color: #9b431c;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <small>谢松伦作品集　/　__REV__</small>
+      <h1>用这台手机验收</h1>
+      <p>请用 Safari 或 Chrome 打开，并确认二维码来自自己的电脑。连接后，可以在这台手机上测试 7 项功能。</p>
+      <button type="button" id="pair">连接并开始验收</button>
+      <small>一个二维码只可配对一个浏览器。换设备时请在电脑上重新开启。</small>
+      <p role="alert" id="error"></p>
+    </main>
+    <script>
+      const button = document.getElementById('pair');
+      button.onclick = async () => {
+        button.disabled = true;
+        try {
+          const result = await fetch(location.pathname, {
+            method: 'POST',
+            headers: { 'X-Pair': 'confirm' },
+          });
+          if (!result.ok) throw Error();
+          location.replace('/__check/');
+        } catch {
+          document.getElementById('error').textContent =
+            '连接失败。请检查网络，或在电脑上重新开启后再扫码。';
+          button.disabled = false;
+        }
+      };
+    </script>
+  </body>
+</html>

@@ -1,0 +1,15 @@
+When I built Paige I split it in two. One half is the brain: it reads the requirement, plans which pages should exist, and decides what each one should contain. The other half is the generation layer: it renders the plan into pages you can actually use, with fields, layout, and colors all following the company's design system. I keep these two cleanly apart now, but I didn't at first. It took stepping on a rake to learn the difference.
+
+The mistake came from a small requirement. A PRD described a list page that needed real columns: merchant name, business category, city. I wanted the generated table to use those real columns instead of generic placeholders. The fastest way was to shove the columns straight into the model inside the generation layer. So I did.
+
+The table collapsed. The engine's table was built for short columns; fed real long ones, the text wrapped, crowded together, didn't fit. I'd also casually flipped the page title to Chinese, which clashed with the otherwise all-English system. In other words, trying to make it closer to the real requirement, I'd degraded a previously stable generation layer.
+
+The problem, I worked out later, wasn't those columns. It was that I'd reached into the wrong place. Real columns are a decision about data, and decisions belong to the brain. But I hadn't let the brain decide; I'd hardcoded it inside the generation layer, stuffing something that should have been a decision into a layer whose only job is presentation. Once the two are mixed, the trouble starts: I touch the brain every day, adding planning here, changing how it interprets things there, and with the generation layer tangled into that, every change to the brain risks dragging render quality down with it.
+
+So I set myself a hard rule: the brain can keep changing, but generation quality must never regress. Whatever quality it had before, it must still have after I add a brain, down to the pixel.
+
+I later found that rule echoed in Anthropic's piece on building agents. One point maps cleanly to Paige: if a fixed path solves it, don't let the model improvise. My generation layer is exactly the part that should be fixed. It doesn't need to be smart, it needs to be steady. Blending the flexible brain into the steady generation layer means routing the model's uncertainty into a place that was supposed to be certain. That was the mistake.
+
+So how do you get real columns and undegraded quality at the same time? The answer isn't reverting to placeholders, nor patching from the brain's side. It's making the generation layer itself solid. I changed the table to never wrap, and to scroll horizontally inside its container when it gets too wide, then added an invariant to the safety net: no column may ever break the layout, fuzz-tested with piles of absurdly long columns. Now real columns always fit, and the old short columns render pixel-for-pixel unchanged.
+
+The difference is that quality no longer rests on the data happening to be short; it rests on the render layer surviving any data. The first is luck, the second is construction. The lucky kind looks fine in a demo and eventually breaks in production.

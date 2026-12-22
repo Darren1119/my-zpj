@@ -1,0 +1,34 @@
+{
+  "zh": {
+    "subtitle": "一张可以逛的组织架构图",
+    "type": "3D 交互作品",
+    "paragraphs": [
+      "在当下大家都花了不少精力研究怎么让 AI 看懂产品需求，直接生成能操作的页面，主要围绕设计生成的方向。",
+      "但是身为设计师本身，应该是有创意的，有意思的一个群体，因此除了设计生成之外，应该多思考一下AI还可以做什么，在这之外，我一直想用 AI 做点更「好玩」的事。",
+      "设计师平时为了一个按钮按下去的微交互都能讨论半天，但轮到介绍自己时，几十个人却常常被塞进组织架构图里，变成几十个一模一样的小方框。这挺没意思的。",
+      "于是我把那张枯燥的图表，变成了一座可以逛的岛。叫它「造物岛」——平时都在给别人做东西，这一次，想给造东西的人也造个地方。"
+    ],
+    "group": "港湾交通",
+    "left": "渡轮航线",
+    "right": "导视系统",
+    "enter": "进入小岛",
+    "tour": "30 秒漫游",
+    "note": "演示中的团队和 68 位成员均为虚构"
+  },
+  "en": {
+    "subtitle": "An explorable org chart",
+    "type": "Interactive 3D",
+    "paragraphs": [
+      "I’ve been as caught up in building AI design tools as anyone. With Paige, I spent a lot of time working out how to get a set of connected screens from a single brief.",
+      "Designers are an inventive, playful bunch. I wanted to see what we could do with AI beyond generating screens, just for the fun of it.",
+      "Take the way we introduce our team. We’ll happily spend hours on the feel of a single button. Then we introduce dozens of people on an org chart and give everyone the same little box.",
+      "So I turned the chart into an island you can explore. I called it Makers’ Island. We spend our days making things for other people. This time I wanted to make a place for the makers themselves."
+    ],
+    "group": "Harbor Transit",
+    "left": "Ferry Routes",
+    "right": "Wayfinding",
+    "enter": "Explore the island",
+    "tour": "30s tour",
+    "note": "68 fictional team members · Chinese interface"
+  }
+}

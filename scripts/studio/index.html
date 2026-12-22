@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="studio-token" content="__TOKEN__" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>作品集编辑 · 谢松伦</title>
+    <link rel="stylesheet" href="/studio.css" />
+    <script src="/studio.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <span class="stamp" aria-hidden="true">松</span>作品集编辑<span class="local">本机</span>
+      </div>
+      <div class="actions">
+        <a id="site" target="_blank" rel="noopener" href="__PREVIEW__/">查看作品集 ↗</a
+        ><button id="undo" hidden>撤销上次应用</button><button id="save">保存草稿</button
+        ><button id="apply" class="primary">应用到本机</button>
+      </div>
+    </header>
+    <div class="workspace">
+      <aside>
+        <div class="head"><strong>内容库</strong><button id="create" class="new">＋ 新建</button></div>
+        <input id="search" type="search" aria-label="搜索内容" placeholder="搜索标题或网址" />
+        <div id="library"></div>
+        <details id="archives" hidden>
+          <summary>已归档的草稿</summary>
+          <div id="archiveList"></div>
+        </details>
+        <p class="fine">造物岛的手记和 3D 场景有独立版式，保留在项目文件里。</p>
+      </aside>
+      <main>
+        <div id="results" aria-live="polite">
+          <span id="status">正在读取内容…</span><button id="keepCopy" hidden>将当前修改另存为副本</button
+          ><a target="_blank" rel="noopener" id="open" hidden>查看本机页面 ↗</a>
+        </div>
+        <div class="fields">
+          <div class="meta">
+            <label
+              >内容类型<select id="kind">
+                <option value="writing">文章</option>
+                <option value="work">作品</option>
+                <option value="about" disabled>建站说明</option>
+              </select></label
+            >
+            <label id="sectionBox">所属栏目<select id="section"></select></label>
+            <label id="folderBox" hidden>作品文件夹<select id="folder"></select></label>
+            <label class="slug"
+              >网址短名<input
+                id="slug"
+                autocomplete="off"
+                placeholder="如 design-notes"
+                maxlength="69"
+                spellcheck="false"
+            /></label>
+            <label id="featuredBox" class="check"><input type="checkbox" id="featured" />首页精选</label>
+          </div>
+          <div class="row">
+            <div class="tabs" role="group" aria-label="正文语言">
+              <button data-lang="zh" aria-pressed="true">中文</button
+              ><button data-lang="en" aria-pressed="false">English</button>
+            </div>
+            <div class="draft-meta">
+              <button type="button" id="archive" hidden>归档草稿</button><span id="counts"></span>
+            </div>
+          </div>
+          <input
+            class="title"
+            id="title"
+            aria-label="当前语言的标题"
+            placeholder="写一个标题"
+            maxlength="180"
+          />
+          <div class="cover" hidden id="coverBox">
+            <button id="coverBtn">上传封面</button><span id="coverNote"></span
+            ><input
+              id="caption"
+              aria-label="当前语言的作品卡片文案"
+              placeholder="文件夹里的短标题，留空沿用标题"
+            />
+          </div>
+        </div>
+        <div class="bar">
+          <div class="format">
+            <button id="heading" title="二级标题">H2</button>
+            <button id="bold" title="加粗"><b>B</b></button>
+            <button id="list">列表</button>
+            <button id="addImage">插图</button>
+            <input id="imageFile" type="file" accept="image/webp,image/jpeg,image/png,image/avif" hidden />
+          </div>
+          <div class="tabs modes" role="group" aria-label="显示模式">
+            <button data-mode="edit" aria-pressed="false">编辑</button
+            ><button data-mode="both" aria-pressed="true">对照</button
+            ><button data-mode="read" aria-pressed="false">预览</button>
+          </div>
+        </div>
+        <div id="panes" data-mode="both">
+          <div class="draft">
+            <div class="label">Markdown 正文</div>
+            <textarea
+              id="body"
+              spellcheck="false"
+              aria-label="当前语言的 Markdown 正文"
+              placeholder="直接输入正文，段落之间留一行。"
+            ></textarea>
+          </div>
+          <div class="reader">
+            <div class="label">正文预览</div>
+            <article id="render"></article>
+          </div>
+        </div>
+        <details>
+          <summary>如何编辑与还原</summary>
+          <p>
+            分别填写中英文标题和正文。用两个井号加空格写章节，两边的章节数量和顺序要一致。原文中的 {#编号}
+            用于定位已分享的章节，{{media-01}} 代表一组定制图文，请保留完整标记。
+          </p>
+          <p>
+            “保存草稿”保存在这台电脑，可用 ⌘ S。图片仅在本机转为
+            WebP。点击“应用到本机”会检查两种语言、素材和旧网址，通过后更新本机源码与预览。可撤销最近一次应用。撤销后新稿留在归档里。首次应用时会给章节补上固定编号，以后插入新章节也能保留分享链接。这里没有线上发布入口。
+          </p>
+          <p>右栏仅预览正文。网页导航、目录、流程图库和互动效果请在应用后打开本机页面检查。</p>
+        </details>
+      </main>
+    </div>
+    <dialog id="archiveReader">
+      <div class="head">
+        <strong id="archiveReadTitle"></strong><button id="dismiss" type="button">关闭</button>
+      </div>
+      <textarea readonly aria-label="归档的中英文内容" id="archiveText"></textarea>
+    </dialog>
+  </body>
+</html>

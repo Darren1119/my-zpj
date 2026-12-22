@@ -1,43 +1,101 @@
-name: Portfolio quality
+name: Portfolio quality and release
 on:
+  pull_request:
   push:
     branches: [main]
-  pull_request:
-    branches: [main]
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: '留空只做验收。仅当明确要发布时填写正式域名'
+        type: string
+        required: false
+      previous:
+        description: '仅发布时填写当前线上部署 ID，供核对与回滚'
+        type: string
+        required: false
 permissions:
   contents: read
+env:
+  NEXT_TELEMETRY_DISABLED: '1'
+  CHROMIUM_BUNDLED: '1'
+  QA_WORKERS: '2'
 jobs:
-  recruiter-journey:
-    runs-on: ubuntu-latest
-    timeout-minutes: 20
+  verify:
+    name: Build and verify the exact static export
+    runs-on: ubuntu-24.04
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v6
         with:
           node-version: '24'
           cache: npm
-          cache-dependency-path: qa/package-lock.json
-      - uses: actions/setup-python@v6
-        with:
-          python-version: '3.12'
-      - name: Verify static page and generated scripts
-        run: |
-          python3 scripts/build_site.py --check
-          python3 scripts/check_site.py
-      - run: npm ci
+          cache-dependency-path: |
+            package-lock.json
+            qa/package-lock.json
+            device/package-lock.json
+      - run: npm ci --ignore-scripts --no-audit
+      - run: npm ci --prefix qa --ignore-scripts --no-audit
+      - run: npm ci --prefix device --ignore-scripts --no-audit
+      - run: npm test --prefix device
+      - name: Install isolated test browsers
         working-directory: qa
-      - run: npx playwright install --with-deps chromium firefox webkit
-        working-directory: qa
-      - run: npm test
-        working-directory: qa
-      - run: npm run test:performance
-        working-directory: qa
+        run: npx --no-install playwright install --with-deps chromium firefox webkit
+      - run: npm run release:local
+      - name: Simulate mobile acceptance over loopback
+        run: node device/browser.mjs
+      - name: Preserve tested bytes for explicit manual promotion
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirm == 'xsl-design.com' && inputs.previous != ''
+        run: tar -cf verified.tar .releases/ready/.vercel/output .releases/candidate/manifest.json .releases/candidate/quality.json
       - uses: actions/upload-artifact@v4
-        if: ${{ !cancelled() }}
+        if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirm == 'xsl-design.com' && inputs.previous != ''
         with:
-          name: portfolio-browser-report
+          name: checked-static-export
+          path: verified.tar
+          retention-days: 2
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: portfolio-checks
           path: |
-            qa/playwright-report/
-            qa/performance-report/
-          retention-days: 14
+            qa/*.json
+            qa/shots/
+            .local/rehearsal.json
+            .releases/candidate/quality.json
+          include-hidden-files: true
+          retention-days: 7
+  release:
+    name: Release the verified export
+    if: github.event_name == 'workflow_dispatch' && github.ref == 'refs/heads/main' && inputs.confirm == 'xsl-design.com' && startsWith(inputs.previous, 'dpl_')
+    needs: verify
+    environment: production
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    concurrency:
+      group: xsl-production
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit
+      - run: npm install --global vercel@64.7.0 --no-audit
+      - uses: actions/download-artifact@v4
+        with:
+          name: checked-static-export
+      - run: tar -xf verified.tar
+      - name: Stage, check, promote, verify and restore on failure
+        env:
+          XSL_CONFIRM: ${{ inputs.confirm }}
+          XSL_PREVIOUS: ${{ inputs.previous }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+          VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+          VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+          VERCEL_TELEMETRY_DISABLED: '1'
+        run: node scripts/deploy.mjs
